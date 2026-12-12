@@ -1,0 +1,26 @@
+seed,match,arxiv_id,year,authors,title,journal_ref
+Recommendations as Treatments: Debiasing Learning and Evaluation,OK,1602.05352v2,2016,Tobias Schnabel; Adith Swaminathan; Ashudeep Singh; Navin Chandak; Thorsten Joachims,Recommendations as Treatments: Debiasing Learning and Evaluation,
+Counterfactual Risk Minimization: Learning from Logged Bandit Feedback,OK,1502.02362v2,2015,Adith Swaminathan; Thorsten Joachims,Counterfactual Risk Minimization: Learning from Logged Bandit Feedback,
+Batch learning from logged bandit feedback through counterfactual risk minimization,NOT_FOUND,,,,,
+The Self-Normalized Estimator for Counterfactual Learning,NOT_FOUND,,,,,
+Counterfactual reasoning and learning systems: the example of computational advertising,NOT_FOUND,,,,,
+Fair Decisions Despite Imperfect Predictions,OK,1902.02979v4,2019,Niki Kilbertus; Manuel Gomez-Rodriguez; Bernhard Schölkopf; Krikamol Muandet; Isabel Valera,Fair Decisions Despite Imperfect Predictions,
+Characterizing Fairness Over the Set of Good Models Under Selective Labels,OK,2101.00352v3,2021,Amanda Coston; Ashesh Rambachan; Alexandra Chouldechova,Characterizing Fairness Over the Set of Good Models Under Selective Labels,
+Performative Prediction,OK,2002.06673v4,2020,Juan C. Perdomo; Tijana Zrnic; Celestine Mendler-Dünner; Moritz Hardt,Performative Prediction,
+Doubly Robust Joint Learning for Recommendation on Data Missing Not at Random,NOT_FOUND,,,,,
+Equal Opportunity in Online Classification with Partial Feedback,OK,1902.02242v2,2019,Yahav Bechavod; Katrina Ligett; Aaron Roth; Bo Waggoner; Zhiwei Steven Wu,Equal Opportunity in Online Classification with Partial Feedback,
+Residual Unfairness in Fair Machine Learning from Prejudiced Data,OK,1806.02887v1,2018,Nathan Kallus; Angela Zhou,Residual Unfairness in Fair Machine Learning from Prejudiced Data,
+Balanced Policy Evaluation and Learning,OK,1705.07384v2,2017,Nathan Kallus,Balanced Policy Evaluation and Learning,
+Decision-Making Under Selective Labels: Optimal Finite-Domain Policies and Beyond,NOT_FOUND,,,,,
+Runaway Feedback Loops in Predictive Policing,OK,1706.09847v3,2017,Danielle Ensign; Sorelle A. Friedler; Scott Neville; Carlos Scheidegger; Suresh Venkatasubramanian,Runaway Feedback Loops in Predictive Policing,
+Open Bandit Dataset and Pipeline,OK,2008.07146v5,2020,Yuta Saito; Shunsuke Aihara; Megumi Matsutani; Yusuke Narita,Open Bandit Dataset and Pipeline: Towards Realistic and Reproducible Off-Policy Evaluation,
+Off-policy evaluation for slate recommendation,OK,1605.04812v3,2016,Adith Swaminathan; Akshay Krishnamurthy; Alekh Agarwal; Miroslav Dudík; John Langford; Damien Jose,Off-policy evaluation for slate recommendation,
+Feedback Loops in Machine Learning: A Study of Their Taxonomy,NOT_FOUND,,,,,
+Delayed Impact of Fair Machine Learning,OK,1803.04383v2,2018,Lydia T. Liu; Sarah Dean; Esther Rolf; Max Simchowitz; Moritz Hardt,Delayed Impact of Fair Machine Learning,"Proceedings of the 35th International Conference on Machine Learning, PMLR 80:3150-3158, 2018"
+Counterfactual Predictions under Runtime Confounding,OK,2006.16916v2,2020,Amanda Coston; Edward H. Kennedy; Alexandra Chouldechova,Counterfactual Predictions under Runtime Confounding,"Advances in Neural Information Processing Systems Vol 33, 2020. pp. 4150--4162"
+Doubly Robust Off-policy Value Evaluation for Reinforcement Learning,OK,1511.03722v3,2015,Nan Jiang; Lihong Li,Doubly Robust Off-policy Value Evaluation for Reinforcement Learning,
+Off-Policy Evaluation for Large Action Spaces via Embeddings,OK,2202.06317v2,2022,Yuta Saito; Thorsten Joachims,Off-Policy Evaluation for Large Action Spaces via Embeddings,
+Learning from Bandit Feedback: An Overview of the State-of-the-art,OK,1909.08471v1,2019,Olivier Jeunen; Dmytro Mykhaylov; David Rohde; Flavian Vasile; Alexandre Gilotte; Martin Bompaire,Learning from Bandit Feedback: An Overview of the State-of-the-art,
+Counterfactual Risk Assessments under Unmeasured Confounding,NOT_FOUND,,,,,
+Fairness Without Demographics in Repeated Loss Minimization,OK,1806.08010v2,2018,Tatsunori B. Hashimoto; Megha Srivastava; Hongseok Namkoong; Percy Liang,Fairness Without Demographics in Repeated Loss Minimization,
+Bias in Machine Learning Software: Why? How? What to Do?,OK,2105.12195v3,2021,Joymallya Chakraborty; Suvodeep Majumder; Tim Menzies,Bias in Machine Learning Software: Why? How? What to do?,"ESEC/FSE'2021: The 29th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE), Athens, Greece, August 23-28, 2021"

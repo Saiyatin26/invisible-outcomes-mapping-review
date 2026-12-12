@@ -1,0 +1,118 @@
+{
+"Q00": {
+"query": "\"selective labels\" AND (\"machine learning\" OR algorithm OR classifier OR decision)",
+"records_retrieved": 134
+},
+"Q01": {
+"query": "\"selectively labeled\" AND (\"machine learning\" OR algorithm OR classifier OR decision)",
+"records_retrieved": 134
+},
+"Q02": {
+"query": "\"selective feedback\" AND (\"machine learning\" OR algorithm OR classifier OR decision)",
+"records_retrieved": 28
+},
+"Q03": {
+"query": "\"missing outcomes\" AND (\"machine learning\" OR algorithm OR classifier OR decision)",
+"records_retrieved": 187
+},
+"Q04": {
+"query": "\"unobserved outcomes\" AND (\"machine learning\" OR algorithm OR classifier OR decision)",
+"records_retrieved": 31
+},
+"Q05": {
+"query": "\"one-sided feedback\" AND (\"machine learning\" OR algorithm OR classifier OR decision)",
+"records_retrieved": 9
+},
+"Q06": {
+"query": "\"censored feedback\" AND (\"machine learning\" OR algorithm OR classifier OR decision)",
+"records_retrieved": 30
+},
+"Q07": {
+"query": "\"reject inference\" AND (\"credit scoring\" OR lending OR loan OR \"credit risk\")",
+"records_retrieved": 66
+},
+"Q08": {
+"query": "\"rejected applicants\" AND (\"credit scoring\" OR lending OR loan OR \"credit risk\")",
+"records_retrieved": 53
+},
+"Q09": {
+"query": "\"selection bias\" AND (\"credit scoring\" OR lending OR loan OR \"credit risk\")",
+"records_retrieved": 379
+},
+"Q10": {
+"query": "\"missing not at random\" AND (recommender OR recommendation OR \"implicit feedback\" OR ratings)",
+"records_retrieved": 156
+},
+"Q12": {
+"query": "\"exposure bias\" AND (recommender OR recommendation OR \"implicit feedback\" OR ratings)",
+"records_retrieved": 146
+},
+"Q13": {
+"query": "\"off-policy evaluation\" AND (\"contextual bandit\" OR \"logged data\" OR \"logging policy\" OR recommendation OR ranking)",
+"records_retrieved": 188
+},
+"Q14": {
+"query": "\"counterfactual evaluation\" AND (\"contextual bandit\" OR \"logged data\" OR \"logging policy\" OR recommendation OR ranking)",
+"records_retrieved": 67
+},
+"Q15": {
+"query": "\"off-policy learning\" AND (\"contextual bandit\" OR \"logged data\" OR \"logging policy\" OR recommendation OR ranking)",
+"records_retrieved": 54
+},
+"Q16": {
+"query": "\"bandit feedback\" AND (\"contextual bandit\" OR \"logged data\" OR \"logging policy\" OR recommendation OR ranking)",
+"records_retrieved": 93
+},
+"Q17": {
+"query": "\"counterfactual risk minimization\"",
+"records_retrieved": 30
+},
+"Q18": {
+"query": "\"logged bandit feedback\"",
+"records_retrieved": 21
+},
+"Q19": {
+"query": "\"treatment paradox\" AND (\"machine learning\" OR \"prediction model\" OR \"risk prediction\")",
+"records_retrieved": 7
+},
+"Q20": {
+"query": "\"treatment-masked\" AND (\"machine learning\" OR \"prediction model\" OR \"risk prediction\")",
+"records_retrieved": 0
+},
+"Q21": {
+"query": "\"label indeterminacy\" AND (\"machine learning\" OR \"prediction model\" OR \"risk prediction\")",
+"records_retrieved": 3
+},
+"Q22": {
+"query": "\"confounding by indication\" AND (\"machine learning\" OR \"prediction model\" OR \"risk prediction\")",
+"records_retrieved": 59
+},
+"Q23": {
+"query": "\"counterfactual prediction\" AND (\"machine learning\" OR \"prediction model\" OR \"risk prediction\")",
+"records_retrieved": 103
+},
+"Q25": {
+"query": "\"runaway feedback\"",
+"records_retrieved": 45
+},
+"Q26": {
+"query": "\"feedback loop\" AND (\"selective labels\" OR \"predictive policing\" OR \"label bias\" OR lending)",
+"records_retrieved": 264
+},
+"Q27": {
+"query": "fairness AND (\"selective labels\" OR \"missing outcomes\" OR \"unobserved outcomes\" OR \"counterfactual risk assessment\")",
+"records_retrieved": 34
+},
+"Q28": {
+"query": "fairness AND \"selection bias\" AND (classifier OR decision)",
+"records_retrieved": 97
+},
+"Q29": {
+"query": "\"selection bias\" AND (recommender OR recommendation OR \"collaborative filtering\" OR \"implicit feedback\")",
+"records_retrieved": 520
+},
+"Q31": {
+"query": "\"performative prediction\"",
+"records_retrieved": 116
+}
+}

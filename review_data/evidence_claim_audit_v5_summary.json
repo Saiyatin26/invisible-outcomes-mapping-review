@@ -1,0 +1,85 @@
+{
+ "population risk / fairness": {
+  "n": 10,
+  "estimand_stated": 3,
+  "identification_assumption_stated": 4,
+  "positivity_or_overlap_checked": 1,
+  "propensities_logged": 0,
+  "propensities_estimated": 1,
+  "sensitivity_or_bounds": 4,
+  "external_or_online_validation": 3,
+  "gt": {
+   "randomised/experimental": 1,
+   "simulated": 8,
+   "none": 1
+  }
+ },
+ "policy value": {
+  "n": 20,
+  "estimand_stated": 10,
+  "identification_assumption_stated": 3,
+  "positivity_or_overlap_checked": 6,
+  "propensities_logged": 6,
+  "propensities_estimated": 3,
+  "sensitivity_or_bounds": 0,
+  "external_or_online_validation": 11,
+  "gt": {
+   "simulated": 14,
+   "randomised/experimental": 6
+  }
+ },
+ "debiased preference or ranking": {
+  "n": 6,
+  "estimand_stated": 2,
+  "identification_assumption_stated": 1,
+  "positivity_or_overlap_checked": 0,
+  "propensities_logged": 0,
+  "propensities_estimated": 4,
+  "sensitivity_or_bounds": 2,
+  "external_or_online_validation": 3,
+  "gt": {
+   "randomised/experimental": 6
+  }
+ },
+ "counterfactual outcome": {
+  "n": 3,
+  "estimand_stated": 3,
+  "identification_assumption_stated": 2,
+  "positivity_or_overlap_checked": 1,
+  "propensities_logged": 0,
+  "propensities_estimated": 0,
+  "sensitivity_or_bounds": 1,
+  "external_or_online_validation": 1,
+  "gt": {
+   "simulated": 3
+  }
+ },
+ "deployment dynamics": {
+  "n": 1,
+  "estimand_stated": 0,
+  "identification_assumption_stated": 0,
+  "positivity_or_overlap_checked": 0,
+  "propensities_logged": 0,
+  "propensities_estimated": 0,
+  "sensitivity_or_bounds": 0,
+  "external_or_online_validation": 1,
+  "gt": {
+   "simulated": 1
+  }
+ },
+ "ALL": {
+  "n": 40,
+  "estimand_stated": 18,
+  "identification_assumption_stated": 10,
+  "positivity_or_overlap_checked": 8,
+  "propensities_logged": 6,
+  "propensities_estimated": 8,
+  "sensitivity_or_bounds": 7,
+  "external_or_online_validation": 19,
+  "gt": {
+   "randomised/experimental": 13,
+   "simulated": 26,
+   "none": 1
+  }
+ }
+}

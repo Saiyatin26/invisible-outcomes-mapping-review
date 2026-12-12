@@ -1,0 +1,55 @@
+The Selective Labels Problem: Evaluating Algorithmic Predictions in the Presence of Unobservables|Lakkaraju
+Human Decisions and Machine Predictions|Kleinberg
+Recommendations as Treatments: Debiasing Learning and Evaluation|Schnabel
+Batch learning from logged bandit feedback through counterfactual risk minimization|Swaminathan
+The self-normalized estimator for counterfactual learning|Swaminathan
+Doubly robust policy evaluation and optimization|Dudík
+Unbiased offline evaluation of contextual-bandit-based news article recommendation algorithms|Li
+Counterfactual reasoning and learning systems: the example of computational advertising|Bottou
+Counterfactual risk assessments, evaluation, and fairness|Coston
+Fair decisions despite imperfect predictions|Kilbertus
+Learning under selective labels in the presence of expert consistency|De-Arteaga
+Counterfactual Predictions under Runtime Confounding|Coston
+Characterizing fairness over the set of good models under selective labels|Coston
+Runaway feedback loops in predictive policing|Ensign
+Performative prediction|Perdomo
+Collaborative prediction and ranking with non-random missing data|Marlin
+Training and testing of recommender systems on data missing not at random|Steck
+Doubly robust joint learning for recommendation on data missing not at random|Wang
+Entire space multi-task model: an effective approach for estimating post-click conversion rate|Ma
+Unbiased learning-to-rank with biased feedback|Joachims
+Unbiased recommender learning from missing-not-at-random implicit feedback|Saito
+How algorithmic confounding in recommendation systems increases homogeneity and decreases utility|Chaney
+Sample selection bias as a specification error|Heckman
+Can reject inference ever work?|Hand
+Reject inference, augmentation, and sample selection|Banasik
+Fighting sampling bias: A framework for training and evaluating credit scoring models|Kozodoi
+Prediction meets causal inference: the role of treatment in clinical prediction models|van Geloven
+Equal opportunity in online classification with partial feedback|Bechavod
+Residual unfairness in fair machine learning from prejudiced data|Kallus
+To predict and serve?|Lum
+Decision-making under selective labels: Optimal finite-domain policies and beyond|Wei
+Bias and debias in recommender system: A survey and future directions|Chen
+Causal inference in recommender systems: A survey and future directions|Gao
+A case study of algorithm-assisted decision making in child maltreatment hotline screening decisions|Chouldechova
+Reject inference methods in credit scoring|Ehrhardt
+Deep generative models for reject inference in credit scoring|Mancisidor
+Asymmetric tri-training for debiasing missing-not-at-random explicit feedback|Saito
+Unbiased offline recommender evaluation for missing-not-at-random implicit feedback|Yang
+Balanced policy evaluation and learning|Kallus
+Policy learning with observational data|Athey
+Who should be treated? Empirical welfare maximization methods for treatment choice|Kitagawa
+Anatomy of the selection problem|Manski
+Open Bandit Dataset and Pipeline: Towards Realistic and Reproducible Off-Policy Evaluation|Saito
+Off-policy evaluation for slate recommendation|Swaminathan
+Counterfactual learning-to-rank for additive metrics and deep models|Agarwal
+Performative prediction: past and future|Hardt
+Feedback loops in machine learning: a study of their taxonomy|Pagan
+Delayed impact of fair machine learning|Liu
+Fairness in learning-based sequential decision algorithms: a survey|Zhang
+The Dynamics of selective labels|
+Learning from biased decisions EM pseudo-labels selective labels|
+Does AI help humans make better decisions? A statistical evaluation framework|Ben-Michael
+Prediction models with the treatment paradox|Cheong-See
+Algorithmic decision making with conditional fairness|
+Counterfactual evaluation of treatment assignment functions with networked observational data|

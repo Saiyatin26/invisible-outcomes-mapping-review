@@ -1,0 +1,39 @@
+# Screening corrections (v3, 2026-12-10): objective re-application of exclusion criterion E3 to ALL records
+# (included and excluded alike), following an internal methodological check.
+#
+# Objective E3 rule (replaces the earlier wording "venues of unverifiable quality", which was a judgement):
+#   E3a  theses and dissertations (any repository)
+#   E3b  records that are not peer-reviewed (preprints, working papers, repository items) AND have no abstract
+#        in the index, so that their content cannot be verified
+# Venue reputation is NOT an exclusion criterion any more; it is handled as a quality signal (Section 3.5).
+# Preprints with an abstract are assessed on content, whatever the server (arXiv, SSRN, Research Square,
+# Zenodo, Preprints.org, OSF, RePEc), and are flagged as preprints.
+# Peer-reviewed records without an abstract remain eligible and are coded from titles when unambiguous;
+# otherwise E4.
+#
+# Format: sid  old_status -> new_status  [codes if included: mechanism,method,assumption,contribution]  note
+# --- previously excluded as E3, now assessed on content ---
+229  E3 -> INCLUDE  A5,M0,NA,Meth   Zenodo preprint; closed-loop amplification of disparity (feedback loops)
+268  E3 -> INCLUDE  A5,M9,B1,Meth   journal article; post-deployment fairness monitoring under selective observation and feedback
+617  E3 -> INCLUDE  A1,M2,B1,Meth   preprint without venue; reject inference with semi-supervised methods
+1171 E3 -> INCLUDE  A3,M4,B3,Meth   journal article; enhanced exposure matrix factorisation (joint exposure model)
+1177 E3 -> INCLUDE  A3,M1,B1,Eval   journal article; IPS-weighted neural collaborative filtering vs tree models under exposure bias
+1198 E3 -> INCLUDE  A3,M1,B1,Meth   journal article; time-aware debiasing for selection bias in recommendation
+1180 E3 -> INCLUDE  A3,M9,B1,Eval   Preprints.org; oracle-based diagnosis of IPS debiasing on synthetic data
+1285 E3 -> INCLUDE  A2,M9,B2,Eval   journal article; IPS/SNIPS/DR off-policy evaluation on the Open Bandit Dataset
+1289 E3 -> INCLUDE  A2,M10,B2,App   journal article; conservative policy selection with OPE on the Open Bandit Dataset
+1531 E3 -> INCLUDE  A4,M9,B1,Eval   Zenodo preprint; stratified evaluation of counterfactual prediction models
+1580 E3 -> INCLUDE  A4,M0,NA,Pos    OSF preprint; position paper on counterfactual vs associational clinical prediction
+1674 E3 -> INCLUDE  A5,M0,B1,App    journal article; long-term effects of bias correction under feedback loops in credit scoring
+1893 E3 -> INCLUDE  A1,M9,NA,Theo   Zenodo article; exact benchmark for fairness auditing with selective labels
+2005 E3 -> INCLUDE  A1,M2,B1,Meth   conference paper without venue; ensemble reject inference
+1362 E3 -> E5                       Zenodo protocol; off-policy evaluation in multi-agent (sequential) environments
+# --- previously excluded as E4 ---
+182  E4 -> E3b                      SSRN, no abstract (non-peer-reviewed without abstract)
+# --- previously INCLUDED, now excluded under the same rule ---
+147  INCLUDE -> E3b                 SSRN preprint without abstract (was coded from title only)
+520  INCLUDE -> E3b                 SSRN preprint without abstract (was coded from title only)
+1511 INCLUDE -> E3a                 Master's thesis (Washington University in St. Louis repository)
+# --- remaining E3 records, unchanged, with their sub-reason ---
+211 E3b; 231 E3b; 236 E3b; 550 E3b; 608 E3b; 615 E3b; 627 E3b; 661 E3b; 1185 E3b; 1450 E3b  (SSRN, no abstract)
+607 E3b; 633 E3b (no venue, no abstract); 1082 E3b (Zenodo, no abstract); 614 E3a; 1367 E3a (theses)

@@ -1,0 +1,41 @@
+sid,arxiv,eligible_fulltext,mechanism_ok,assumption_check,eval_abstract_code,eval_fulltext,agree,fulltext_evidence
+2479,1910.07099,yes,yes,not checked,none,randomised/experimental,no,online A/B test with millions of users
+2481,2302.06141,yes,yes,not checked,randomised/experimental,randomised/experimental,yes,online A/B test (Alipay Search)
+929,2303.12973,yes,yes,not checked,none,randomised/experimental,no,missing-at-random test sets of Coat Yahoo!R3 and KuaiRand
+1301,1906.06211,yes,yes,not checked,simulated,simulated,yes,supervised-to-bandit conversion of multi-label data
+2283,2506.14439,yes,yes,not checked,simulated,randomised/experimental,no,synthetic data plus fully observed KuaiRec matrix
+2299,1901.00301,yes,yes,not checked,none,simulated,no,contextual-bandit feedback simulated from fully labelled examples
+1336,1805.08845,yes,yes,B1 confirmed (unconfoundedness stated),simulated,simulated,yes,synthetic data and simulated off-policy evaluation tasks
+1287,2002.00467,yes,yes,not checked,none,simulated,no,simulated user clicks on learning-to-rank data
+2145,2312.01457,yes,yes,not checked,simulated,simulated,yes,synthetic data and semi-synthetic twins data with hidden outcomes
+2360,2604.03772,yes,yes,B1 confirmed (positivity consistency unconfoundedness stated),simulated,simulated,yes,synthetic and semi-synthetic experiments
+2038,2405.15403,yes,yes,not checked,none,randomised/experimental,no,missing-at-random test sets of Coat and Yahoo!R3
+1386,2605.18509,yes,yes,not checked,none,randomised/experimental,no,synthetic data plus fully observed KuaiRec matrix
+2285,2212.04720,yes,yes,not checked,none,simulated,no,synthetic problems and simulated multi-user recommendation
+2310,2004.13106,yes,yes,not checked,randomised/experimental,randomised/experimental,yes,customer-facing online A/B tests
+2273,2405.05736,yes,yes,not checked,none,simulated,no,Open Bandit Pipeline simulation environment
+2374,2410.00509,yes,yes,not checked,simulated,simulated,yes,semi-synthetic TCGA data and simulated assignment policies
+1398,2608.11560,yes,yes,B2 confirmed (near-uniform randomised log),simulated,randomised/experimental,no,replay of a near-uniform randomised A/B log plus synthetic generator
+2558,2202.05049,yes,yes,not checked,simulated,simulated,yes,simulated examples
+2353,2006.16916,yes,yes,B1 confirmed (training ignorability stated),none,simulated,no,simulated data with varying confounding
+2216,2212.01925,yes,yes,B2 confirmed (known logging policy),none,simulated,no,two simulation experiments
+1369,2510.07635,yes,yes,not checked,none,simulated,no,semi-synthetic simulation from MovieLens-1M
+2028,2205.04701,yes,yes,not checked,none,randomised/experimental,no,missing-at-random test sets of Coat and Yahoo!R3
+2146,2603.21485,yes,yes,not checked,simulated,randomised/experimental,no,synthetic data plus fully observed KuaiRec matrix
+2250,2007.12719,yes,yes,not checked,simulated,simulated,yes,semi-synthetic simulation of rankers on learning-to-rank data
+1393,2611.11712,yes,yes,not checked,simulated,simulated,yes,synthetic experiments
+1390,2610.08677,yes,yes,not checked,simulated,simulated,yes,synthetic and semi-synthetic extreme-classification benchmarks
+2431,2404.19620,yes,yes,B1 confirmed (unconfoundedness under interference stated),simulated,randomised/experimental,no,semi-synthetic data plus missing-at-random test sets of Coat Yahoo!R3 and KuaiRec
+2344,2605.01302,uncertain,yes,not checked,simulated,simulated,yes,simulated user biases on a synthetic question-answering test set (link to decision-dependent observation is weak)
+2321,1502.02362,yes,yes,not checked,simulated,simulated,yes,bandit feedback simulated from multi-label data
+2259,2208.07671,yes,yes,not checked,none,randomised/experimental,no,randomised display data and online A/B tests
+403,2407.13009,yes,yes,B1 confirmed (self-labelling under ignorability),simulated,randomised/experimental,no,unbiased sample of randomly approved loans from a randomised controlled trial plus synthetic data
+202,2504.08151,yes,yes,B5 confirmed (bounded exploration),simulated,simulated,yes,synthetic data and real-world data with simulated selection
+208,2611.12713,yes,yes,B4 confirmed (sensitivity bounds under selection),none,simulated,no,controlled masking experiments on synthetic data
+1919,2306.07566,yes,yes,B5 confirmed (multiple decision-makers; identification conditions stated),none,simulated,no,numerical experiments with simulated selection
+36,2212.09844,yes,yes,B4 confirmed (bounded unobserved confounding),none,none,yes,real lending data with bounds; no ground truth for unselected units
+1937,2205.04790,yes,yes,B1 confirmed (ground truth independent of assignment given features),simulated,simulated,yes,synthetic and semi-synthetic real-world experiments
+1995,2110.13054,yes,yes,B5 confirmed (bounded exploration),simulated,simulated,yes,synthetic and real-world datasets with simulated selection
+24,1807.00905,yes,yes,B5 confirmed (expert consistency; positivity discussed),none,simulated,no,real child-welfare referrals with semi-synthetic labels
+1925,2605.22291,yes,yes,B1 confirmed (action independent of outcome given X and Z),randomised/experimental,simulated,no,semisynthetic environments (abstract code over-reported)
+1955,2511.11684,yes,yes,B3 confirmed (joint model of labels and decisions with unobservables),simulated,simulated,yes,synthetic data and real emergency-department records without ground truth for censored units

@@ -1,0 +1,29 @@
+# Manual coding (supersedes rule-based first pass). sid:method,assumption,contribution_type
+# method M0=problem analysis/characterisation, M1 reweighting, M2 outcome model/imputation/semi-supervised, M3 doubly/multiply robust,
+# M4 selection/joint model, M5 bounds/sensitivity/partial identification, M6 domain adaptation/representation, M7 exploration/online,
+# M8 auxiliary unbiased data/experts/design, M9 evaluation methodology/benchmark/dataset, M10 distributionally robust/pessimistic, R review
+# assumption B1 ignorability given X, B2 known/logged propensities, B3 parametric MNAR/selection model, B4 unobserved confounding allowed, B5 auxiliary data/exploration, NA not determinable
+# type Meth, Theo, Eval, App, Rev, Pos
+24:M8,B5,Meth 36:M5,B4,Meth 42:M2,B1,App 86:M6,B1,Meth 98:M0,B1,Theo 103:M7,B1,Theo 146:M5,B4,Theo 147:M6,NA,Meth 148:M7,B1,Theo 150:M5,B4,Eval
+156:M4,B3,Theo 181:M0,B1,Theo 202:M7,B5,Meth 205:M0,B1,Theo 206:M4,B3,Meth 208:M5,B4,Eval 210:M0,B1,App 217:M7,B5,Meth 237:M2,NA,App 320:M7,B1,Theo 324:M7,B1,Meth
+337:M2,B1,Meth 340:M6,B1,Meth 357:M2,B1,Meth 360:M2,B1,Meth 374:M2,B1,Meth 377:M4,B3,Meth 378:M2,B1,Meth 380:M2,B1,Meth 383:M2,B1,Meth 384:M2,B1,Meth
+390:R,NA,Rev 392:R,NA,Rev 396:M2,B1,Meth 403:M2,B1,Meth 405:M4,B3,Meth 408:M2,B1,Meth 411:M2,B1,Meth 413:M2,B1,Meth 426:M2,B1,Meth 427:M2,B1,App
+441:M2,B1,Meth 444:M2,B1,Meth 453:M2,B1,Meth 457:M6,B1,Meth 458:M9,B1,Eval 489:M1,B1,App 498:M2,B1,Meth 499:M8,B5,App 511:M2,B1,Meth 512:M2,B1,Meth
+520:M2,B1,Meth 521:M4,B3,Meth 524:M0,NA,App 537:M2,B1,Meth 559:M4,B3,Meth 606:M2,B1,Meth 609:M2,B1,Meth 610:M2,B1,Meth 611:M2,B3,Meth 612:M2,B1,Meth
+616:M4,B3,Meth 618:R,NA,Rev 619:M2,B1,Meth
+731:R,NA,Rev 771:M1,B1,Meth 808:M4,B1,Meth 817:M1,B1,Meth 827:M4,B3,Meth 829:M10,B1,Meth 831:M7,B1,Meth 850:M4,B1,Meth 851:M4,B1,Eval 863:M1,B1,Meth
+868:M9,B1,Eval 869:M2,NA,Meth 895:M2,B3,Meth 918:M4,NA,Meth 928:M7,B3,Theo 929:M1,B1,Meth 930:M4,B1,Meth 931:M4,B1,Meth 940:M1,B1,Meth 948:M1,B1,Meth
+958:M1,B1,Meth 959:M1,B1,Meth 974:M8,B5,Meth 975:M7,B1,Meth 978:M1,B1,Meth 989:M3,B3,Meth 993:M4,B1,Meth 995:M4,B1,Meth 1005:M2,B3,Meth 1011:M1,B1,Meth
+1012:M0,B1,Eval 1015:M7,NA,Meth 1016:M6,NA,Meth 1042:M3,B1,Meth 1045:M1,B1,Meth 1046:M1,B1,Meth 1049:M6,NA,Meth 1052:M4,B1,Meth 1072:M3,B3,Meth 1107:R,NA,Rev
+1117:M4,B1,Eval 1118:M1,B1,Meth 1120:M1,B2,Meth 1122:M6,B4,Meth 1124:M1,B1,Meth 1127:M1,B1,Meth 1129:M1,B1,Meth 1175:M9,B1,Eval 1176:R,NA,Rev 1197:M6,NA,Meth
+1199:M1,B1,Meth 1201:M3,B4,Meth 1203:M2,B4,Meth
+1279:M1,B2,Meth 1281:M3,B2,Theo 1282:M7,B1,Theo 1283:M9,B2,Eval 1287:M7,B2,Meth 1288:M1,B2,App 1290:M1,B2,Theo 1293:M3,B2,Meth 1295:M10,B2,Meth 1296:M1,B2,App
+1298:M1,B2,Meth 1299:M3,B2,Meth 1301:M10,B2,Meth 1303:M9,B2,Eval 1304:M3,B2,Meth 1305:M9,B2,Eval 1307:R,B2,Rev 1309:M1,B2,Meth 1310:M1,B2,Meth 1312:M1,B2,Meth
+1313:M2,B1,Meth 1314:M9,B2,Eval 1315:M2,B1,Eval 1316:M0,B2,Eval 1317:M1,B2,App 1319:M10,B2,Meth 1320:M9,B2,Eval 1321:M3,B2,Meth 1325:M8,B5,Meth 1326:M1,B2,Meth
+1329:M10,B2,Meth 1330:M2,B2,Eval 1331:M1,B2,Theo 1332:M1,B2,Theo 1333:M0,B2,App 1336:M2,B1,Meth 1337:M1,B2,Meth 1340:M1,B2,Theo 1341:M1,B5,Eval 1348:M1,B2,App
+1349:M1,B2,Meth 1350:M1,B2,App 1352:M1,B2,Eval 1355:M7,B5,App 1360:M5,B2,Meth 1361:M1,B2,Theo 1369:M7,B2,Meth 1370:M2,B1,Eval 1377:M7,B1,Theo 1380:M1,B2,Meth
+1381:M1,B2,Meth 1383:M3,B2,Meth 1384:M3,B2,Meth 1385:M1,B2,Meth 1386:M3,B2,Meth 1387:M1,B2,Meth 1388:M1,B2,Meth 1389:M8,B5,Meth 1390:M3,B2,Meth 1391:M2,B2,Meth
+1393:M1,B2,Meth 1394:M1,B1,App 1395:M1,B2,Meth 1396:M8,B5,Meth 1398:M9,B2,Eval 1399:M3,B2,Theo 1408:M9,B2,Eval 1440:M1,B2,Meth 1443:M2,NA,Meth 1449:M1,B2,App
+1451:M0,NA,Pos 1458:M0,B1,Pos 1459:M2,B5,App 1462:M2,B1,App 1467:M3,B1,Eval 1471:M2,B1,Meth 1511:M2,B1,App 1518:M0,B1,Pos 1520:M2,B1,App 1521:M8,B5,Eval
+1533:M0,B4,Eval 1536:M0,B1,Theo 1539:M5,B4,App 1572:M6,NA,Meth 1574:M0,NA,Pos
+1589:M0,B1,Theo 1642:M7,B1,Meth 1655:M7,B1,Theo 1672:M0,B1,Eval 1836:M2,NA,Meth 1838:M0,B1,Eval 1896:M0,NA,Eval 1898:R,NA,Rev

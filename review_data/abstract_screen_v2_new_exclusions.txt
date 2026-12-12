@@ -1,0 +1,18 @@
+# Abstract-screening exclusions among the 310 title-included new v2 records (codes as in abstract_screen_exclusions.txt)
+1986 E5
+2039 E1
+2075 E2
+2156 E5
+2204 E5
+2205 E5
+2222 E5
+2196 E5
+2268 E5
+2269 E5
+2270 E5
+2450 E1
+2352 E1
+2355 E1
+2370 E1
+2578 E1
+2005 E3

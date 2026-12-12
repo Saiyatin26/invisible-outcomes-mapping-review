@@ -1,0 +1,101 @@
+# Adjudication of disagreements between the first-pass decisions (AI-assisted) and the independent second
+# reviewer (second-reviewer workbook, kept privately by the authors), and the follow-up re-screening (v5, 2026-12-11).
+# Resolutions were proposed with the AI assistant, with reasons, and each was checked by the authors.
+#
+# ===== A. SCREENING DISAGREEMENTS (16 of 100) =====
+# item sid first second -> resolution : reason
+S003 2355 Exclude(E1)  Include -> INCLUDE A4,M1,B1,Meth : counterfactual outcome prediction to choose treatments under selective assignment (A4 definition)
+S011 2450 Exclude(E1)  Include -> INCLUDE A3,M3,B1,Meth : IPW/DR correction of users' self-selection in rating data
+S016 2447 Exclude(title) Include -> INCLUDE A3,M9,NA,Eval : full-flow dataset recording unexposed items across funnel stages, for selection-bias research
+S018 211  Exclude(E3)  Include -> EXCLUDE E3b : SSRN preprint without abstract (objective E3b rule)
+S019 2471 Exclude(title) Include -> INCLUDE A3,M2,B1,Meth : dyadic/collaborative-filtering model explicitly built to resist sample-selection bias
+S021 613  Exclude(E2)  Include -> EXCLUDE E2 : textbook chapter (tutorial) on sample bias and reject inference
+S023 2239 Exclude(title) Include -> INCLUDE A2,M7,B2,App : contextual-bandit field deployment with off-policy evaluation of nudge policies
+S027 2268 Exclude(E5)  Include -> EXCLUDE E5 : off-policy learning for long-term (sequential RL) rewards
+S031 1074 Exclude(E1)  Include -> INCLUDE A3,M2,NA,Meth : matrix completion that addresses ratings missing not at random
+S058 2191 Include      Exclude(E5) -> INCLUDE (unchanged) : covers contextual bandits as well as MDPs; E5 applies only to purely sequential RL
+S072 1836 Include      Exclude(E3) -> INCLUDE (unchanged) : journal article (Expert Systems with Applications) is peer-reviewed; E3b requires non-peer-reviewed
+S073 2172 Include      Exclude(E3) -> INCLUDE (unchanged) : conference paper (LNCS) is peer-reviewed; E3b does not apply
+S076 2370 Exclude(E1)  Include -> INCLUDE A4,M6,B1,App : counterfactual prediction under treatment to support employment decisions
+S078 1362 Exclude(E5)  Include -> EXCLUDE E5 : off-policy evaluation in multi-agent sequential environments
+S081 1512 Exclude(title) Include -> EXCLUDE E1 : review of causal ML in power systems; no decision-dependent observation
+S087 1342 Exclude(E1)  Include -> INCLUDE A2,M9,NA,Eval : offline A/B testing of slate recommenders validated against off-policy estimators
+#
+# ===== B. RE-SCREENING PROMPTED BY THE SCREENING DISAGREEMENTS =====
+# The sample suggested under-inclusion (5 of 8 sampled E1 exclusions and 3 of 40 sampled title exclusions overturned).
+# B1. All 48 E1/E2/E5 abstract-stage exclusions not in the sample were re-screened on title and abstract. Newly included:
+979  INCLUDE A3,M6,B1,Meth : multi-criteria causal recommendation correcting selection bias in user behaviour data
+818  INCLUDE A2,M6,B1,Meth : incentive-allocation (uplift) learning with selection bias in who received incentives
+1405 INCLUDE A2,M8,B2,Meth : design of the sampling (logging) policy for variance-optimal counterfactual A/B evaluation
+1135 INCLUDE A3,M2,B1,Meth : positive-unlabelled treatment of non-converted behaviours (sample selection bias)
+1083 INCLUDE A3,M2,B1,Meth : dual debiased recommendation for exposure bias
+# B2. Title-stage exclusions whose titles contain topic keywords (442 records; regex in scripts/code_studies_v5.py)
+#     were re-screened on title, and promising titles on abstract. The remaining 1603 title exclusions were not re-screened.
+1968 INCLUDE A2,M7,NA,Meth : bandits with missing outcomes (missingness of the chosen arm's reward)
+2001 DUPLICATE : preprint version of the already included Ehrhardt et al. (2021) review; counted once
+583  INCLUDE A1,M2,B1,Meth : memory-based reasoning for reject inference
+2080 INCLUDE A3,M1,B1,Meth : debiasing GNN neighbour aggregation against exposure bias
+2103 INCLUDE A3,M1,B1,Meth : debiased VAE collaborative filtering under exposure bias
+1182 INCLUDE A3,M1,B1,Meth : unbiased graph collaborative filtering under exposure bias
+2112 INCLUDE A3,M6,B1,Meth : causal-graph debiasing of exposure in task recommendation
+2114 INCLUDE A3,M6,B1,Meth : debiased point-of-interest recommendation (exposure and popularity bias)
+2123 INCLUDE A3,M1,B1,Meth : dual debiasing of pseudo-negatives caused by exposure bias
+2125 INCLUDE A3,M4,B1,Meth : sample selection bias in multi-stage pre-ranking
+2129 INCLUDE A3,M4,B3,Meth : click model correcting exposure bias in retrieval
+1392 INCLUDE A2,M9,B2,App  : off-policy evaluation (IPS, SNIPS, DR) of brand touchpoint policies
+1363 INCLUDE A2,M9,B2,Meth : automated optimisation of off-policy evaluation with LLM agents
+1364 INCLUDE A2,M1,B2,Meth : importance-sampling estimator for slate off-policy evaluation
+1400 INCLUDE A2,M9,B2,Eval : simulation-based validation of multivariate off-policy evaluation
+1403 INCLUDE A2,M3,B1,App  : doubly robust off-policy evaluation of clinic triage policies
+1406 INCLUDE A2,M1,B1,App  : off-policy evaluation of fertiliser-subsidy targeting
+1420 INCLUDE A2,M10,B2,App : conservative policy selection using randomised uplift data
+2215 INCLUDE A2,M9,NA,Eval : gaps between offline (counterfactual) and online evaluation metrics
+2261 INCLUDE A2,M9,B2,Meth : counterfactual credit attribution for debiased interleaving
+2434 INCLUDE A3,M6,B1,Meth : causal fusion against users' selection bias
+2443 INCLUDE A3,M9,B5,Eval : dataset of pre-choice beliefs for unconsumed items
+981  INCLUDE A3,M6,B1,Meth : deconfounded matching under uploaders' selection bias
+2467 INCLUDE A3,M4,B1,Meth : entire-space multi-task (ESMM) conversion modelling
+2469 INCLUDE A3,M4,B1,Meth : conversion-rate prediction addressing sample selection bias
+2478 INCLUDE A3,M4,B1,Meth : user retention modelling addressing self-selection bias
+2486 INCLUDE A3,M1,B1,Meth : full-stage learning to rank correcting stage-wise selection bias
+2491 INCLUDE A3,M4,B1,Meth : post-click conversion prediction addressing selection bias
+2499 INCLUDE A3,M4,B1,Meth : post-click conversion prediction addressing selection bias in click space
+2463 INCLUDE A3,M4,B1,Meth : pre-ranking addressing sample selection bias
+#
+# ===== C. CODING DISAGREEMENTS (50 coded studies) — final codes (mechanism,assumption,method) =====
+C001 2152 A2,B1,M3 : double/debiased ML with estimated propensities (second reviewer)
+C003 2120 A3,B1,M6 : backdoor adjustment inside graph representations (second)
+C004 2349 A2,B2,M3 : IPS and DR; DR is the primary estimator (second)
+C006 2387 A5,NA,M9 : simulation framework; no identifying assumption (second)
+C007 831  A5,B5,M7 : amplification over repeated rounds is central (priority rule); exploration (second)
+C008 2344 A2,NA,M2 : simulated perturbations; no identifying assumption (compromise)
+C009 1536 A4,B1,M0 : analysis of conditions for a design, no new estimator (first)
+C011 2221 A2,NA,R  : reviews/tutorials take NA (codebook) (second)
+C014 2429 A3,B1,M9 : popularity-debiased evaluation metric (second)
+C015 1012 A3,NA,M9 : simulation study of selection bias (second)
+C019 2285 A2,B2,M10 : pessimistic hierarchical off-policy optimisation (second)
+C022 2195 A2,B1,M3 : censoring weights estimated under ignorable censoring (second)
+C023 1045 A3,B4,M6 : latent-confounder representation (second)
+C024 427  A1,B1,M9 : empirical comparison of reject-inference methods (second)
+C025 2273 A2,B2,M3 : control-variate (doubly robust-type) corrections (second)
+C026 2564 A5,NA,M0 : theoretical framework (assumption from second, method from first)
+C027 2062 A3,B4,M2 : matrix completion (second)
+C028 1989 A1,B5,M7 : exploration (codebook B5) (second)
+C029 1992 A2,B5,M7 : exploration (second)
+C031 1336 A2,B1,M2 : evaluated on off-policy evaluation tasks; outcome modelling (first)
+C032 2493 A3,B5,M8 : auxiliary randomised data is the primary device (first)
+C033 1539 A1,B1,M9 : bail detention hides outcomes (A1); comparative evaluation (second)
+C034 1395 A2,B2,M3 : logged propensities; weights plus reward model (compromise)
+C036 1303 A2,B2,M9 : dataset with uniformly randomised logging (first)
+C037 610  A1,B1,M6 : representation fusion of accepted and rejected applicants (second)
+C042 2250 A2,B2,M8 : logging-policy design (method from second, assumption from first)
+C043 1984 A1,B5,M7 : exploration (second)
+C045 2374 A4,B1,M9 : benchmark of assignment biases (second)
+C046 1387 A2,B2,M2 : model-based (amortised) estimator on logged data (compromise)
+C047 1925 A1,B1,M2 : label predictor is the primary contribution (second)
+C048 1987 A1,B5,M7 : exploration (second)
+C050 2526 A5,NA,M0 : theoretical analysis (second)
+#
+# ===== D. SYSTEMATIC CODEBOOK-CONSISTENCY RECODES prompted by the second reviewer =====
+# D1. Reviews (method R) always take assumption NA (codebook Section 2).
+# D2. Exploration/online-learning studies (method M7) previously coded B1 are recoded B5 (codebook: B5 includes exploration).

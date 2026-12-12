@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.openalex_key
+output/*
+!output/.gitkeep

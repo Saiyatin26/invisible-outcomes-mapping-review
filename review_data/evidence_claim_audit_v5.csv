@@ -1,0 +1,41 @@
+sid,mechanism,claim_type,ground_truth_source,estimand_stated,identification_assumption_stated,positivity_or_overlap_checked,propensities_logged,propensities_estimated,sensitivity_or_bounds,external_or_online_validation
+2479,A3,debiased preference or ranking,randomised/experimental,not found,not found,not found,not found,not found,not found,reported
+2481,A3,debiased preference or ranking,randomised/experimental,not found,not found,not found,not found,not found,not found,reported
+929,A3,debiased preference or ranking,randomised/experimental,reported,not found,not found,not found,reported,not found,reported
+1301,A2,policy value,simulated,not found,not found,not found,not found,not found,not found,not found
+2283,A2,policy value,randomised/experimental,reported,not found,not found,reported,not found,not found,reported
+2299,A2,policy value,simulated,not found,not found,reported,not found,not found,not found,not found
+1336,A2,policy value,simulated,reported,reported,not found,not found,not found,not found,not found
+1287,A2,policy value,simulated,not found,not found,not found,not found,reported,not found,reported
+2145,A2,policy value,simulated,reported,not found,not found,not found,not found,not found,not found
+2360,A4,counterfactual outcome,simulated,reported,reported,not found,not found,not found,reported,not found
+2038,A3,debiased preference or ranking,randomised/experimental,not found,not found,not found,not found,reported,not found,not found
+1386,A2,policy value,randomised/experimental,reported,not found,reported,reported,not found,not found,not found
+2285,A2,policy value,simulated,not found,not found,not found,not found,not found,not found,not found
+2310,A2,policy value,randomised/experimental,not found,not found,not found,not found,not found,not found,reported
+2273,A2,policy value,simulated,reported,reported,not found,reported,not found,not found,not found
+2374,A4,counterfactual outcome,simulated,reported,reported,reported,not found,not found,not found,reported
+1398,A2,policy value,randomised/experimental,reported,not found,reported,reported,not found,not found,reported
+2558,A5,deployment dynamics,simulated,not found,not found,not found,not found,not found,not found,reported
+2353,A4,counterfactual outcome,simulated,reported,not found,not found,not found,not found,not found,not found
+2216,A2,policy value,simulated,not found,not found,reported,not found,not found,not found,reported
+1369,A2,policy value,simulated,reported,not found,not found,reported,not found,not found,reported
+2028,A3,debiased preference or ranking,randomised/experimental,not found,not found,not found,not found,reported,reported,not found
+2146,A2,policy value,randomised/experimental,reported,not found,reported,not found,not found,not found,reported
+2250,A2,policy value,simulated,not found,not found,not found,not found,not found,not found,reported
+1393,A2,policy value,simulated,reported,not found,not found,reported,reported,not found,not found
+1390,A2,policy value,simulated,reported,reported,reported,not found,not found,not found,reported
+2431,A3,debiased preference or ranking,randomised/experimental,reported,reported,not found,not found,reported,reported,not found
+2344,A2,policy value,simulated,not found,not found,not found,not found,not found,not found,not found
+2321,A2,policy value,simulated,not found,not found,not found,not found,not found,not found,reported
+2259,A2,policy value,randomised/experimental,not found,not found,not found,not found,reported,not found,reported
+403,A1,population risk / fairness,randomised/experimental,not found,not found,not found,not found,not found,reported,reported
+202,A1,population risk / fairness,simulated,not found,not found,not found,not found,not found,not found,not found
+208,A1,population risk / fairness,simulated,reported,reported,not found,not found,not found,reported,not found
+1919,A1,population risk / fairness,simulated,reported,not found,not found,not found,not found,reported,reported
+36,A1,population risk / fairness,none,reported,reported,reported,not found,reported,reported,not found
+1937,A1,population risk / fairness,simulated,not found,not found,not found,not found,not found,not found,reported
+1995,A1,population risk / fairness,simulated,not found,not found,not found,not found,not found,not found,not found
+24,A1,population risk / fairness,simulated,not found,reported,not found,not found,not found,not found,not found
+1925,A1,population risk / fairness,simulated,not found,reported,not found,not found,not found,not found,not found
+1955,A1,population risk / fairness,simulated,not found,not found,not found,not found,not found,not found,not found

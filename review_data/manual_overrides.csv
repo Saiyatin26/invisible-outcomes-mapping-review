@@ -1,0 +1,631 @@
+sid,field,value
+24,method_primary,M8 auxiliary unbiased data/experts/design
+24,assumption,B5 auxiliary data/exploration
+24,contribution_type,Meth
+36,method_primary,M5 bounds/sensitivity/partial identification
+36,assumption,B4 unobserved confounding allowed
+36,contribution_type,Meth
+42,method_primary,M2 outcome model/imputation/semi-supervised
+42,assumption,B1 ignorability given covariates
+42,contribution_type,App
+86,method_primary,M6 domain adaptation/representation
+86,assumption,B1 ignorability given covariates
+86,contribution_type,Meth
+98,method_primary,M0 problem analysis
+98,assumption,B1 ignorability given covariates
+98,contribution_type,Theo
+103,method_primary,M7 exploration/online learning
+103,assumption,B1 ignorability given covariates
+103,contribution_type,Theo
+146,method_primary,M5 bounds/sensitivity/partial identification
+146,assumption,B4 unobserved confounding allowed
+146,contribution_type,Theo
+147,method_primary,M6 domain adaptation/representation
+147,assumption,not determinable
+147,contribution_type,Meth
+148,method_primary,M7 exploration/online learning
+148,assumption,B1 ignorability given covariates
+148,contribution_type,Theo
+150,method_primary,M5 bounds/sensitivity/partial identification
+150,assumption,B4 unobserved confounding allowed
+150,contribution_type,Eval
+156,method_primary,M4 selection/joint model
+156,assumption,B3 parametric MNAR/selection model
+156,contribution_type,Theo
+181,method_primary,M0 problem analysis
+181,assumption,B1 ignorability given covariates
+181,contribution_type,Theo
+202,method_primary,M7 exploration/online learning
+202,assumption,B5 auxiliary data/exploration
+202,contribution_type,Meth
+205,method_primary,M0 problem analysis
+205,assumption,B1 ignorability given covariates
+205,contribution_type,Theo
+206,method_primary,M4 selection/joint model
+206,assumption,B3 parametric MNAR/selection model
+206,contribution_type,Meth
+208,method_primary,M5 bounds/sensitivity/partial identification
+208,assumption,B4 unobserved confounding allowed
+208,contribution_type,Eval
+210,method_primary,M0 problem analysis
+210,assumption,B1 ignorability given covariates
+210,contribution_type,App
+217,method_primary,M7 exploration/online learning
+217,assumption,B5 auxiliary data/exploration
+217,contribution_type,Meth
+237,method_primary,M2 outcome model/imputation/semi-supervised
+237,assumption,not determinable
+237,contribution_type,App
+320,method_primary,M7 exploration/online learning
+320,assumption,B1 ignorability given covariates
+320,contribution_type,Theo
+324,method_primary,M7 exploration/online learning
+324,assumption,B1 ignorability given covariates
+324,contribution_type,Meth
+337,method_primary,M2 outcome model/imputation/semi-supervised
+337,assumption,B1 ignorability given covariates
+337,contribution_type,Meth
+340,method_primary,M6 domain adaptation/representation
+340,assumption,B1 ignorability given covariates
+340,contribution_type,Meth
+357,method_primary,M2 outcome model/imputation/semi-supervised
+357,assumption,B1 ignorability given covariates
+357,contribution_type,Meth
+360,method_primary,M2 outcome model/imputation/semi-supervised
+360,assumption,B1 ignorability given covariates
+360,contribution_type,Meth
+374,method_primary,M2 outcome model/imputation/semi-supervised
+374,assumption,B1 ignorability given covariates
+374,contribution_type,Meth
+377,method_primary,M4 selection/joint model
+377,assumption,B3 parametric MNAR/selection model
+377,contribution_type,Meth
+378,method_primary,M2 outcome model/imputation/semi-supervised
+378,assumption,B1 ignorability given covariates
+378,contribution_type,Meth
+380,method_primary,M2 outcome model/imputation/semi-supervised
+380,assumption,B1 ignorability given covariates
+380,contribution_type,Meth
+383,method_primary,M2 outcome model/imputation/semi-supervised
+383,assumption,B1 ignorability given covariates
+383,contribution_type,Meth
+384,method_primary,M2 outcome model/imputation/semi-supervised
+384,assumption,B1 ignorability given covariates
+384,contribution_type,Meth
+390,method_primary,R review/survey
+390,assumption,not determinable
+390,contribution_type,Rev
+392,method_primary,R review/survey
+392,assumption,not determinable
+392,contribution_type,Rev
+396,method_primary,M2 outcome model/imputation/semi-supervised
+396,assumption,B1 ignorability given covariates
+396,contribution_type,Meth
+403,method_primary,M2 outcome model/imputation/semi-supervised
+403,assumption,B1 ignorability given covariates
+403,contribution_type,Meth
+405,method_primary,M4 selection/joint model
+405,assumption,B3 parametric MNAR/selection model
+405,contribution_type,Meth
+408,method_primary,M2 outcome model/imputation/semi-supervised
+408,assumption,B1 ignorability given covariates
+408,contribution_type,Meth
+411,method_primary,M2 outcome model/imputation/semi-supervised
+411,assumption,B1 ignorability given covariates
+411,contribution_type,Meth
+413,method_primary,M2 outcome model/imputation/semi-supervised
+413,assumption,B1 ignorability given covariates
+413,contribution_type,Meth
+426,method_primary,M2 outcome model/imputation/semi-supervised
+426,assumption,B1 ignorability given covariates
+426,contribution_type,Meth
+427,method_primary,M2 outcome model/imputation/semi-supervised
+427,assumption,B1 ignorability given covariates
+427,contribution_type,App
+441,method_primary,M2 outcome model/imputation/semi-supervised
+441,assumption,B1 ignorability given covariates
+441,contribution_type,Meth
+444,method_primary,M2 outcome model/imputation/semi-supervised
+444,assumption,B1 ignorability given covariates
+444,contribution_type,Meth
+453,method_primary,M2 outcome model/imputation/semi-supervised
+453,assumption,B1 ignorability given covariates
+453,contribution_type,Meth
+457,method_primary,M6 domain adaptation/representation
+457,assumption,B1 ignorability given covariates
+457,contribution_type,Meth
+458,method_primary,M9 evaluation methodology/benchmark
+458,assumption,B1 ignorability given covariates
+458,contribution_type,Eval
+489,method_primary,M1 reweighting (IPS/IPW)
+489,assumption,B1 ignorability given covariates
+489,contribution_type,App
+498,method_primary,M2 outcome model/imputation/semi-supervised
+498,assumption,B1 ignorability given covariates
+498,contribution_type,Meth
+499,method_primary,M8 auxiliary unbiased data/experts/design
+499,assumption,B5 auxiliary data/exploration
+499,contribution_type,App
+511,method_primary,M2 outcome model/imputation/semi-supervised
+511,assumption,B1 ignorability given covariates
+511,contribution_type,Meth
+512,method_primary,M2 outcome model/imputation/semi-supervised
+512,assumption,B1 ignorability given covariates
+512,contribution_type,Meth
+520,method_primary,M2 outcome model/imputation/semi-supervised
+520,assumption,B1 ignorability given covariates
+520,contribution_type,Meth
+521,method_primary,M4 selection/joint model
+521,assumption,B3 parametric MNAR/selection model
+521,contribution_type,Meth
+524,method_primary,M0 problem analysis
+524,assumption,not determinable
+524,contribution_type,App
+537,method_primary,M2 outcome model/imputation/semi-supervised
+537,assumption,B1 ignorability given covariates
+537,contribution_type,Meth
+559,method_primary,M4 selection/joint model
+559,assumption,B3 parametric MNAR/selection model
+559,contribution_type,Meth
+606,method_primary,M2 outcome model/imputation/semi-supervised
+606,assumption,B1 ignorability given covariates
+606,contribution_type,Meth
+609,method_primary,M2 outcome model/imputation/semi-supervised
+609,assumption,B1 ignorability given covariates
+609,contribution_type,Meth
+610,method_primary,M2 outcome model/imputation/semi-supervised
+610,assumption,B1 ignorability given covariates
+610,contribution_type,Meth
+611,method_primary,M2 outcome model/imputation/semi-supervised
+611,assumption,B3 parametric MNAR/selection model
+611,contribution_type,Meth
+612,method_primary,M2 outcome model/imputation/semi-supervised
+612,assumption,B1 ignorability given covariates
+612,contribution_type,Meth
+616,method_primary,M4 selection/joint model
+616,assumption,B3 parametric MNAR/selection model
+616,contribution_type,Meth
+618,method_primary,R review/survey
+618,assumption,not determinable
+618,contribution_type,Rev
+619,method_primary,M2 outcome model/imputation/semi-supervised
+619,assumption,B1 ignorability given covariates
+619,contribution_type,Meth
+731,method_primary,R review/survey
+731,assumption,not determinable
+731,contribution_type,Rev
+771,method_primary,M1 reweighting (IPS/IPW)
+771,assumption,B1 ignorability given covariates
+771,contribution_type,Meth
+808,method_primary,M4 selection/joint model
+808,assumption,B1 ignorability given covariates
+808,contribution_type,Meth
+817,method_primary,M1 reweighting (IPS/IPW)
+817,assumption,B1 ignorability given covariates
+817,contribution_type,Meth
+827,method_primary,M4 selection/joint model
+827,assumption,B3 parametric MNAR/selection model
+827,contribution_type,Meth
+829,method_primary,M10 distributionally robust/pessimistic
+829,assumption,B1 ignorability given covariates
+829,contribution_type,Meth
+831,method_primary,M7 exploration/online learning
+831,assumption,B1 ignorability given covariates
+831,contribution_type,Meth
+850,method_primary,M4 selection/joint model
+850,assumption,B1 ignorability given covariates
+850,contribution_type,Meth
+851,method_primary,M4 selection/joint model
+851,assumption,B1 ignorability given covariates
+851,contribution_type,Eval
+863,method_primary,M1 reweighting (IPS/IPW)
+863,assumption,B1 ignorability given covariates
+863,contribution_type,Meth
+868,method_primary,M9 evaluation methodology/benchmark
+868,assumption,B1 ignorability given covariates
+868,contribution_type,Eval
+869,method_primary,M2 outcome model/imputation/semi-supervised
+869,assumption,not determinable
+869,contribution_type,Meth
+895,method_primary,M2 outcome model/imputation/semi-supervised
+895,assumption,B3 parametric MNAR/selection model
+895,contribution_type,Meth
+918,method_primary,M4 selection/joint model
+918,assumption,not determinable
+918,contribution_type,Meth
+928,method_primary,M7 exploration/online learning
+928,assumption,B3 parametric MNAR/selection model
+928,contribution_type,Theo
+929,method_primary,M1 reweighting (IPS/IPW)
+929,assumption,B1 ignorability given covariates
+929,contribution_type,Meth
+930,method_primary,M4 selection/joint model
+930,assumption,B1 ignorability given covariates
+930,contribution_type,Meth
+931,method_primary,M4 selection/joint model
+931,assumption,B1 ignorability given covariates
+931,contribution_type,Meth
+940,method_primary,M1 reweighting (IPS/IPW)
+940,assumption,B1 ignorability given covariates
+940,contribution_type,Meth
+948,method_primary,M1 reweighting (IPS/IPW)
+948,assumption,B1 ignorability given covariates
+948,contribution_type,Meth
+958,method_primary,M1 reweighting (IPS/IPW)
+958,assumption,B1 ignorability given covariates
+958,contribution_type,Meth
+959,method_primary,M1 reweighting (IPS/IPW)
+959,assumption,B1 ignorability given covariates
+959,contribution_type,Meth
+974,method_primary,M8 auxiliary unbiased data/experts/design
+974,assumption,B5 auxiliary data/exploration
+974,contribution_type,Meth
+975,method_primary,M7 exploration/online learning
+975,assumption,B1 ignorability given covariates
+975,contribution_type,Meth
+978,method_primary,M1 reweighting (IPS/IPW)
+978,assumption,B1 ignorability given covariates
+978,contribution_type,Meth
+989,method_primary,M3 doubly/multiply robust
+989,assumption,B3 parametric MNAR/selection model
+989,contribution_type,Meth
+993,method_primary,M4 selection/joint model
+993,assumption,B1 ignorability given covariates
+993,contribution_type,Meth
+995,method_primary,M4 selection/joint model
+995,assumption,B1 ignorability given covariates
+995,contribution_type,Meth
+1005,method_primary,M2 outcome model/imputation/semi-supervised
+1005,assumption,B3 parametric MNAR/selection model
+1005,contribution_type,Meth
+1011,method_primary,M1 reweighting (IPS/IPW)
+1011,assumption,B1 ignorability given covariates
+1011,contribution_type,Meth
+1012,method_primary,M0 problem analysis
+1012,assumption,B1 ignorability given covariates
+1012,contribution_type,Eval
+1015,method_primary,M7 exploration/online learning
+1015,assumption,not determinable
+1015,contribution_type,Meth
+1016,method_primary,M6 domain adaptation/representation
+1016,assumption,not determinable
+1016,contribution_type,Meth
+1042,method_primary,M3 doubly/multiply robust
+1042,assumption,B1 ignorability given covariates
+1042,contribution_type,Meth
+1045,method_primary,M1 reweighting (IPS/IPW)
+1045,assumption,B1 ignorability given covariates
+1045,contribution_type,Meth
+1046,method_primary,M1 reweighting (IPS/IPW)
+1046,assumption,B1 ignorability given covariates
+1046,contribution_type,Meth
+1049,method_primary,M6 domain adaptation/representation
+1049,assumption,not determinable
+1049,contribution_type,Meth
+1052,method_primary,M4 selection/joint model
+1052,assumption,B1 ignorability given covariates
+1052,contribution_type,Meth
+1072,method_primary,M3 doubly/multiply robust
+1072,assumption,B3 parametric MNAR/selection model
+1072,contribution_type,Meth
+1107,method_primary,R review/survey
+1107,assumption,not determinable
+1107,contribution_type,Rev
+1117,method_primary,M4 selection/joint model
+1117,assumption,B1 ignorability given covariates
+1117,contribution_type,Eval
+1118,method_primary,M1 reweighting (IPS/IPW)
+1118,assumption,B1 ignorability given covariates
+1118,contribution_type,Meth
+1120,method_primary,M1 reweighting (IPS/IPW)
+1120,assumption,B2 known/logged propensities
+1120,contribution_type,Meth
+1122,method_primary,M6 domain adaptation/representation
+1122,assumption,B4 unobserved confounding allowed
+1122,contribution_type,Meth
+1124,method_primary,M1 reweighting (IPS/IPW)
+1124,assumption,B1 ignorability given covariates
+1124,contribution_type,Meth
+1127,method_primary,M1 reweighting (IPS/IPW)
+1127,assumption,B1 ignorability given covariates
+1127,contribution_type,Meth
+1129,method_primary,M1 reweighting (IPS/IPW)
+1129,assumption,B1 ignorability given covariates
+1129,contribution_type,Meth
+1175,method_primary,M9 evaluation methodology/benchmark
+1175,assumption,B1 ignorability given covariates
+1175,contribution_type,Eval
+1176,method_primary,R review/survey
+1176,assumption,not determinable
+1176,contribution_type,Rev
+1197,method_primary,M6 domain adaptation/representation
+1197,assumption,not determinable
+1197,contribution_type,Meth
+1199,method_primary,M1 reweighting (IPS/IPW)
+1199,assumption,B1 ignorability given covariates
+1199,contribution_type,Meth
+1201,method_primary,M3 doubly/multiply robust
+1201,assumption,B4 unobserved confounding allowed
+1201,contribution_type,Meth
+1203,method_primary,M2 outcome model/imputation/semi-supervised
+1203,assumption,B4 unobserved confounding allowed
+1203,contribution_type,Meth
+1279,method_primary,M1 reweighting (IPS/IPW)
+1279,assumption,B2 known/logged propensities
+1279,contribution_type,Meth
+1281,method_primary,M3 doubly/multiply robust
+1281,assumption,B2 known/logged propensities
+1281,contribution_type,Theo
+1282,method_primary,M7 exploration/online learning
+1282,assumption,B1 ignorability given covariates
+1282,contribution_type,Theo
+1283,method_primary,M9 evaluation methodology/benchmark
+1283,assumption,B2 known/logged propensities
+1283,contribution_type,Eval
+1287,method_primary,M7 exploration/online learning
+1287,assumption,B2 known/logged propensities
+1287,contribution_type,Meth
+1288,method_primary,M1 reweighting (IPS/IPW)
+1288,assumption,B2 known/logged propensities
+1288,contribution_type,App
+1290,method_primary,M1 reweighting (IPS/IPW)
+1290,assumption,B2 known/logged propensities
+1290,contribution_type,Theo
+1293,method_primary,M3 doubly/multiply robust
+1293,assumption,B2 known/logged propensities
+1293,contribution_type,Meth
+1295,method_primary,M10 distributionally robust/pessimistic
+1295,assumption,B2 known/logged propensities
+1295,contribution_type,Meth
+1296,method_primary,M1 reweighting (IPS/IPW)
+1296,assumption,B2 known/logged propensities
+1296,contribution_type,App
+1298,method_primary,M1 reweighting (IPS/IPW)
+1298,assumption,B2 known/logged propensities
+1298,contribution_type,Meth
+1299,method_primary,M3 doubly/multiply robust
+1299,assumption,B2 known/logged propensities
+1299,contribution_type,Meth
+1301,method_primary,M10 distributionally robust/pessimistic
+1301,assumption,B2 known/logged propensities
+1301,contribution_type,Meth
+1303,method_primary,M9 evaluation methodology/benchmark
+1303,assumption,B2 known/logged propensities
+1303,contribution_type,Eval
+1304,method_primary,M3 doubly/multiply robust
+1304,assumption,B2 known/logged propensities
+1304,contribution_type,Meth
+1305,method_primary,M9 evaluation methodology/benchmark
+1305,assumption,B2 known/logged propensities
+1305,contribution_type,Eval
+1307,method_primary,R review/survey
+1307,assumption,B2 known/logged propensities
+1307,contribution_type,Rev
+1309,method_primary,M1 reweighting (IPS/IPW)
+1309,assumption,B2 known/logged propensities
+1309,contribution_type,Meth
+1310,method_primary,M1 reweighting (IPS/IPW)
+1310,assumption,B2 known/logged propensities
+1310,contribution_type,Meth
+1312,method_primary,M1 reweighting (IPS/IPW)
+1312,assumption,B2 known/logged propensities
+1312,contribution_type,Meth
+1313,method_primary,M2 outcome model/imputation/semi-supervised
+1313,assumption,B1 ignorability given covariates
+1313,contribution_type,Meth
+1314,method_primary,M9 evaluation methodology/benchmark
+1314,assumption,B2 known/logged propensities
+1314,contribution_type,Eval
+1315,method_primary,M2 outcome model/imputation/semi-supervised
+1315,assumption,B1 ignorability given covariates
+1315,contribution_type,Eval
+1316,method_primary,M0 problem analysis
+1316,assumption,B2 known/logged propensities
+1316,contribution_type,Eval
+1317,method_primary,M1 reweighting (IPS/IPW)
+1317,assumption,B2 known/logged propensities
+1317,contribution_type,App
+1319,method_primary,M10 distributionally robust/pessimistic
+1319,assumption,B2 known/logged propensities
+1319,contribution_type,Meth
+1320,method_primary,M9 evaluation methodology/benchmark
+1320,assumption,B2 known/logged propensities
+1320,contribution_type,Eval
+1321,method_primary,M3 doubly/multiply robust
+1321,assumption,B2 known/logged propensities
+1321,contribution_type,Meth
+1325,method_primary,M8 auxiliary unbiased data/experts/design
+1325,assumption,B5 auxiliary data/exploration
+1325,contribution_type,Meth
+1326,method_primary,M1 reweighting (IPS/IPW)
+1326,assumption,B2 known/logged propensities
+1326,contribution_type,Meth
+1329,method_primary,M10 distributionally robust/pessimistic
+1329,assumption,B2 known/logged propensities
+1329,contribution_type,Meth
+1330,method_primary,M2 outcome model/imputation/semi-supervised
+1330,assumption,B2 known/logged propensities
+1330,contribution_type,Eval
+1331,method_primary,M1 reweighting (IPS/IPW)
+1331,assumption,B2 known/logged propensities
+1331,contribution_type,Theo
+1332,method_primary,M1 reweighting (IPS/IPW)
+1332,assumption,B2 known/logged propensities
+1332,contribution_type,Theo
+1333,method_primary,M0 problem analysis
+1333,assumption,B2 known/logged propensities
+1333,contribution_type,App
+1336,method_primary,M2 outcome model/imputation/semi-supervised
+1336,assumption,B1 ignorability given covariates
+1336,contribution_type,Meth
+1337,method_primary,M1 reweighting (IPS/IPW)
+1337,assumption,B2 known/logged propensities
+1337,contribution_type,Meth
+1340,method_primary,M1 reweighting (IPS/IPW)
+1340,assumption,B2 known/logged propensities
+1340,contribution_type,Theo
+1341,method_primary,M1 reweighting (IPS/IPW)
+1341,assumption,B5 auxiliary data/exploration
+1341,contribution_type,Eval
+1348,method_primary,M1 reweighting (IPS/IPW)
+1348,assumption,B2 known/logged propensities
+1348,contribution_type,App
+1349,method_primary,M1 reweighting (IPS/IPW)
+1349,assumption,B2 known/logged propensities
+1349,contribution_type,Meth
+1350,method_primary,M1 reweighting (IPS/IPW)
+1350,assumption,B2 known/logged propensities
+1350,contribution_type,App
+1352,method_primary,M1 reweighting (IPS/IPW)
+1352,assumption,B2 known/logged propensities
+1352,contribution_type,Eval
+1355,method_primary,M7 exploration/online learning
+1355,assumption,B5 auxiliary data/exploration
+1355,contribution_type,App
+1360,method_primary,M5 bounds/sensitivity/partial identification
+1360,assumption,B2 known/logged propensities
+1360,contribution_type,Meth
+1361,method_primary,M1 reweighting (IPS/IPW)
+1361,assumption,B2 known/logged propensities
+1361,contribution_type,Theo
+1369,method_primary,M7 exploration/online learning
+1369,assumption,B2 known/logged propensities
+1369,contribution_type,Meth
+1370,method_primary,M2 outcome model/imputation/semi-supervised
+1370,assumption,B1 ignorability given covariates
+1370,contribution_type,Eval
+1377,method_primary,M7 exploration/online learning
+1377,assumption,B1 ignorability given covariates
+1377,contribution_type,Theo
+1380,method_primary,M1 reweighting (IPS/IPW)
+1380,assumption,B2 known/logged propensities
+1380,contribution_type,Meth
+1381,method_primary,M1 reweighting (IPS/IPW)
+1381,assumption,B2 known/logged propensities
+1381,contribution_type,Meth
+1383,method_primary,M3 doubly/multiply robust
+1383,assumption,B2 known/logged propensities
+1383,contribution_type,Meth
+1384,method_primary,M3 doubly/multiply robust
+1384,assumption,B2 known/logged propensities
+1384,contribution_type,Meth
+1385,method_primary,M1 reweighting (IPS/IPW)
+1385,assumption,B2 known/logged propensities
+1385,contribution_type,Meth
+1386,method_primary,M3 doubly/multiply robust
+1386,assumption,B2 known/logged propensities
+1386,contribution_type,Meth
+1387,method_primary,M1 reweighting (IPS/IPW)
+1387,assumption,B2 known/logged propensities
+1387,contribution_type,Meth
+1388,method_primary,M1 reweighting (IPS/IPW)
+1388,assumption,B2 known/logged propensities
+1388,contribution_type,Meth
+1389,method_primary,M8 auxiliary unbiased data/experts/design
+1389,assumption,B5 auxiliary data/exploration
+1389,contribution_type,Meth
+1390,method_primary,M3 doubly/multiply robust
+1390,assumption,B2 known/logged propensities
+1390,contribution_type,Meth
+1391,method_primary,M2 outcome model/imputation/semi-supervised
+1391,assumption,B2 known/logged propensities
+1391,contribution_type,Meth
+1393,method_primary,M1 reweighting (IPS/IPW)
+1393,assumption,B2 known/logged propensities
+1393,contribution_type,Meth
+1394,method_primary,M1 reweighting (IPS/IPW)
+1394,assumption,B1 ignorability given covariates
+1394,contribution_type,App
+1395,method_primary,M1 reweighting (IPS/IPW)
+1395,assumption,B2 known/logged propensities
+1395,contribution_type,Meth
+1396,method_primary,M8 auxiliary unbiased data/experts/design
+1396,assumption,B5 auxiliary data/exploration
+1396,contribution_type,Meth
+1398,method_primary,M9 evaluation methodology/benchmark
+1398,assumption,B2 known/logged propensities
+1398,contribution_type,Eval
+1399,method_primary,M3 doubly/multiply robust
+1399,assumption,B2 known/logged propensities
+1399,contribution_type,Theo
+1408,method_primary,M9 evaluation methodology/benchmark
+1408,assumption,B2 known/logged propensities
+1408,contribution_type,Eval
+1440,method_primary,M1 reweighting (IPS/IPW)
+1440,assumption,B2 known/logged propensities
+1440,contribution_type,Meth
+1443,method_primary,M2 outcome model/imputation/semi-supervised
+1443,assumption,not determinable
+1443,contribution_type,Meth
+1449,method_primary,M1 reweighting (IPS/IPW)
+1449,assumption,B2 known/logged propensities
+1449,contribution_type,App
+1451,method_primary,M0 problem analysis
+1451,assumption,not determinable
+1451,contribution_type,Pos
+1458,method_primary,M0 problem analysis
+1458,assumption,B1 ignorability given covariates
+1458,contribution_type,Pos
+1459,method_primary,M2 outcome model/imputation/semi-supervised
+1459,assumption,B5 auxiliary data/exploration
+1459,contribution_type,App
+1462,method_primary,M2 outcome model/imputation/semi-supervised
+1462,assumption,B1 ignorability given covariates
+1462,contribution_type,App
+1467,method_primary,M3 doubly/multiply robust
+1467,assumption,B1 ignorability given covariates
+1467,contribution_type,Eval
+1471,method_primary,M2 outcome model/imputation/semi-supervised
+1471,assumption,B1 ignorability given covariates
+1471,contribution_type,Meth
+1511,method_primary,M2 outcome model/imputation/semi-supervised
+1511,assumption,B1 ignorability given covariates
+1511,contribution_type,App
+1518,method_primary,M0 problem analysis
+1518,assumption,B1 ignorability given covariates
+1518,contribution_type,Pos
+1520,method_primary,M2 outcome model/imputation/semi-supervised
+1520,assumption,B1 ignorability given covariates
+1520,contribution_type,App
+1521,method_primary,M8 auxiliary unbiased data/experts/design
+1521,assumption,B5 auxiliary data/exploration
+1521,contribution_type,Eval
+1533,method_primary,M0 problem analysis
+1533,assumption,B4 unobserved confounding allowed
+1533,contribution_type,Eval
+1536,method_primary,M0 problem analysis
+1536,assumption,B1 ignorability given covariates
+1536,contribution_type,Theo
+1539,method_primary,M5 bounds/sensitivity/partial identification
+1539,assumption,B4 unobserved confounding allowed
+1539,contribution_type,App
+1572,method_primary,M6 domain adaptation/representation
+1572,assumption,not determinable
+1572,contribution_type,Meth
+1574,method_primary,M0 problem analysis
+1574,assumption,not determinable
+1574,contribution_type,Pos
+1589,method_primary,M0 problem analysis
+1589,assumption,B1 ignorability given covariates
+1589,contribution_type,Theo
+1642,method_primary,M7 exploration/online learning
+1642,assumption,B1 ignorability given covariates
+1642,contribution_type,Meth
+1655,method_primary,M7 exploration/online learning
+1655,assumption,B1 ignorability given covariates
+1655,contribution_type,Theo
+1672,method_primary,M0 problem analysis
+1672,assumption,B1 ignorability given covariates
+1672,contribution_type,Eval
+1836,method_primary,M2 outcome model/imputation/semi-supervised
+1836,assumption,not determinable
+1836,contribution_type,Meth
+1838,method_primary,M0 problem analysis
+1838,assumption,B1 ignorability given covariates
+1838,contribution_type,Eval
+1896,method_primary,M0 problem analysis
+1896,assumption,not determinable
+1896,contribution_type,Eval
+1898,method_primary,R review/survey
+1898,assumption,not determinable
+1898,contribution_type,Rev
