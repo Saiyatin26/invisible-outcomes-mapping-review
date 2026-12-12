@@ -1,42 +1,42 @@
 {
- "n": 556,
+ "n": 571,
  "mech_x_method": {
-  "n": 541,
+  "n": 556,
   "table": [
    [
-    10,
+    11,
     1,
     42,
     1,
-    10,
+    11,
     5,
     4,
-    14,
+    15,
     4,
-    9,
+    10,
     0
    ],
    [
     2,
-    86,
+    85,
     14,
     25,
     1,
     4,
     1,
-    17,
+    20,
     13,
-    33,
-    15
+    34,
+    16
    ],
    [
     4,
-    54,
-    20,
+    56,
+    22,
     18,
     41,
-    1,
-    19,
+    2,
+    20,
     7,
     2,
     14,
@@ -56,7 +56,7 @@
     0
    ],
    [
-    13,
+    14,
     0,
     1,
     0,
@@ -89,38 +89,1067 @@
    "M9",
    "M10"
   ],
-  "chi2": 382.1,
+  "chi2": 385.7,
   "df": 40,
   "p_mc": 0.0001999600079984003,
-  "cramers_v": 0.42,
+  "cramers_v": 0.416,
   "v_ci": [
-   0.396,
-   0.478
+   0.393,
+   0.476
   ],
-  "share_expected_lt5": 0.47
+  "share_expected_lt5": 0.45
  },
  "mech_x_assumption": {
-  "n": 506,
+  "n": 418,
   "table": [
    [
-    59,
+    27,
     0,
     11,
     5,
+    22
+   ],
+   [
+    16,
+    158,
+    1,
+    4,
+    26
+   ],
+   [
+    84,
+    2,
+    19,
+    9,
+    13
+   ],
+   [
+    9,
+    0,
+    0,
+    1,
+    3
+   ],
+   [
+    1,
+    0,
+    0,
+    0,
+    7
+   ]
+  ],
+  "rows": [
+   "A1",
+   "A2",
+   "A3",
+   "A4",
+   "A5"
+  ],
+  "cols": [
+   "B1",
+   "B2",
+   "B3",
+   "B4",
+   "B5"
+  ],
+  "chi2": 327.8,
+  "df": 16,
+  "p_mc": 0.0001999600079984003,
+  "cramers_v": 0.443,
+  "v_ci": [
+   0.419,
+   0.483
+  ],
+  "share_expected_lt5": 0.48
+ },
+ "mech_x_evaluation": {
+  "n": 444,
+  "table": [
+   [
+    2,
+    23,
+    36
+   ],
+   [
+    37,
+    66,
+    81
+   ],
+   [
+    29,
+    36,
+    104
+   ],
+   [
+    2,
+    7,
+    6
+   ],
+   [
+    0,
+    8,
+    7
+   ]
+  ],
+  "rows": [
+   "A1",
+   "A2",
+   "A3",
+   "A4",
+   "A5"
+  ],
+  "cols": [
+   "real",
+   "simu",
+   "obse"
+  ],
+  "chi2": 27.8,
+  "df": 8,
+  "p_mc": 0.0005998800239952009,
+  "cramers_v": 0.177,
+  "v_ci": [
+   0.145,
+   0.244
+  ],
+  "share_expected_lt5": 0.27
+ },
+ "domain_x_method": {
+  "n": 556,
+  "table": [
+   [
+    8,
+    2,
+    38,
+    0,
+    8,
+    3,
+    4,
+    7,
+    1,
+    7,
+    0
+   ],
+   [
+    6,
+    0,
+    2,
+    2,
+    2,
+    0,
+    1,
+    1,
+    1,
+    3,
+    0
+   ],
+   [
+    9,
+    7,
+    7,
+    6,
+    3,
+    1,
+    0,
+    1,
+    9,
+    7,
+    0
+   ],
+   [
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    7,
+    4,
+    0,
+    0,
+    1,
+    1,
+    2,
+    0,
+    1,
+    0
+   ],
+   [
+    1,
+    29,
+    9,
+    9,
+    21,
+    0,
+    2,
+    2,
+    1,
+    6,
+    5
+   ],
+   [
+    4,
+    68,
+    17,
+    18,
+    18,
+    1,
+    17,
+    14,
+    4,
+    27,
+    4
+   ],
+   [
+    10,
+    30,
+    6,
+    11,
+    1,
+    4,
+    2,
+    21,
+    5,
+    11,
+    10
+   ]
+  ],
+  "rows": [
+   "Credit and lending",
+   "Criminal justice and policing",
+   "Healthcare and medicine",
+   "Hiring, education and social services",
+   "LLM and language technology",
+   "Advertising and e-commerce",
+   "Recommendation and search",
+   "General / methodological (no domain)"
+  ],
+  "cols": [
+   "M0",
+   "M1",
+   "M2",
+   "M3",
+   "M4",
+   "M5",
+   "M6",
+   "M7",
+   "M8",
+   "M9",
+   "M10"
+  ],
+  "chi2": 297.5,
+  "df": 70,
+  "p_mc": 0.0001999600079984003,
+  "cramers_v": 0.276,
+  "v_ci": [
+   0.272,
+   0.343
+  ],
+  "share_expected_lt5": 0.6
+ },
+ "domain_x_assumption": {
+  "n": 418,
+  "table": [
+   [
+    26,
+    2,
+    8,
+    3,
+    9
+   ],
+   [
+    3,
+    0,
+    2,
+    0,
+    3
+   ],
+   [
+    8,
+    15,
+    2,
+    2,
+    12
+   ],
+   [
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   [
+    4,
+    7,
+    0,
+    1,
+    2
+   ],
+   [
+    26,
+    29,
+    2,
+    2,
+    2
+   ],
+   [
+    62,
+    48,
+    16,
+    9,
     19
    ],
    [
-    19,
-    159,
+    7,
+    58,
     1,
-    4,
-    23
+    1,
+    24
+   ]
+  ],
+  "rows": [
+   "Credit and lending",
+   "Criminal justice and policing",
+   "Healthcare and medicine",
+   "Hiring, education and social services",
+   "LLM and language technology",
+   "Advertising and e-commerce",
+   "Recommendation and search",
+   "General / methodological (no domain)"
+  ],
+  "cols": [
+   "B1",
+   "B2",
+   "B3",
+   "B4",
+   "B5"
+  ],
+  "chi2": 116.0,
+  "df": 28,
+  "p_mc": 0.0001999600079984003,
+  "cramers_v": 0.263,
+  "v_ci": [
+   0.255,
+   0.34
+  ],
+  "share_expected_lt5": 0.53
+ },
+ "domain_x_mech": {
+  "rows": [
+   "Credit and lending",
+   "Criminal justice and policing",
+   "Healthcare and medicine",
+   "Hiring, education and social services",
+   "LLM and language technology",
+   "Advertising and e-commerce",
+   "Recommendation and search",
+   "General / methodological (no domain)"
+  ],
+  "cols": [
+   "A1",
+   "A2",
+   "A3",
+   "A4",
+   "A5"
+  ],
+  "table": [
+   [
+    70,
+    3,
+    0,
+    1,
+    7
    ],
    [
-    129,
-    2,
-    18,
     8,
+    0,
+    0,
+    2,
+    8
+   ],
+   [
+    7,
+    26,
+    5,
+    13,
+    0
+   ],
+   [
+    0,
+    2,
+    2,
+    1,
+    0
+   ],
+   [
+    0,
+    11,
+    7,
+    0,
+    0
+   ],
+   [
+    0,
+    41,
+    46,
+    0,
+    0
+   ],
+   [
+    1,
+    62,
+    132,
+    0,
+    1
+   ],
+   [
+    22,
+    74,
+    0,
+    6,
+    13
+   ]
+  ]
+ },
+ "domain_x_eval": {
+  "rows": [
+   "Credit and lending",
+   "Criminal justice and policing",
+   "Healthcare and medicine",
+   "Hiring, education and social services",
+   "LLM and language technology",
+   "Advertising and e-commerce",
+   "Recommendation and search",
+   "General / methodological (no domain)"
+  ],
+  "cols": [
+   "real",
+   "simu",
+   "obse"
+  ],
+  "table": [
+   [
+    3,
+    17,
+    30
+   ],
+   [
+    0,
+    6,
+    8
+   ],
+   [
+    7,
+    18,
+    17
+   ],
+   [
+    1,
+    0,
+    3
+   ],
+   [
+    2,
+    7,
+    7
+   ],
+   [
+    24,
+    20,
+    37
+   ],
+   [
+    27,
+    39,
+    105
+   ],
+   [
+    6,
+    33,
+    27
+   ]
+  ]
+ },
+ "top_triples": [
+  [
+   [
+    "A2",
+    "M1",
+    "B2"
+   ],
+   77
+  ],
+  [
+   [
+    "A3",
+    "M1",
+    "B1"
+   ],
+   52
+  ],
+  [
+   [
+    "A2",
+    "M9",
+    "B2"
+   ],
+   30
+  ],
+  [
+   [
+    "A1",
+    "M2",
+    "B1"
+   ],
+   24
+  ],
+  [
+   [
+    "A2",
+    "M3",
+    "B2"
+   ],
+   21
+  ],
+  [
+   [
+    "A1",
+    "M7",
+    "B5"
+   ],
+   15
+  ],
+  [
+   [
+    "A3",
+    "M2",
+    "B1"
+   ],
+   15
+  ],
+  [
+   [
+    "A2",
+    "M10",
+    "B2"
+   ],
+   14
+  ],
+  [
+   [
+    "A2",
+    "M7",
+    "B5"
+   ],
+   13
+  ],
+  [
+   [
+    "A3",
+    "M3",
+    "B1"
+   ],
+   13
+  ],
+  [
+   [
+    "A3",
+    "M4",
+    "B3"
+   ],
+   12
+  ],
+  [
+   [
+    "A2",
+    "M8",
+    "B5"
+   ],
+   11
+  ],
+  [
+   [
+    "A1",
+    "M4",
+    "B3"
+   ],
+   10
+  ],
+  [
+   [
+    "A5",
+    "M7",
+    "B5"
+   ],
+   7
+  ],
+  [
+   [
+    "A2",
+    "M2",
+    "B1"
+   ],
+   7
+  ]
+ ],
+ "sensitivity": {
+  "All coded studies (primary)": {
+   "n": 571,
+   "n_det": 418,
+   "B1": 33,
+   "B4": 5,
+   "A1B1": [
+    42,
+    65
+   ],
+   "A3B1": [
+    66,
+    127
+   ],
+   "A2B2": [
+    77,
+    205
+   ],
+   "n_emp": 444,
+   "rand": 16,
+   "A1rand": [
+    2,
+    61
+   ],
+   "delta": {
+    "B1": 0,
+    "B4": 0,
+    "A1B1": 0,
+    "A3B1": 0,
+    "A2B2": 0,
+    "rand": 0
+   }
+  },
+  "Excluding preprints": {
+   "n": 460,
+   "n_det": 333,
+   "B1": 35,
+   "B4": 4,
+   "A1B1": [
+    45,
+    49
+   ],
+   "A3B1": [
+    67,
+    115
+   ],
+   "A2B2": [
+    77,
+    153
+   ],
+   "n_emp": 350,
+   "rand": 17,
+   "A1rand": [
+    2,
+    44
+   ],
+   "delta": {
+    "B1": 2,
+    "B4": -1,
+    "A1B1": 3,
+    "A3B1": 1,
+    "A2B2": 0,
+    "rand": 1
+   }
+  },
+  "Excluding studies coded from titles only": {
+   "n": 519,
+   "n_det": 405,
+   "B1": 34,
+   "B4": 4,
+   "A1B1": [
+    44,
+    61
+   ],
+   "A3B1": [
+    68,
+    124
+   ],
+   "A2B2": [
+    76,
+    199
+   ],
+   "n_emp": 444,
+   "rand": 16,
+   "A1rand": [
+    2,
+    61
+   ],
+   "delta": {
+    "B1": 1,
+    "B4": -1,
+    "A1B1": 2,
+    "A3B1": 2,
+    "A2B2": -1,
+    "rand": 0
+   }
+  },
+  "Excluding the 74 studies added by the three re-screening rounds": {
+   "n": 497,
+   "n_det": 376,
+   "B1": 31,
+   "B4": 5,
+   "A1B1": [
+    40,
+    60
+   ],
+   "A3B1": [
+    65,
+    106
+   ],
+   "A2B2": [
+    78,
+    190
+   ],
+   "n_emp": 372,
+   "rand": 15,
+   "A1rand": [
+    2,
+    54
+   ],
+   "delta": {
+    "B1": -2,
+    "B4": 0,
+    "A1B1": -2,
+    "A3B1": -1,
+    "A2B2": 1,
+    "rand": -1
+   }
+  },
+  "Excluding reviews and position papers": {
+   "n": 548,
+   "n_det": 418,
+   "B1": 33,
+   "B4": 5,
+   "A1B1": [
+    42,
+    65
+   ],
+   "A3B1": [
+    66,
+    127
+   ],
+   "A2B2": [
+    77,
+    205
+   ],
+   "n_emp": 444,
+   "rand": 16,
+   "A1rand": [
+    2,
+    61
+   ],
+   "delta": {
+    "B1": 0,
+    "B4": 0,
+    "A1B1": 0,
+    "A3B1": 0,
+    "A2B2": 0,
+    "rand": 0
+   }
+  },
+  "Codes before adjudication (broad rule)": {
+   "n": 571,
+   "n_det": 526,
+   "B1": 51,
+   "B4": 4,
+   "A1B1": [
+    72,
+    96
+   ],
+   "A3B1": [
+    78,
+    176
+   ],
+   "A2B2": [
+    77,
+    213
+   ],
+   "n_emp": 444,
+   "rand": 16,
+   "A1rand": [
+    2,
+    60
+   ],
+   "delta": {
+    "B1": 18,
+    "B4": -1,
+    "A1B1": 30,
+    "A3B1": 12,
+    "A2B2": 0,
+    "rand": 0
+   }
+  },
+  "Broad rule: B1 also assigned by default (earlier rule)": {
+   "n": 571,
+   "n_det": 517,
+   "B1": 46,
+   "B4": 4,
+   "A1B1": [
+    62,
+    97
+   ],
+   "A3B1": [
+    76,
+    174
+   ],
+   "A2B2": [
+    76,
+    208
+   ],
+   "n_emp": 444,
+   "rand": 16,
+   "A1rand": [
+    2,
+    61
+   ],
+   "delta": {
+    "B1": 13,
+    "B4": -1,
+    "A1B1": 20,
+    "A3B1": 10,
+    "A2B2": -1,
+    "rand": 0
+   }
+  },
+  "Strict rule: B1 implied only by an outcome model also set to unclear": {
+   "n": 571,
+   "n_det": 376,
+   "B1": 25,
+   "B4": 5,
+   "A1B1": [
+    21,
+    48
+   ],
+   "A3B1": [
+    62,
+    113
+   ],
+   "A2B2": [
+    79,
+    199
+   ],
+   "n_emp": 444,
+   "rand": 16,
+   "A1rand": [
+    2,
+    61
+   ],
+   "delta": {
+    "B1": -8,
+    "B4": 0,
+    "A1B1": -21,
+    "A3B1": -4,
+    "A2B2": 2,
+    "rand": 0
+   }
+  },
+  "Published 2010-2019": {
+   "n": 81,
+   "n_det": 65,
+   "B1": 22,
+   "B4": 3,
+   "A1B1": [
+    47,
+    15
+   ],
+   "A3B1": [
+    20,
+    10
+   ],
+   "A2B2": [
+    68,
+    38
+   ],
+   "n_emp": 57,
+   "rand": 12,
+   "A1rand": [
+    1,
+    13
+   ],
+   "delta": {
+    "B1": -11,
+    "B4": -2,
+    "A1B1": 5,
+    "A3B1": -46,
+    "A2B2": -9,
+    "rand": -4
+   }
+  },
+  "Published 2020-2023": {
+   "n": 204,
+   "n_det": 149,
+   "B1": 38,
+   "B4": 3,
+   "A1B1": [
+    50,
+    18
+   ],
+   "A3B1": [
+    72,
+    54
+   ],
+   "A2B2": [
+    79,
+    68
+   ],
+   "n_emp": 162,
+   "rand": 14,
+   "A1rand": [
+    0,
+    17
+   ],
+   "delta": {
+    "B1": 5,
+    "B4": -2,
+    "A1B1": 8,
+    "A3B1": 6,
+    "A2B2": 2,
+    "rand": -2
+   }
+  },
+  "Published 2024-2026": {
+   "n": 286,
+   "n_det": 204,
+   "B1": 32,
+   "B4": 6,
+   "A1B1": [
+    34,
+    32
+   ],
+   "A3B1": [
+    68,
+    63
+   ],
+   "A2B2": [
+    79,
+    99
+   ],
+   "n_emp": 225,
+   "rand": 18,
+   "A1rand": [
+    1,
+    31
+   ],
+   "delta": {
+    "B1": -1,
+    "B4": 1,
+    "A1B1": -8,
+    "A3B1": 2,
+    "A2B2": 2,
+    "rand": 2
+   }
+  }
+ },
+ "b1_basis": {
+  "rows": [
+   "A1",
+   "A2",
+   "A3",
+   "A4",
+   "A5"
+  ],
+  "cols": [
+   "stated in full text",
+   "stated in abstract",
+   "implied by weighting estimator",
+   "implied by outcome model"
+  ],
+  "table": [
+   [
+    7,
+    1,
+    2,
+    17
+   ],
+   [
+    1,
+    1,
+    8,
+    6
+   ],
+   [
+    2,
+    7,
+    61,
+    14
+   ],
+   [
+    2,
+    1,
+    2,
+    4
+   ],
+   [
+    0,
+    0,
+    0,
+    1
+   ]
+  ],
+  "n_mech": [
+   108,
+   219,
+   192,
+   23,
+   29
+  ],
+  "n_other": [
+   38,
+   189,
+   43,
+   4,
+   7
+  ],
+  "n_unclear": [
+   29,
+   3,
+   47,
+   6,
+   11
+  ],
+  "n_nd": [
+   14,
+   11,
+   18,
+   4,
+   10
+  ]
+ },
+ "mech_x_assumption_broad": {
+  "n": 517,
+  "table": [
+   [
+    60,
+    0,
+    11,
+    5,
+    21
+   ],
+   [
+    19,
+    158,
+    1,
+    4,
+    26
+   ],
+   [
+    133,
+    2,
+    19,
+    9,
     11
    ],
    [
@@ -152,277 +1181,53 @@
    "B4",
    "B5"
   ],
-  "chi2": 377.8,
+  "chi2": 383.3,
   "df": 16,
   "p_mc": 0.0001999600079984003,
-  "cramers_v": 0.432,
+  "cramers_v": 0.431,
   "v_ci": [
-   0.415,
-   0.463
+   0.412,
+   0.461
   ],
   "share_expected_lt5": 0.28
  },
- "mech_x_evaluation": {
-  "n": 429,
+ "mech_x_assumption_noA2": {
+  "n": 213,
   "table": [
    [
-    2,
-    22,
-    33
-   ],
-   [
-    36,
-    66,
-    78
-   ],
-   [
-    28,
-    33,
-    102
-   ],
-   [
-    2,
-    7,
-    6
-   ],
-   [
+    27,
     0,
-    8,
-    6
+    11,
+    5,
+    22
+   ],
+   [
+    84,
+    2,
+    19,
+    9,
+    13
+   ],
+   [
+    9,
+    0,
+    0,
+    1,
+    3
+   ],
+   [
+    1,
+    0,
+    0,
+    0,
+    7
    ]
   ],
   "rows": [
    "A1",
-   "A2",
    "A3",
    "A4",
    "A5"
-  ],
-  "cols": [
-   "real",
-   "simu",
-   "obse"
-  ],
-  "chi2": 29.9,
-  "df": 8,
-  "p_mc": 0.0003999200159968006,
-  "cramers_v": 0.187,
-  "v_ci": [
-   0.152,
-   0.257
-  ],
-  "share_expected_lt5": 0.27
- },
- "domain_x_method": {
-  "n": 541,
-  "table": [
-   [
-    8,
-    5,
-    38,
-    1,
-    7,
-    3,
-    4,
-    7,
-    1,
-    8,
-    0
-   ],
-   [
-    5,
-    0,
-    3,
-    2,
-    2,
-    0,
-    1,
-    1,
-    1,
-    5,
-    0
-   ],
-   [
-    8,
-    7,
-    7,
-    5,
-    2,
-    1,
-    0,
-    1,
-    9,
-    10,
-    1
-   ],
-   [
-    0,
-    0,
-    1,
-    1,
-    0,
-    1,
-    1,
-    1,
-    0,
-    0,
-    0
-   ],
-   [
-    1,
-    7,
-    2,
-    0,
-    0,
-    0,
-    1,
-    1,
-    0,
-    1,
-    0
-   ],
-   [
-    1,
-    27,
-    8,
-    9,
-    22,
-    0,
-    1,
-    2,
-    1,
-    3,
-    3
-   ],
-   [
-    5,
-    72,
-    17,
-    18,
-    18,
-    1,
-    17,
-    13,
-    4,
-    26,
-    6
-   ],
-   [
-    9,
-    24,
-    6,
-    11,
-    1,
-    4,
-    2,
-    19,
-    5,
-    7,
-    8
-   ]
-  ],
-  "rows": [
-   "Credit and lending",
-   "Criminal justice and policing",
-   "Healthcare and medicine",
-   "Hiring, education and social services",
-   "LLM and language technology",
-   "Advertising and e-commerce",
-   "Recommendation and search",
-   "General / methodological (no domain)"
-  ],
-  "cols": [
-   "M0",
-   "M1",
-   "M2",
-   "M3",
-   "M4",
-   "M5",
-   "M6",
-   "M7",
-   "M8",
-   "M9",
-   "M10"
-  ],
-  "chi2": 285.2,
-  "df": 70,
-  "p_mc": 0.0001999600079984003,
-  "cramers_v": 0.274,
-  "v_ci": [
-   0.269,
-   0.341
-  ],
-  "share_expected_lt5": 0.6
- },
- "domain_x_assumption": {
-  "n": 506,
-  "table": [
-   [
-    53,
-    6,
-    8,
-    3,
-    9
-   ],
-   [
-    13,
-    2,
-    2,
-    0,
-    3
-   ],
-   [
-    15,
-    18,
-    1,
-    2,
-    11
-   ],
-   [
-    2,
-    1,
-    0,
-    1,
-    0
-   ],
-   [
-    4,
-    6,
-    0,
-    0,
-    1
-   ],
-   [
-    46,
-    26,
-    2,
-    2,
-    1
-   ],
-   [
-    87,
-    55,
-    16,
-    9,
-    16
-   ],
-   [
-    14,
-    47,
-    1,
-    1,
-    22
-   ]
-  ],
-  "rows": [
-   "Credit and lending",
-   "Criminal justice and policing",
-   "Healthcare and medicine",
-   "Hiring, education and social services",
-   "LLM and language technology",
-   "Advertising and e-commerce",
-   "Recommendation and search",
-   "General / methodological (no domain)"
   ],
   "cols": [
    "B1",
@@ -431,562 +1236,14 @@
    "B4",
    "B5"
   ],
-  "chi2": 113.9,
-  "df": 28,
-  "p_mc": 0.0001999600079984003,
-  "cramers_v": 0.237,
+  "chi2": 41.9,
+  "df": 12,
+  "p_mc": 0.002999400119976005,
+  "cramers_v": 0.256,
   "v_ci": [
-   0.226,
-   0.312
+   0.198,
+   0.332
   ],
-  "share_expected_lt5": 0.47
- },
- "domain_x_mech": {
-  "rows": [
-   "Credit and lending",
-   "Criminal justice and policing",
-   "Healthcare and medicine",
-   "Hiring, education and social services",
-   "LLM and language technology",
-   "Advertising and e-commerce",
-   "Recommendation and search",
-   "General / methodological (no domain)"
-  ],
-  "cols": [
-   "A1",
-   "A2",
-   "A3",
-   "A4",
-   "A5"
-  ],
-  "table": [
-   [
-    69,
-    8,
-    0,
-    1,
-    7
-   ],
-   [
-    9,
-    3,
-    0,
-    2,
-    7
-   ],
-   [
-    6,
-    29,
-    4,
-    13,
-    0
-   ],
-   [
-    0,
-    2,
-    2,
-    1,
-    0
-   ],
-   [
-    0,
-    9,
-    5,
-    0,
-    0
-   ],
-   [
-    0,
-    34,
-    44,
-    0,
-    0
-   ],
-   [
-    2,
-    67,
-    131,
-    0,
-    2
-   ],
-   [
-    18,
-    63,
-    0,
-    6,
-    12
-   ]
-  ]
- },
- "domain_x_eval": {
-  "rows": [
-   "Credit and lending",
-   "Criminal justice and policing",
-   "Healthcare and medicine",
-   "Hiring, education and social services",
-   "LLM and language technology",
-   "Advertising and e-commerce",
-   "Recommendation and search",
-   "General / methodological (no domain)"
-  ],
-  "cols": [
-   "real",
-   "simu",
-   "obse"
-  ],
-  "table": [
-   [
-    6,
-    18,
-    30
-   ],
-   [
-    0,
-    7,
-    9
-   ],
-   [
-    7,
-    19,
-    17
-   ],
-   [
-    1,
-    0,
-    3
-   ],
-   [
-    2,
-    6,
-    4
-   ],
-   [
-    20,
-    17,
-    36
-   ],
-   [
-    28,
-    39,
-    103
-   ],
-   [
-    4,
-    30,
-    23
-   ]
-  ]
- },
- "top_triples": [
-  [
-   [
-    "A2",
-    "M1",
-    "B2"
-   ],
-   78
-  ],
-  [
-   [
-    "A3",
-    "M1",
-    "B1"
-   ],
-   50
-  ],
-  [
-   [
-    "A1",
-    "M2",
-    "B1"
-   ],
-   39
-  ],
-  [
-   [
-    "A2",
-    "M9",
-    "B2"
-   ],
-   30
-  ],
-  [
-   [
-    "A3",
-    "M4",
-    "B1"
-   ],
-   27
-  ],
-  [
-   [
-    "A2",
-    "M3",
-    "B2"
-   ],
-   21
-  ],
-  [
-   [
-    "A1",
-    "M7",
-    "B5"
-   ],
-   14
-  ],
-  [
-   [
-    "A3",
-    "M3",
-    "B1"
-   ],
-   14
-  ],
-  [
-   [
-    "A2",
-    "M10",
-    "B2"
-   ],
-   14
-  ],
-  [
-   [
-    "A3",
-    "M6",
-    "B1"
-   ],
-   13
-  ],
-  [
-   [
-    "A3",
-    "M2",
-    "B1"
-   ],
-   13
-  ],
-  [
-   [
-    "A3",
-    "M4",
-    "B3"
-   ],
-   11
-  ],
-  [
-   [
-    "A2",
-    "M8",
-    "B5"
-   ],
-   11
-  ],
-  [
-   [
-    "A1",
-    "M4",
-    "B3"
-   ],
-   10
-  ],
-  [
-   [
-    "A2",
-    "M7",
-    "B5"
-   ],
-   10
-  ]
- ],
- "sensitivity": {
-  "All coded studies (primary)": {
-   "n": 556,
-   "n_det": 506,
-   "B1": 46,
-   "B4": 4,
-   "A1B1": [
-    63,
-    94
-   ],
-   "A3B1": [
-    77,
-    168
-   ],
-   "A2B2": [
-    77,
-    206
-   ],
-   "n_emp": 429,
-   "rand": 16,
-   "A1rand": [
-    2,
-    57
-   ],
-   "delta": {
-    "B1": 0,
-    "B4": 0,
-    "A1B1": 0,
-    "A3B1": 0,
-    "A2B2": 0,
-    "rand": 0
-   }
-  },
-  "Excluding preprints": {
-   "n": 455,
-   "n_det": 412,
-   "B1": 49,
-   "B4": 3,
-   "A1B1": [
-    65,
-    74
-   ],
-   "A3B1": [
-    77,
-    155
-   ],
-   "A2B2": [
-    77,
-    154
-   ],
-   "n_emp": 345,
-   "rand": 17,
-   "A1rand": [
-    2,
-    44
-   ],
-   "delta": {
-    "B1": 3,
-    "B4": -1,
-    "A1B1": 2,
-    "A3B1": 0,
-    "A2B2": 0,
-    "rand": 1
-   }
-  },
-  "Excluding studies coded from titles only": {
-   "n": 504,
-   "n_det": 475,
-   "B1": 45,
-   "B4": 4,
-   "A1B1": [
-    58,
-    74
-   ],
-   "A3B1": [
-    78,
-    164
-   ],
-   "A2B2": [
-    77,
-    199
-   ],
-   "n_emp": 429,
-   "rand": 16,
-   "A1rand": [
-    2,
-    57
-   ],
-   "delta": {
-    "B1": -1,
-    "B4": 0,
-    "A1B1": -5,
-    "A3B1": 1,
-    "A2B2": 0,
-    "rand": 0
-   }
-  },
-  "Excluding the 56 studies added by re-screening (v3, v5)": {
-   "n": 500,
-   "n_det": 458,
-   "B1": 43,
-   "B4": 4,
-   "A1B1": [
-    62,
-    91
-   ],
-   "A3B1": [
-    74,
-    141
-   ],
-   "A2B2": [
-    77,
-    193
-   ],
-   "n_emp": 375,
-   "rand": 14,
-   "A1rand": [
-    2,
-    54
-   ],
-   "delta": {
-    "B1": -3,
-    "B4": 0,
-    "A1B1": -1,
-    "A3B1": -3,
-    "A2B2": 0,
-    "rand": -2
-   }
-  },
-  "Excluding reviews and position papers": {
-   "n": 533,
-   "n_det": 503,
-   "B1": 46,
-   "B4": 4,
-   "A1B1": [
-    63,
-    94
-   ],
-   "A3B1": [
-    77,
-    168
-   ],
-   "A2B2": [
-    77,
-    206
-   ],
-   "n_emp": 429,
-   "rand": 16,
-   "A1rand": [
-    2,
-    57
-   ],
-   "delta": {
-    "B1": 0,
-    "B4": 0,
-    "A1B1": 0,
-    "A3B1": 0,
-    "A2B2": 0,
-    "rand": 0
-   }
-  },
-  "Codes before adjudication (alternative coding)": {
-   "n": 556,
-   "n_det": 515,
-   "B1": 51,
-   "B4": 3,
-   "A1B1": [
-    73,
-    93
-   ],
-   "A3B1": [
-    78,
-    170
-   ],
-   "A2B2": [
-    79,
-    211
-   ],
-   "n_emp": 429,
-   "rand": 16,
-   "A1rand": [
-    2,
-    56
-   ],
-   "delta": {
-    "B1": 5,
-    "B4": -1,
-    "A1B1": 10,
-    "A3B1": 1,
-    "A2B2": 2,
-    "rand": 0
-   }
-  },
-  "Published 2010-2019": {
-   "n": 82,
-   "n_det": 79,
-   "B1": 37,
-   "B4": 3,
-   "A1B1": [
-    62,
-    21
-   ],
-   "A3B1": [
-    53,
-    17
-   ],
-   "A2B2": [
-    70,
-    37
-   ],
-   "n_emp": 58,
-   "rand": 10,
-   "A1rand": [
-    1,
-    13
-   ],
-   "delta": {
-    "B1": -9,
-    "B4": -1,
-    "A1B1": -1,
-    "A3B1": -24,
-    "A2B2": -7,
-    "rand": -6
-   }
-  },
-  "Published 2020-2023": {
-   "n": 198,
-   "n_det": 186,
-   "B1": 52,
-   "B4": 2,
-   "A1B1": [
-    71,
-    31
-   ],
-   "A3B1": [
-    81,
-    68
-   ],
-   "A2B2": [
-    80,
-    69
-   ],
-   "n_emp": 156,
-   "rand": 14,
-   "A1rand": [
-    0,
-    16
-   ],
-   "delta": {
-    "B1": 6,
-    "B4": -2,
-    "A1B1": 8,
-    "A3B1": 4,
-    "A2B2": 3,
-    "rand": -2
-   }
-  },
-  "Published 2024-2026": {
-   "n": 276,
-   "n_det": 241,
-   "B1": 45,
-   "B4": 5,
-   "A1B1": [
-    57,
-    42
-   ],
-   "A3B1": [
-    78,
-    83
-   ],
-   "A2B2": [
-    78,
-    100
-   ],
-   "n_emp": 215,
-   "rand": 19,
-   "A1rand": [
-    1,
-    28
-   ],
-   "delta": {
-    "B1": -1,
-    "B4": 1,
-    "A1B1": -6,
-    "A3B1": 1,
-    "A2B2": 1,
-    "rand": 3
-   }
-  }
+  "share_expected_lt5": 0.6
  }
 }

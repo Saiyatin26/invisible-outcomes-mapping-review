@@ -1,19 +1,13 @@
 sid,mechanism,assumption,metric_needs_unobserved_outcomes,treatment_of_unlabelled,uncertainty_or_bounds_mentioned,post_deployment_feedback
 24,A1,B5,not stated,exploration / data collection,no,no
 36,A1,B4,yes,bounds / partial identification,yes,yes
-98,A1,B1,not stated,problem analysis / evaluation,no,yes
+98,A1,no,not stated,problem analysis / evaluation,no,yes
 103,A1,B5,not stated,exploration / data collection,no,yes
 146,A1,B4,not stated,bounds / partial identification,yes,no
 202,A1,B5,not stated,exploration / data collection,yes,yes
-205,A1,B1,not stated,problem analysis / evaluation,yes,yes
-210,A1,B1,not stated,problem analysis / evaluation,no,no
+205,A1,no,not stated,problem analysis / evaluation,yes,yes
 229,A5,no,not stated,problem analysis / evaluation,yes,yes
-268,A5,B1,yes,problem analysis / evaluation,yes,yes
-374,A1,B1,not stated,imputation / outcome modelling,no,no
-499,A1,B5,not stated,exploration / data collection,no,no
-609,A1,B1,not stated,imputation / outcome modelling,no,no
-610,A1,B1,not stated,imputation / outcome modelling,no,no
-611,A1,B3,yes,imputation / outcome modelling,yes,no
+268,A5,no,yes,problem analysis / evaluation,yes,yes
 831,A5,B5,no (parity/exposure),exploration / data collection,no,yes
 948,A3,B1,not stated,reweighting / doubly robust,no,no
 958,A3,B1,not stated,reweighting / doubly robust,no,no
@@ -22,56 +16,48 @@ sid,mechanism,assumption,metric_needs_unobserved_outcomes,treatment_of_unlabelle
 1122,A3,B4,not stated,bounds / partial identification,no,no
 1177,A3,B1,not stated,reweighting / doubly robust,no,yes
 1309,A2,B2,not stated,reweighting / doubly robust,no,yes
-1398,A2,B2,not stated,problem analysis / evaluation,yes,no
 1420,A2,B2,yes,other,yes,no
-1459,A4,B5,yes,exploration / data collection,no,no
 1462,A4,B1,not stated,imputation / outcome modelling,no,no
 1471,A4,B1,yes,imputation / outcome modelling,no,no
 1642,A5,B5,not stated,exploration / data collection,no,yes
-1672,A5,B1,not stated,problem analysis / evaluation,no,yes
-1674,A5,B1,no (parity/exposure),problem analysis / evaluation,no,yes
+1672,A5,no,not stated,problem analysis / evaluation,no,yes
+1674,A5,no,no (parity/exposure),problem analysis / evaluation,no,yes
 1836,A1,no,not stated,imputation / outcome modelling,no,no
-1838,A1,B1,not stated,problem analysis / evaluation,no,no
+1838,A1,no,not stated,problem analysis / evaluation,no,no
 1893,A1,no,not stated,problem analysis / evaluation,no,no
 1896,A1,no,not stated,problem analysis / evaluation,no,no
 1898,A1,no,not stated,other,no,yes
-1921,A1,B1,not stated,imputation / outcome modelling,no,no
 1924,A1,B4,not stated,bounds / partial identification,no,no
 1925,A1,B1,not stated,imputation / outcome modelling,yes,yes
 1934,A1,B5,not stated,exploration / data collection,no,yes
 1937,A1,B1,not stated,imputation / outcome modelling,no,no
-1953,A1,B1,yes,problem analysis / evaluation,no,no
-1959,A1,B1,not stated,problem analysis / evaluation,yes,yes
-1979,A1,B1,not stated,problem analysis / evaluation,no,no
+1953,A1,no,yes,problem analysis / evaluation,no,no
+1959,A1,B5,not stated,exploration / data collection,yes,yes
+1979,A1,no,not stated,problem analysis / evaluation,no,no
 1984,A1,B5,not stated,exploration / data collection,no,yes
 1995,A1,B5,not stated,exploration / data collection,yes,yes
-2040,A3,B1,not stated,reweighting / doubly robust,no,no
 2041,A3,B1,not stated,reweighting / doubly robust,no,no
 2069,A3,B5,no (parity/exposure),exploration / data collection,yes,yes
-2077,A3,B1,not stated,imputation / outcome modelling,no,no
+2077,A3,no,not stated,imputation / outcome modelling,no,no
 2081,A3,B5,not stated,exploration / data collection,yes,yes
-2120,A3,B1,not stated,imputation / outcome modelling,no,no
+2120,A3,no,not stated,imputation / outcome modelling,no,no
 2154,A2,B2,not stated,reweighting / doubly robust,no,no
 2221,A2,no,no (parity/exposure),other,no,no
 2239,A2,B2,not stated,exploration / data collection,yes,yes
 2244,A2,B2,not stated,reweighting / doubly robust,no,no
 2346,A2,B4,no (parity/exposure),bounds / partial identification,no,no
-2357,A4,B1,not stated,problem analysis / evaluation,no,no
+2357,A4,no,not stated,problem analysis / evaluation,no,no
 2379,A5,B5,not stated,exploration / data collection,no,yes
-2380,A5,B1,not stated,problem analysis / evaluation,no,yes
-2382,A5,B1,not stated,problem analysis / evaluation,no,yes
+2380,A5,no,not stated,problem analysis / evaluation,no,yes
+2382,A5,no,not stated,problem analysis / evaluation,no,yes
 2383,A5,B1,not stated,imputation / outcome modelling,no,yes
+2385,A5,no,not stated,problem analysis / evaluation,no,yes
 2387,A5,no,not stated,problem analysis / evaluation,yes,yes
 2407,A1,B1,not stated,reweighting / doubly robust,no,no
-2422,A3,B1,not stated,imputation / outcome modelling,no,no
 2424,A3,B1,not stated,reweighting / doubly robust,no,yes
 2432,A3,B1,not stated,reweighting / doubly robust,no,yes
 2438,A3,B4,not stated,bounds / partial identification,no,no
-2446,A3,B5,not stated,exploration / data collection,yes,no
-2486,A3,B1,not stated,reweighting / doubly robust,no,no
-2493,A3,B5,not stated,exploration / data collection,no,yes
-2508,A3,B1,not stated,selection model,no,no
-2558,A5,B1,not stated,problem analysis / evaluation,no,yes
+2558,A5,no,not stated,problem analysis / evaluation,no,yes
 2565,A5,no,not stated,problem analysis / evaluation,no,yes
 2566,A5,no,not stated,problem analysis / evaluation,no,yes
-2568,A5,B1,not stated,other,no,yes
+2568,A5,no,not stated,other,no,yes

@@ -1,25 +1,18 @@
-# v5 analyses on extraction_v5.csv (cross-tabulations, association tests, sensitivity analyses):
-#  - rule-based application-domain coding (same rules as v3)
+# v8 analyses on extraction_v8.csv (cross-tabulations, association tests, sensitivity analyses):
+#  - rule-based application-domain coding (rules in domain_rule_v8.py)
 #  - cross-tabulations with within-row shares, chi-square tests with Monte Carlo permutation p-values
 #    (expected counts are small), Cramer's V with bootstrap 95% CIs
 #  - expanded sensitivity analyses with primary estimate, alternative estimate and difference
-# Writes review_data/analysis_v5.json and updates the 'domain' column of extraction_v5.csv.
+# Writes review_data/analysis_v8.json and updates the 'domain' column of extraction_v8.csv.
 import csv, json, os, re, collections, random
 import numpy as np
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D = os.path.join(ROOT, "review_data")
 d2 = {r["sid"]: r for r in json.load(open(os.path.join(D, "deduplicated_v2.json"), encoding="utf-8"))}
-P = os.path.join(D, "extraction_v5.csv")
+P = os.path.join(D, "extraction_v8.csv")
 rows = list(csv.DictReader(open(P, encoding="utf-8")))
-DOMAINS = [
-    ("Credit and lending", r"credit|loan|lend|reject inference|borrower|default predict|mortgage|microfinanc|bank"),
-    ("Criminal justice and policing", r"\bbail|pre-?trial|recidiv|criminal|polic(e|ing)|parole|judge|court|incarcerat|crime"),
-    ("Healthcare and medicine", r"clinic|patient|medic|health|hospital|disease|diagnos|treatment polic|oncolog|stroke|HIV|obstetric"),
-    ("Hiring, education and social services", r"hiring|recruit|job applicant|admission|student|education|child welfare|homeless|social service|welfare"),
-    ("LLM and language technology", r"large language model|\bLLMs?\b|machine translation|chatbot|dialog|language model"),
-    ("Advertising and e-commerce", r"advertis|\bads?\b|conversion|\bCVR\b|\bCTR\b|click-through|e-?commerce|auction|bidding|marketing|coupon"),
-    ("Recommendation and search", r"recommend|rating|collaborative filtering|learning to rank|ranking|search engine|retrieval|news|implicit feedback|exposure"),
-]
+import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from domain_rule_v8 import DOMAINS
 GEN = "General / methodological (no domain)"
 HAS_AB = any(r.get("abstract") for r in d2.values())  # the public data omit abstracts; stored domains are then used
 for r in rows if HAS_AB else []:
@@ -100,14 +93,16 @@ def headline(sub):
             "rand": round(100 * ec["real"] / len(e)) if e else None, "A1rand": [sum(1 for r in a1 if evc(r) == "real"), len(a1)]}
 prim = headline(rows)
 v3 = {int(r["sid"]): r for r in csv.DictReader(open(os.path.join(D, "extraction_v3.csv"), encoding="utf-8"))}
-alt_codes = [dict(r, **{k: v3[int(r["sid"])][k] for k in ("mechanism", "assumption", "method_primary")}) if int(r["sid"]) in v3 else r for r in rows]
+alt_codes = [dict(r, **{k: v3[int(r["sid"])][k] for k in ("mechanism", "assumption", "method_primary")}) if int(r["sid"]) in v3 else dict(r, assumption=r["assumption_v7_rule"]) for r in rows]
 subsets = {
     "All coded studies (primary)": rows,
     "Excluding preprints": [r for r in rows if r["type"] != "preprint"],
     "Excluding studies coded from titles only": [r for r in rows if r["extraction_source"] != "title only"],
-    "Excluding the 56 studies added by re-screening (v3, v5)": [r for r in rows if "rescreen" not in r["source_search"]],
+    "Excluding the 74 studies added by the three re-screening rounds": [r for r in rows if "rescreen" not in r["source_search"]],
     "Excluding reviews and position papers": [r for r in rows if r["contribution_type"] not in ("Rev", "Pos")],
-    "Codes before adjudication (alternative coding)": alt_codes,
+    "Codes before adjudication (broad rule)": alt_codes,
+    "Broad rule: B1 also assigned by default (earlier rule)": [dict(r, assumption=r["assumption_v7_rule"]) for r in rows],
+    "Strict rule: B1 implied only by an outcome model also set to unclear": [dict(r, assumption="not reported/unclear") if r["assumption"].startswith("B1") and r["assumption_basis"] == "implied by outcome model" else r for r in rows],
     "Published 2010-2019": [r for r in rows if int(r["year"]) <= 2019],
     "Published 2020-2023": [r for r in rows if 2020 <= int(r["year"]) <= 2023],
     "Published 2024-2026": [r for r in rows if int(r["year"]) >= 2024],
@@ -120,6 +115,16 @@ for k, s in subsets.items():
     sens[k] = h
     print(f"{k:52s} n={h['n']} B1={h['B1']} B4={h['B4']} A1B1={h['A1B1']} A3B1={h['A3B1']} A2B2={h['A2B2']} emp={h['n_emp']} rand={h['rand']} A1rand={h['A1rand']} delta={h['delta']}")
 out["sensitivity"] = sens
-json.dump(out, open(os.path.join(D, "analysis_v5.json"), "w", encoding="utf-8"), indent=1, default=lambda o: list(o) if isinstance(o, tuple) else o)
+# how the B1 codes were obtained, and conservative shares over all studies of a mechanism (unclear kept in the denominator)
+BAS = ["stated in full text", "stated in abstract", "implied by weighting estimator", "implied by outcome model"]
+out["b1_basis"] = {"rows": MECH, "cols": BAS, "table": [[sum(1 for r in rows if mech(r) == a and ass(r) == "B1" and r["assumption_basis"] == b) for b in BAS] for a in MECH],
+                   "n_mech": [sum(1 for r in rows if mech(r) == a) for a in MECH], "n_other": [sum(1 for r in rows if mech(r) == a and ass(r) in ASS[1:]) for a in MECH],
+                   "n_unclear": [sum(1 for r in rows if mech(r) == a and r["assumption"].startswith("not reported")) for a in MECH],
+                   "n_nd": [sum(1 for r in rows if mech(r) == a and r["assumption"].startswith("not determinable")) for a in MECH]}
+print("B1 basis", out["b1_basis"])
+out["mech_x_assumption_broad"] = test([dict(r, assumption=r["assumption_v7_rule"]) for r in rows if not r["assumption_v7_rule"].startswith("not")], mech, ass, MECH, ASS, "Mechanism x assumption (broad rule)")
+# association among non-online-logging data only: A2 and B2 are linked by definition of logged feedback
+out["mech_x_assumption_noA2"] = test([r for r in det if mech(r) != "A2"], mech, ass, ["A1", "A3", "A4", "A5"], ASS, "Mechanism x assumption (without A2)")
+json.dump(out, open(os.path.join(D, "analysis_v8.json"), "w", encoding="utf-8"), indent=1, default=lambda o: list(o) if isinstance(o, tuple) else o)
 print("domain counts:", collections.Counter(r["domain"] for r in rows))
 print("top triples:", out["top_triples"][:8])

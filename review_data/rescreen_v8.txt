@@ -1,0 +1,78 @@
+# Version 8 re-screening of the 1603 title-stage exclusions that the v5 keyword rule had not covered.
+# All titles were re-read by the AI assistant (12 December 2026); abstracts were read for the candidates listed here.
+# STATUS: AI-proposed, NOT yet confirmed by a human reviewer. Format: sid | decision | codes (mechanism,method,assumption,contribution,LLM) | reason
+155 | INCLUDE | A3,M5,B4,Meth,no | Ratings missing not at random because customers decide whether to submit them; sharp bounds with AI-generated measurements as weak shadow variables
+225 | INCLUDE | A1,M0,B5,Eval,no | Diagnosis is recorded only for people who were tested; enrolment assays measured in everyone give the missing labels
+242 | INCLUDE | A1,M9,NA,Eval,no | Evaluation of stream classifiers when labels are delayed or selected by the model; observation mask is explicit
+321 | INCLUDE | A1,M7,B5,Meth,yes | Stopping an agent run hides whether it was worth completing; random audits of proposed stops
+539 | INCLUDE | A1,M4,B1,Meth,no | Reject inference as a three-stage multi-task model with semi-supervised loss
+1079 | INCLUDE | A3,M4,B3,Meth,no | Tensor completion with observation probability modelled as a function of the underlying value; recommender use case
+1133 | INCLUDE | A3,M6,B1,Meth,no | Pre-ranking model trained on exposed items; representation transfer said to reduce selection bias
+1192 | INCLUDE | A3,M1,B1,Meth,no | Inverse-propensity weighting of observed comparisons under exposure bias
+1334 | INCLUDE | A2,M9,NA,Meth,no | Support-aware off-policy evaluation on real-time-bidding logs; propensities stated to be missing
+1335 | INCLUDE | A2,M10,NA,Meth,no | Offline policy selection with conservative support gates on logged auctions
+1378 | INCLUDE | A2,M7,B5,App,yes | Contextual-bandit routing: only the selected model's reward is observed
+2128 | INCLUDE | A3,M1,B1,Meth,no | Re-weighting of unknown ratings to reduce exposure bias
+2137 | INCLUDE | A3,M2,B1,Meth,yes | LLM-generated pseudo-labels for unexposed items in pre-ranking
+2324 | INCLUDE | A2,M7,B5,App,no | Contextual bandit: feedback only for the artwork shown
+2325 | INCLUDE | A2,M7,B5,App,no | Contextual bandits with batch learning from logged bandit feedback
+2385 | INCLUDE | A5,M0,NA,Eval,no | Feedback loops of predictive-policing algorithms, shown on synthetic data
+2494 | INCLUDE | A3,M2,B1,Meth,no | Joint training of cascade rankers to reduce sample selection bias from exposure
+2498 | INCLUDE | A3,M4,B1,Meth,no | Entire-chain model using samples from all cascade stages against sample selection bias
+17 | EXCLUDE E4 | - | Peer-reviewed, no abstract; title does not show whether rejected applicants are used
+104 | EXCLUDE E1 | - | Inventory learning; demand is censored in value, no decision-dependent label
+114 | EXCLUDE E1 | - | Demand censoring by inventory (value censoring)
+120 | EXCLUDE E1 | - | Newsvendor demand censoring
+124 | EXCLUDE E1 | - | Psychological model of human learning, no AI or statistical learning system
+145 | EXCLUDE E5 | - | One-sided feedback in sequential reinforcement learning (inventory control)
+179 | EXCLUDE E2 | - | Essay on machine learning and causal research designs
+203 | EXCLUDE E1 | - | Lost-sales inventory control (value censoring)
+204 | EXCLUDE E1 | - | Censored inventory control
+209 | EXCLUDE E2 | - | Conceptual paper on who applies before any decision
+216 | EXCLUDE E2 | - | Governance discussion; selective labels only mentioned
+224 | EXCLUDE E1 | - | Label delay without decision-dependent observation
+244 | EXCLUDE E1 | - | Psychology of learning from missing feedback
+270 | EXCLUDE E1 | - | Missing follow-up of AI telemetry, not caused by the decision under study
+322 | EXCLUDE E1 | - | BORDERLINE: assortment optimisation; feedback on omitted instructions is censored. Human check advised
+328 | EXCLUDE E3b | - | Preprint without abstract
+432 | EXCLUDE E1 | - | Loss given default is observed only after default, not because of a decision
+496 | EXCLUDE E1 | - | Fairness goals in selection tasks; no missing outcomes
+620 | EXCLUDE E1 | - | Credit scoring blueprint without rejected applicants
+631 | EXCLUDE E1 | - | BORDERLINE: scores previously rejected applicants but does not treat selection of labels. Human check advised
+639 | EXCLUDE E1 | - | Missing documents, not missing outcomes
+977 | EXCLUDE E1 | - | Query suggestion; selection bias only in the motivation
+1051 | EXCLUDE E1 | - | Rating distortion by earlier ratings
+1351 | EXCLUDE E3a | - | Dissertation
+1373 | EXCLUDE E3b | - | Preprint without abstract
+1431 | EXCLUDE E4 | - | No abstract; title ambiguous
+1446 | EXCLUDE E1 | - | Multi-user server selection; generic bandit theory
+1457 | EXCLUDE E1 | - | Clinical access-site study, no learning from selectively observed outcomes
+1753 | EXCLUDE E2 | - | General discussion of predictive policing
+1756 | EXCLUDE E2 | - | General discussion
+1766 | EXCLUDE E2 | - | Opacity scoring of justice algorithms
+1777 | EXCLUDE E2 | - | Policy discussion
+1936 | EXCLUDE E1 | - | Semi-supervised learning without a decision mechanism
+1981 | EXCLUDE E1 | - | BORDERLINE: arrest as a noisy version of offence; measurement error, not missing labels. Human check advised
+1985 | EXCLUDE E1 | - | Blockchain sharding
+1988 | EXCLUDE E1 | - | Positive-only labels without a decision mechanism
+1996 | EXCLUDE E5 | - | Sequential inventory control
+2011 | EXCLUDE language | - | French-language paper on reject inference
+2133 | EXCLUDE E4 | - | No abstract; title ambiguous
+2134 | EXCLUDE E1 | - | Popularity bias, no outcome-observation problem
+2135 | EXCLUDE E1 | - | BORDERLINE: student simulator; exposure bias of earlier simulators. Human check advised
+2231 | EXCLUDE E1 | - | Long-running A/B tests
+2237 | EXCLUDE E5 | - | Sequential offline reinforcement learning
+2258 | EXCLUDE E1 | - | Social-media flow control
+2264 | EXCLUDE E1 | - | Sample allocation, no selection of outcomes
+2318 | EXCLUDE E4 | - | BORDERLINE: no abstract; title may refer to counterfactual learning to rank. Human check advised
+2319 | EXCLUDE E1 | - | Online learning with ranking feedback in games
+2411 | EXCLUDE E1 | - | Fair classification under label and selection bias without a decision mechanism
+2416 | EXCLUDE E1 | - | General distribution shift
+2492 | EXCLUDE E1 | - | Non-compliance in experiments
+2497 | EXCLUDE E1 | - | Rating distortion by earlier ratings
+2512 | EXCLUDE E1 | - | Calibration in distillation
+2567 | EXCLUDE E1 | - | Performative optimisation
+2577 | EXCLUDE E1 | - | Performative optimisation
+2598 | EXCLUDE E1 | - | Opinion dynamics
+2599 | EXCLUDE E2 | - | BORDERLINE: ethical discussion of hold-out sets for clinical prediction models. Human check advised
+2612 | EXCLUDE E1 | - | Performative optimisation

@@ -1,0 +1,19 @@
+# v8: title-stage exclusions re-included after re-reading all titles (AI-proposed; human confirmation pending)
+155
+225
+242
+321
+539
+1079
+1133
+1192
+1334
+1335
+1378
+2128
+2137
+2324
+2325
+2385
+2494
+2498

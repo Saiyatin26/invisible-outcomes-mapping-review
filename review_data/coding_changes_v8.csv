@@ -1,0 +1,71 @@
+sid,change,from,to,reason,status
+1042,merged as duplicate,separate study,duplicate of 2061,Same work under an earlier title (identical abstract or same arXiv identifier),verified against arXiv/abstract
+1052,merged as duplicate,separate study,duplicate of 2479,Same work under an earlier title (identical abstract or same arXiv identifier),verified against arXiv/abstract
+1348,merged as duplicate,separate study,duplicate of 2216,Same work under an earlier title (identical abstract or same arXiv identifier),verified against arXiv/abstract
+155,added,title-stage exclusion,"included: A3,M5,B4,Meth,no",Ratings missing not at random because customers decide whether to submit them; sharp bounds with AI-generated measurements as weak shadow variables,"AI-proposed, human confirmation pending"
+225,added,title-stage exclusion,"included: A1,M0,B5,Eval,no",Diagnosis is recorded only for people who were tested; enrolment assays measured in everyone give the missing labels,"AI-proposed, human confirmation pending"
+242,added,title-stage exclusion,"included: A1,M9,NA,Eval,no",Evaluation of stream classifiers when labels are delayed or selected by the model; observation mask is explicit,"AI-proposed, human confirmation pending"
+321,added,title-stage exclusion,"included: A1,M7,B5,Meth,yes",Stopping an agent run hides whether it was worth completing; random audits of proposed stops,"AI-proposed, human confirmation pending"
+539,added,title-stage exclusion,"included: A1,M4,B1,Meth,no",Reject inference as a three-stage multi-task model with semi-supervised loss,"AI-proposed, human confirmation pending"
+1079,added,title-stage exclusion,"included: A3,M4,B3,Meth,no",Tensor completion with observation probability modelled as a function of the underlying value; recommender use case,"AI-proposed, human confirmation pending"
+1133,added,title-stage exclusion,"included: A3,M6,B1,Meth,no",Pre-ranking model trained on exposed items; representation transfer said to reduce selection bias,"AI-proposed, human confirmation pending"
+1192,added,title-stage exclusion,"included: A3,M1,B1,Meth,no",Inverse-propensity weighting of observed comparisons under exposure bias,"AI-proposed, human confirmation pending"
+1334,added,title-stage exclusion,"included: A2,M9,NA,Meth,no",Support-aware off-policy evaluation on real-time-bidding logs; propensities stated to be missing,"AI-proposed, human confirmation pending"
+1335,added,title-stage exclusion,"included: A2,M10,NA,Meth,no",Offline policy selection with conservative support gates on logged auctions,"AI-proposed, human confirmation pending"
+1378,added,title-stage exclusion,"included: A2,M7,B5,App,yes",Contextual-bandit routing: only the selected model's reward is observed,"AI-proposed, human confirmation pending"
+2128,added,title-stage exclusion,"included: A3,M1,B1,Meth,no",Re-weighting of unknown ratings to reduce exposure bias,"AI-proposed, human confirmation pending"
+2137,added,title-stage exclusion,"included: A3,M2,B1,Meth,yes",LLM-generated pseudo-labels for unexposed items in pre-ranking,"AI-proposed, human confirmation pending"
+2324,added,title-stage exclusion,"included: A2,M7,B5,App,no",Contextual bandit: feedback only for the artwork shown,"AI-proposed, human confirmation pending"
+2325,added,title-stage exclusion,"included: A2,M7,B5,App,no",Contextual bandits with batch learning from logged bandit feedback,"AI-proposed, human confirmation pending"
+2385,added,title-stage exclusion,"included: A5,M0,NA,Eval,no","Feedback loops of predictive-policing algorithms, shown on synthetic data","AI-proposed, human confirmation pending"
+2494,added,title-stage exclusion,"included: A3,M2,B1,Meth,no",Joint training of cascade rankers to reduce sample selection bias from exposure,"AI-proposed, human confirmation pending"
+2498,added,title-stage exclusion,"included: A3,M4,B1,Meth,no",Entire-chain model using samples from all cascade stages against sample selection bias,"AI-proposed, human confirmation pending"
+42,assumption code,B1 ignorability given covariates,not determinable,Argues that unobservables may matter and tests for them indirectly; weighting under ignorability is not relied on,"AI-assisted full-text reading, human confirmation pending"
+210,fairness flag,yes,no,Keyword matched another sense: AUROC discrimination,checked against the abstract by the AI assistant
+374,fairness flag,yes,no,Keyword matched another sense: discriminative capability,checked against the abstract by the AI assistant
+499,fairness flag,yes,no,Keyword matched another sense: discriminatory power of a scorecard,checked against the abstract by the AI assistant
+609,fairness flag,yes,no,Keyword matched another sense: discrimination (AUC),checked against the abstract by the AI assistant
+610,fairness flag,yes,no,Keyword matched another sense: discriminative autoencoder,checked against the abstract by the AI assistant
+611,fairness flag,yes,no,Keyword matched another sense: discrimination (AUC),checked against the abstract by the AI assistant
+868,assumption code,B1 ignorability given covariates,B5 auxiliary data/exploration,Starts from the availability of some missing-at-random-like data; a uniform distribution is used when none exist,"AI-assisted full-text reading, human confirmation pending"
+1107,LLM flag,yes,no,Review of rating imputation; LLMs are only named as one technique,rule correction
+1289,domain,Healthcare and medicine,Advertising and e-commerce,Keyword rule corrected (word boundaries),rule correction
+1307,domain,Criminal justice and policing,Advertising and e-commerce,Keyword rule corrected (word boundaries),rule correction
+1321,domain,Credit and lending,Healthcare and medicine,Keyword rule corrected (word boundaries),rule correction
+1340,domain,Recommendation and search,General / methodological (no domain),Keyword rule corrected (word boundaries),rule correction
+1387,domain,Criminal justice and policing,LLM and language technology,Keyword rule corrected (word boundaries),rule correction
+1393,domain,Recommendation and search,General / methodological (no domain),Keyword rule corrected (word boundaries),rule correction
+1398,fairness flag,yes,no,Keyword matched another sense: arm-discrimination test,checked against the abstract by the AI assistant
+1398,domain,Criminal justice and policing,Advertising and e-commerce,Keyword rule corrected (word boundaries),rule correction
+1400,domain,Healthcare and medicine,General / methodological (no domain),Keyword rule corrected (word boundaries),rule correction
+1408,domain,Healthcare and medicine,Recommendation and search,Keyword rule corrected (word boundaries),rule correction
+1449,domain,Credit and lending,General / methodological (no domain),Keyword rule corrected (word boundaries),rule correction
+1459,fairness flag,yes,no,Keyword matched another sense: discrimination and calibration of a prediction model,checked against the abstract by the AI assistant
+1921,fairness flag,yes,no,Keyword matched another sense: discriminative performance,checked against the abstract by the AI assistant
+1932,domain,Criminal justice and policing,Recommendation and search,Keyword rule corrected (word boundaries),rule correction
+1935,assumption code,B1 ignorability given covariates,not determinable,Analysis of censoring with recourse and randomised exploration; no ignorability-based estimator,"AI-assisted full-text reading, human confirmation pending"
+1935,domain,Recommendation and search,General / methodological (no domain),Keyword rule corrected (word boundaries),rule correction
+1959,assumption code,B1 ignorability given covariates,B5 auxiliary data/exploration,The proposed policies explore the unobserved region,"AI-assisted full-text reading, human confirmation pending"
+1984,domain,Recommendation and search,General / methodological (no domain),Keyword rule corrected (word boundaries),rule correction
+2040,fairness flag,yes,no,Keyword matched another sense: indiscriminate,checked against the abstract by the AI assistant
+2061,method code,M4 selection/joint model,M3 doubly/multiply robust,Abstract and full text describe inverse-propensity and doubly robust estimators; the duplicate record 1042 was already coded M3,verified in full text
+2148,domain,Healthcare and medicine,Recommendation and search,Keyword rule corrected (word boundaries),rule correction
+2150,domain,Recommendation and search,General / methodological (no domain),Keyword rule corrected (word boundaries),rule correction
+2164,domain,Recommendation and search,General / methodological (no domain),Keyword rule corrected (word boundaries),rule correction
+2177,domain,Recommendation and search,General / methodological (no domain),Keyword rule corrected (word boundaries),rule correction
+2192,domain,Recommendation and search,General / methodological (no domain),Keyword rule corrected (word boundaries),rule correction
+2199,domain,Credit and lending,Advertising and e-commerce,Keyword rule corrected (word boundaries),rule correction
+2218,domain,Recommendation and search,General / methodological (no domain),Keyword rule corrected (word boundaries),rule correction
+2234,domain,Credit and lending,Advertising and e-commerce,Keyword rule corrected (word boundaries),rule correction
+2274,domain,Credit and lending,Advertising and e-commerce,Keyword rule corrected (word boundaries),rule correction
+2294,domain,Recommendation and search,General / methodological (no domain),Keyword rule corrected (word boundaries),rule correction
+2296,domain,Recommendation and search,General / methodological (no domain),Keyword rule corrected (word boundaries),rule correction
+2422,fairness flag,yes,no,Keyword matched another sense: indiscriminately,checked against the abstract by the AI assistant
+2434,assumption code,B1 ignorability given covariates,B5 auxiliary data/exploration,One propensity estimator requires a small sample that is missing completely at random,"AI-assisted full-text reading, human confirmation pending"
+2446,fairness flag,yes,no,Keyword matched another sense: discriminative-invariant representation,checked against the abstract by the AI assistant
+2486,fairness flag,yes,no,Keyword matched another sense: indiscriminately,checked against the abstract by the AI assistant
+2493,fairness flag,yes,no,Keyword matched another sense: indiscriminately,checked against the abstract by the AI assistant
+2508,fairness flag,yes,no,Keyword matched another sense: discrimination module,checked against the abstract by the AI assistant
+2525,domain,Recommendation and search,General / methodological (no domain),Keyword rule corrected (word boundaries),rule correction
+539,assumption code,B1 ignorability given covariates,not determinable,States that MAR does not correspond to reality in its setting; no replacement assumption is stated,"AI-assisted full-text reading, human confirmation pending"
+2325,fairness flag,yes,no,Keyword matched another sense: a fair amount of,checked against the abstract by the AI assistant

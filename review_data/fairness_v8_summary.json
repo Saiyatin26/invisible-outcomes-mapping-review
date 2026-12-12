@@ -1,0 +1,46 @@
+{
+ "n": 62,
+ "mechanism": {
+  "A1": 22,
+  "A5": 16,
+  "A3": 14,
+  "A2": 7,
+  "A4": 3
+ },
+ "metric_needs_unobserved_outcomes": {
+  "not stated": 52,
+  "yes": 5,
+  "no (parity/exposure)": 5
+ },
+ "treatment_of_unlabelled": {
+  "exploration / data collection": 14,
+  "bounds / partial identification": 6,
+  "problem analysis / evaluation": 19,
+  "reweighting / doubly robust": 11,
+  "other": 4,
+  "imputation / outcome modelling": 8
+ },
+ "uncertainty_or_bounds_mentioned": {
+  "no": 48,
+  "yes": 14
+ },
+ "post_deployment_feedback": {
+  "no": 26,
+  "yes": 36
+ },
+ "assumption": {
+  "B5": 13,
+  "B4": 6,
+  "no": 25,
+  "B1": 13,
+  "B2": 5
+ },
+ "outcome_metric_x_treatment": {
+  "bounds / partial identification": 1,
+  "problem analysis / evaluation": 2,
+  "other": 1,
+  "imputation / outcome modelling": 1
+ },
+ "outcome_metric_B1": 1,
+ "outcome_metric_n": 5
+}

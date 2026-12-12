@@ -24,6 +24,18 @@
 "status": ""
 },
 {
+"key": "ai2018unbiased",
+"title": "Unbiased Learning to Rank with Unbiased Propensity Estimation",
+"year": 2018,
+"doi": "10.1145/3209978.3209986",
+"url": "",
+"venue": "The 41st International ACM SIGIR Conference on Research & Development in Information Retrieval",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "background",
+"status": "verified v8"
+},
+{
 "key": "akpinar2021effect",
 "title": "The effect of differential victim crime reporting on predictive policing systems",
 "year": 2021,
@@ -43,6 +55,30 @@
 "url": "",
 "venue": "arXiv",
 "meta_source": "openalex",
+"preprint": true,
+"origin": "database",
+"status": ""
+},
+{
+"key": "amrani2026hard",
+"title": "Hard and Soft Label Assignment for Cost-Sensitive Semi-Supervised Reject Inference in Credit Scoring",
+"year": 2026,
+"doi": "10.21203/rs.3.rs-10168936/v1",
+"url": "",
+"venue": "",
+"meta_source": "crossref",
+"preprint": true,
+"origin": "database",
+"status": ""
+},
+{
+"key": "amrani2026reject",
+"title": "Reject Inference in P2P Lending Credit Scoring: A Semi-Supervised Logistic–CEM Approach",
+"year": 2026,
+"doi": "10.21203/rs.3.rs-9945746/v1",
+"url": "",
+"venue": "",
+"meta_source": "crossref",
 "preprint": true,
 "origin": "database",
 "status": ""
@@ -216,6 +252,18 @@
 "status": ""
 },
 {
+"key": "bao2026orcarouter",
+"title": "OrcaRouter: A Production-Oriented LLM Router with Hybrid Offline-Online Learning",
+"year": 2026,
+"doi": "10.48550/arxiv.2605.30736",
+"url": "",
+"venue": "arXiv",
+"meta_source": "datacite",
+"preprint": true,
+"origin": "database",
+"status": "verified v8"
+},
+{
 "key": "barakova2013sample",
 "title": "Sample selection bias in acquisition credit scoring models: an evaluation of the supplemental-data approach",
 "year": 2013,
@@ -267,7 +315,7 @@
 "key": "bechavod2019equal",
 "title": "Equal opportunity in online classification with partial feedback",
 "year": 2019,
-"doi": "",
+"doi": "10.48550/arXiv.1902.02242",
 "url": "https://arxiv.org/abs/1902.02242",
 "venue": "Advances in Neural Information Processing Systems 32 (NeurIPS)",
 "meta_source": "arxiv+manual",
@@ -310,6 +358,18 @@
 "preprint": false,
 "origin": "snowball",
 "status": ""
+},
+{
+"key": "bi2026generative",
+"title": "Generative Pseudo-Labeling for Pre-Ranking with Large Language Models",
+"year": 2026,
+"doi": "10.1145/3799682.3840123",
+"url": "",
+"venue": "Proceedings of the 35th ACM International Conference on Information and Knowledge Management",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "database",
+"status": "verified v8"
 },
 {
 "key": "biswas2026adaptive",
@@ -358,6 +418,18 @@
 "preprint": false,
 "origin": "snowball",
 "status": ""
+},
+{
+"key": "bottou2013counterfactual",
+"title": "Counterfactual Reasoning and Learning Systems: The Example of Computational Advertising",
+"year": 2013,
+"doi": "10.48550/arXiv.1209.2355",
+"url": "",
+"venue": "Journal of Machine Learning Research",
+"meta_source": "arxiv",
+"preprint": false,
+"origin": "background",
+"status": "verified v8"
 },
 {
 "key": "boyer2025estimating",
@@ -480,6 +552,18 @@
 "status": ""
 },
 {
+"key": "chapman2022data",
+"title": "A Data-driven analysis of the interplay between Criminological theory and predictive policing algorithms",
+"year": 2022,
+"doi": "10.1145/3531146.3533071",
+"url": "",
+"venue": "2022 ACM Conference on Fairness Accountability and Transparency",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "database",
+"status": "verified v8"
+},
+{
 "key": "chelmis2024reject",
 "title": "Reject Inference as a Noisy Label Detection and Counterfactual Correction Task",
 "year": 2024,
@@ -586,6 +670,18 @@
 "preprint": false,
 "origin": "database",
 "status": ""
+},
+{
+"key": "chen2026generated",
+"title": "AI-Generated Measurements for Identification and Inference with Missing Data: A Weak Shadow Variable Approach",
+"year": 2026,
+"doi": "10.48550/arxiv.2602.16061",
+"url": "",
+"venue": "arXiv",
+"meta_source": "datacite",
+"preprint": true,
+"origin": "database",
+"status": "verified v8"
 },
 {
 "key": "chen2026closed",
@@ -747,7 +843,7 @@
 "key": "coston2020runtime",
 "title": "Counterfactual predictions under runtime confounding",
 "year": 2020,
-"doi": "",
+"doi": "10.48550/arXiv.2006.16916",
 "url": "https://arxiv.org/abs/2006.16916",
 "venue": "Advances in Neural Information Processing Systems 33 (NeurIPS)",
 "meta_source": "arxiv+manual",
@@ -771,7 +867,7 @@
 "key": "coston2021characterizing",
 "title": "Characterizing fairness over the set of good models under selective labels",
 "year": 2021,
-"doi": "",
+"doi": "10.48550/arXiv.2101.00352",
 "url": "https://arxiv.org/abs/2101.00352",
 "venue": "Proceedings of the 38th International Conference on Machine Learning (ICML), PMLR 139",
 "meta_source": "arxiv+manual",
@@ -963,7 +1059,7 @@
 "key": "ensign2018runaway",
 "title": "Runaway feedback loops in predictive policing",
 "year": 2018,
-"doi": "",
+"doi": "10.48550/arXiv.1706.09847",
 "url": "https://arxiv.org/abs/1706.09847",
 "venue": "Proceedings of the 1st Conference on Fairness, Accountability and Transparency, PMLR 81",
 "meta_source": "openalex",
@@ -1057,7 +1153,7 @@
 },
 {
 "key": "gao2022kuairec",
-"title": "KuaiRec",
+"title": "KuaiRec: A Fully-observed Dataset and Insights for Evaluating Recommender Systems",
 "year": 2022,
 "doi": "10.1145/3511808.3557220",
 "url": "",
@@ -1236,6 +1332,18 @@
 "status": ""
 },
 {
+"key": "harris2023strategic",
+"title": "Strategic Apple Tasting",
+"year": 2023,
+"doi": "10.52202/075280-3500",
+"url": "",
+"venue": "Advances in Neural Information Processing Systems 36",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "database",
+"status": ""
+},
+{
 "key": "heckman1979sample",
 "title": "Sample Selection Bias as a Specification Error",
 "year": 1979,
@@ -1258,6 +1366,30 @@
 "preprint": false,
 "origin": "database",
 "status": ""
+},
+{
+"key": "helmbold2000apple",
+"title": "Apple tasting",
+"year": 2000,
+"doi": "10.1006/inco.2000.2870",
+"url": "",
+"venue": "Information and Computation",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "background",
+"status": "verified v8"
+},
+{
+"key": "horvitz1952generalization",
+"title": "A Generalization of Sampling Without Replacement from a Finite Universe",
+"year": 1952,
+"doi": "10.1080/01621459.1952.10483446",
+"url": "",
+"venue": "Journal of the American Statistical Association",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "background",
+"status": "verified v8"
 },
 {
 "key": "hu2024debiasing",
@@ -1392,6 +1524,18 @@
 "status": ""
 },
 {
+"key": "jeong2026label",
+"title": "The Label Is Not the Disease: Recognition Delay in Diagnosis Codes and Its Cost to EHR Case Finding",
+"year": 2026,
+"doi": "10.48550/arxiv.2611.36648",
+"url": "",
+"venue": "arXiv",
+"meta_source": "datacite",
+"preprint": true,
+"origin": "database",
+"status": "verified v8"
+},
+{
 "key": "jeunen2023pessimistic",
 "title": "Pessimistic Decision-Making for Recommender Systems",
 "year": 2023,
@@ -1431,7 +1575,7 @@
 "key": "jeunen2019overview",
 "title": "Learning from bandit feedback: An overview of the state-of-the-art",
 "year": 2019,
-"doi": "",
+"doi": "10.48550/arXiv.1909.08471",
 "url": "https://arxiv.org/abs/1909.08471",
 "venue": "arXiv",
 "meta_source": "arxiv+manual",
@@ -1563,7 +1707,7 @@
 "key": "kallus2018balanced",
 "title": "Balanced policy evaluation and learning",
 "year": 2018,
-"doi": "",
+"doi": "10.48550/arXiv.1705.07384",
 "url": "https://arxiv.org/abs/1705.07384",
 "venue": "Advances in Neural Information Processing Systems 31 (NeurIPS)",
 "meta_source": "arxiv+manual",
@@ -1572,10 +1716,22 @@
 "status": "peer-reviewed (conference); arXiv 1705.07384; venue from proceedings listing, to verify"
 },
 {
+"key": "kallus2018confounding",
+"title": "Confounding-Robust Policy Improvement",
+"year": 2018,
+"doi": "10.48550/arXiv.1805.08593",
+"url": "",
+"venue": "Advances in Neural Information Processing Systems",
+"meta_source": "arxiv",
+"preprint": false,
+"origin": "background",
+"status": "verified v8"
+},
+{
 "key": "kallus2018residual",
 "title": "Residual unfairness in fair machine learning from prejudiced data",
 "year": 2018,
-"doi": "",
+"doi": "10.48550/arXiv.1806.02887",
 "url": "https://arxiv.org/abs/1806.02887",
 "venue": "Proceedings of the 35th International Conference on Machine Learning (ICML), PMLR 80",
 "meta_source": "arxiv+manual",
@@ -1668,6 +1824,18 @@
 "status": ""
 },
 {
+"key": "yao2026ss",
+"title": "SS-BGD: A Sphere Sieve Batch Gradient Descent Algorithm for Selective-Labels Models",
+"year": 2026,
+"doi": "10.48550/arxiv.2612.06149",
+"url": "",
+"venue": "arXiv",
+"meta_source": "openalex",
+"preprint": true,
+"origin": "database",
+"status": ""
+},
+{
 "key": "khraisha2024can",
 "title": "Can large language models replace humans in systematic reviews? Evaluating GPT-4's efficacy in screening and extracting data from peer‐reviewed and grey literature in multiple languages",
 "year": 2024,
@@ -1683,7 +1851,7 @@
 "key": "kilbertus2020fair",
 "title": "Fair decisions despite imperfect predictions",
 "year": 2020,
-"doi": "",
+"doi": "10.48550/arXiv.1902.02979",
 "url": "https://arxiv.org/abs/1902.02979",
 "venue": "Proceedings of the 23rd International Conference on Artificial Intelligence and Statistics (AISTATS), PMLR 108",
 "meta_source": "arxiv+manual",
@@ -1861,7 +2029,7 @@
 },
 {
 "key": "lakkaraju2017selective",
-"title": "The Selective Labels Problem",
+"title": "The Selective Labels Problem: Evaluating Algorithmic Predictions in the Presence of Unobservables",
 "year": 2017,
 "doi": "10.1145/3097983.3098066",
 "url": "",
@@ -2223,7 +2391,7 @@
 "key": "liu2018delayed",
 "title": "Delayed impact of fair machine learning",
 "year": 2018,
-"doi": "",
+"doi": "10.48550/arXiv.1803.04383",
 "url": "https://arxiv.org/abs/1803.04383",
 "venue": "Proceedings of the 35th International Conference on Machine Learning (ICML), PMLR 80",
 "meta_source": "arxiv+manual",
@@ -2316,6 +2484,18 @@
 "status": ""
 },
 {
+"key": "lu2026triage",
+"title": "Triage: Risk-Controlled, Cost-Aware Continue-Stop-Ask Decisions for Agents under Self-Censored Feedback",
+"year": 2026,
+"doi": "10.5281/zenodo.24485437",
+"url": "",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"meta_source": "datacite",
+"preprint": true,
+"origin": "database",
+"status": "verified v8"
+},
+{
 "key": "lum2016predict",
 "title": "To Predict and Serve?",
 "year": 2016,
@@ -2353,7 +2533,7 @@
 },
 {
 "key": "ma2018entire",
-"title": "Entire Space Multi-Task Model",
+"title": "Entire Space Multi-Task Model: An Effective Approach for Estimating Post-Click Conversion Rate",
 "year": 2018,
 "doi": "10.1145/3209978.3210104",
 "url": "",
@@ -2660,6 +2840,18 @@
 "venue": "RePEc: Research Papers in Economics",
 "meta_source": "openalex",
 "preprint": true,
+"origin": "duplicate-v8",
+"status": ""
+},
+{
+"key": "narita2023counterfactual",
+"title": "Counterfactual Learning with General Data-Generating Policies",
+"year": 2023,
+"doi": "10.1609/aaai.v37i8.26113",
+"url": "",
+"venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+"meta_source": "crossref",
+"preprint": false,
 "origin": "database",
 "status": ""
 },
@@ -2701,7 +2893,7 @@
 },
 {
 "key": "oosterhuis2020learning",
-"title": "Learning from user interactions with rankings",
+"title": "Learning from user interactions with rankings: A unification of the field",
 "year": 2020,
 "doi": "10.1145/3483382.3483402",
 "url": "",
@@ -2775,7 +2967,7 @@
 "key": "perdomo2020performative",
 "title": "Performative prediction",
 "year": 2020,
-"doi": "",
+"doi": "10.48550/arXiv.2002.06673",
 "url": "https://arxiv.org/abs/2002.06673",
 "venue": "Proceedings of the 37th International Conference on Machine Learning (ICML), PMLR 119",
 "meta_source": "arxiv+manual",
@@ -2845,7 +3037,7 @@
 },
 {
 "key": "pradel2012ranking",
-"title": "Ranking with non-random missing ratings",
+"title": "Ranking with non-random missing ratings: Influence of popularity and positivity on evaluation metrics",
 "year": 2012,
 "doi": "10.1145/2365952.2365982",
 "url": "",
@@ -2857,7 +3049,7 @@
 },
 {
 "key": "prochazka2019vertical",
-"title": "Vertical Search Blending",
+"title": "Vertical Search Blending: A Real-world Counterfactual Dataset",
 "year": 2019,
 "doi": "10.1145/3331184.3331345",
 "url": "",
@@ -2890,6 +3082,18 @@
 "preprint": true,
 "origin": "database",
 "status": ""
+},
+{
+"key": "raman2023apple",
+"title": "Apple Tasting: Combinatorial Dimensions and Minimax Rates",
+"year": 2023,
+"doi": "10.48550/arXiv.2310.19064",
+"url": "",
+"venue": "arXiv",
+"meta_source": "arxiv",
+"preprint": true,
+"origin": "background",
+"status": "verified v8"
 },
 {
 "key": "rambachan2026robust",
@@ -3085,7 +3289,7 @@
 },
 {
 "key": "saito2022counterfactual",
-"title": "Counterfactual Evaluation and Learning for Interactive Systems",
+"title": "Counterfactual Evaluation and Learning for Interactive Systems: Foundations, Implementations, and Recent Advances",
 "year": 2022,
 "doi": "10.1145/3534678.3542601",
 "url": "",
@@ -3147,7 +3351,7 @@
 "key": "saito2021open",
 "title": "Open Bandit Dataset and pipeline: Towards realistic and reproducible off-policy evaluation",
 "year": 2021,
-"doi": "",
+"doi": "10.48550/arXiv.2008.07146",
 "url": "https://arxiv.org/abs/2008.07146",
 "venue": "arXiv",
 "meta_source": "arxiv+manual",
@@ -3219,7 +3423,7 @@
 "key": "schnabel2016recommendations",
 "title": "Recommendations as treatments: Debiasing learning and evaluation",
 "year": 2016,
-"doi": "",
+"doi": "10.48550/arXiv.1602.05352",
 "url": "https://arxiv.org/abs/1602.05352",
 "venue": "Proceedings of the 33rd International Conference on Machine Learning (ICML), PMLR 48",
 "meta_source": "arxiv+manual",
@@ -3408,6 +3612,18 @@
 "status": ""
 },
 {
+"key": "song2022towards",
+"title": "Towards a Better Microcredit Decision",
+"year": 2022,
+"doi": "10.48550/arxiv.2209.07574",
+"url": "",
+"venue": "RePEc: Research Papers in Economics",
+"meta_source": "datacite",
+"preprint": true,
+"origin": "database",
+"status": "verified v8"
+},
+{
 "key": "song2023cdr",
 "title": "CDR: Conservative Doubly Robust Learning for Debiased Recommendation",
 "year": 2023,
@@ -3457,7 +3673,7 @@
 },
 {
 "key": "steck2013evaluation",
-"title": "Evaluation of recommendations",
+"title": "Evaluation of recommendations: Rating-prediction and ranking",
 "year": 2013,
 "doi": "10.1145/2507157.2507160",
 "url": "",
@@ -3555,7 +3771,7 @@
 "key": "swaminathan2015crm",
 "title": "Counterfactual risk minimization: Learning from logged bandit feedback",
 "year": 2015,
-"doi": "",
+"doi": "10.48550/arXiv.1502.02362",
 "url": "https://arxiv.org/abs/1502.02362",
 "venue": "Proceedings of the 32nd International Conference on Machine Learning (ICML), PMLR 37",
 "meta_source": "arxiv+manual",
@@ -3579,7 +3795,7 @@
 "key": "swaminathan2017slate",
 "title": "Off-policy evaluation for slate recommendation",
 "year": 2017,
-"doi": "",
+"doi": "10.48550/arXiv.1605.04812",
 "url": "https://arxiv.org/abs/1605.04812",
 "venue": "Advances in Neural Information Processing Systems 30 (NIPS)",
 "meta_source": "arxiv+manual",
@@ -3949,7 +4165,7 @@
 },
 {
 "key": "wang2022escm",
-"title": "ESCM2",
+"title": "ESCM2: Entire Space Counterfactual Multi-Task Model for Post-Click Conversion Rate Estimation",
 "year": 2022,
 "doi": "10.1145/3477495.3531972",
 "url": "",
@@ -4116,18 +4332,6 @@
 "status": ""
 },
 {
-"key": "wen2019conversion",
-"title": "Conversion Rate Prediction via Post-Click Behaviour Modeling",
-"year": 2019,
-"doi": "",
-"url": "https://arxiv.org/abs/1910.07099",
-"venue": "arXiv",
-"meta_source": "openalex",
-"preprint": true,
-"origin": "database",
-"status": ""
-},
-{
 "key": "wen2020entire",
 "title": "Entire Space Multi-Task Modeling via Post-Click Behavior Decomposition for Conversion Rate Prediction",
 "year": 2020,
@@ -4171,6 +4375,18 @@
 "url": "",
 "venue": "Annals of Operations Research",
 "meta_source": "crossref",
+"preprint": false,
+"origin": "database",
+"status": ""
+},
+{
+"key": "fard2026growthhacker",
+"title": "GrowthHacker: Automated Off-Policy Evaluation Optimization Using Code-Modifying LLM Agents",
+"year": 2026,
+"doi": "10.1145/3815588",
+"url": "",
+"venue": "ACM Transactions on Software Engineering and Methodology",
+"meta_source": "openalex",
 "preprint": false,
 "origin": "database",
 "status": ""
@@ -4368,18 +4584,6 @@
 "status": ""
 },
 {
-"key": "yao2026ss",
-"title": "SS-BGD: A Sphere Sieve Batch Gradient Descent Algorithm for Selective-Labels Models",
-"year": 2026,
-"doi": "10.48550/arxiv.2612.06149",
-"url": "",
-"venue": "arXiv",
-"meta_source": "openalex",
-"preprint": true,
-"origin": "database",
-"status": ""
-},
-{
 "key": "yi2025adaptive",
 "title": "An Adaptive Entire-Space Multi-Scenario Multi-Task Transfer Learning Model for Recommendations",
 "year": 2025,
@@ -4472,18 +4676,6 @@
 "venue": "2025 IEEE International Conference on Data Mining Workshops (ICDMW)",
 "meta_source": "crossref",
 "preprint": false,
-"origin": "database",
-"status": ""
-},
-{
-"key": "zhang2019causal",
-"title": "A Causal Perspective to Unbiased Conversion Rate Estimation on Data Missing Not at Random",
-"year": 2019,
-"doi": "",
-"url": "https://arxiv.org/abs/1910.09337",
-"venue": "arXiv",
-"meta_source": "openalex",
-"preprint": true,
 "origin": "database",
 "status": ""
 },

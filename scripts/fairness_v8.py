@@ -6,7 +6,7 @@ import csv, json, os, re, collections
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D = os.path.join(ROOT, "review_data")
 dd = {r["sid"]: r for r in json.load(open(os.path.join(D, "deduplicated_v2.json"), encoding="utf-8"))}
-rows = [r for r in csv.DictReader(open(os.path.join(D, "extraction_v5.csv"), encoding="utf-8")) if r["fairness"] == "yes"]
+rows = [r for r in csv.DictReader(open(os.path.join(D, "extraction_v8.csv"), encoding="utf-8")) if r["fairness"] == "yes"]
 OUTCOME_METRIC = r"equal(ized)? opportunit|equali[sz]ed odds|false (positive|negative) rate|true positive rate|calibrat|predictive parity|error rate|accuracy (parity|gap)|disparit\w* in (accuracy|error)"
 PARITY_METRIC = r"demographic parity|statistical parity|exposure fairness|fairness of exposure|equal exposure|group exposure"
 BOUNDS = r"bound|partial identification|sensitivity|confidence|uncertaint|interval"
@@ -21,7 +21,7 @@ for r in rows:
                 "metric_needs_unobserved_outcomes": "yes" if re.search(OUTCOME_METRIC, t, re.I) else ("no (parity/exposure)" if re.search(PARITY_METRIC, t, re.I) else "not stated"),
                 "treatment_of_unlabelled": treat, "uncertainty_or_bounds_mentioned": "yes" if re.search(BOUNDS, t, re.I) else "no",
                 "post_deployment_feedback": "yes" if r["mechanism"].startswith("A5") or re.search(r"feedback loop|long-term|dynamic|repeated|sequential", t, re.I) else "no"})
-with open(os.path.join(D, "fairness_v5.csv"), "w", newline="", encoding="utf-8") as f:
+with open(os.path.join(D, "fairness_v8.csv"), "w", newline="", encoding="utf-8") as f:
     w = csv.DictWriter(f, fieldnames=list(out[0].keys())); w.writeheader(); w.writerows(out)
 S = {"n": len(out)}
 for k in ("mechanism", "metric_needs_unobserved_outcomes", "treatment_of_unlabelled", "uncertainty_or_bounds_mentioned", "post_deployment_feedback", "assumption"):
@@ -30,5 +30,5 @@ for k in ("mechanism", "metric_needs_unobserved_outcomes", "treatment_of_unlabel
 S["outcome_metric_x_treatment"] = dict(collections.Counter(o["treatment_of_unlabelled"] for o in out if o["metric_needs_unobserved_outcomes"] == "yes"))
 S["outcome_metric_B1"] = sum(1 for o in out if o["metric_needs_unobserved_outcomes"] == "yes" and o["assumption"] == "B1")
 S["outcome_metric_n"] = sum(1 for o in out if o["metric_needs_unobserved_outcomes"] == "yes")
-json.dump(S, open(os.path.join(D, "fairness_v5_summary.json"), "w"), indent=1)
+json.dump(S, open(os.path.join(D, "fairness_v8_summary.json"), "w"), indent=1)
 print(json.dumps(S, indent=1))

@@ -7,7 +7,7 @@ plt.rcParams.update({"font.family":"sans-serif","font.sans-serif":["Arial","Helv
   "axes.edgecolor":"#c2c2c2","axes.labelcolor":"#191919","xtick.color":"#666666","ytick.color":"#666666","axes.spines.top":False,"axes.spines.right":False,
   "hatch.linewidth":0.6,"pdf.fonttype":42,"ps.fonttype":42})
 COL=["#257de0","#f47230","#00b894","#f2a600","#ee7fac"]; HATCH=["","////","....","\\\\\\\\","xxx"]
-_f=[f for f in ("extraction_v5.csv","extraction_v3.csv","extraction_v2.csv","extraction.csv") if os.path.exists(os.path.join(data,f))][0]
+_f=[f for f in ("extraction_v8.csv","extraction_v5.csv","extraction_v3.csv","extraction_v2.csv","extraction.csv") if os.path.exists(os.path.join(data,f))][0]
 rows=list(csv.DictReader(open(os.path.join(data,_f),encoding="utf-8")))
 MECH=["A1 one-sided censoring","A2 partial (bandit) feedback","A3 exposure/self-selection MNAR","A4 treatment-masked outcomes","A5 dynamic feedback loops"]
 ML=["One-sided censoring","Partial (bandit) feedback","Exposure/self-selection MNAR","Treatment-masked outcomes","Dynamic feedback loops"]

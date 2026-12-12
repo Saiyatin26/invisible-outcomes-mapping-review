@@ -1,0 +1,235 @@
+NEW 155 AI-Generated Measurements for Identification and Inference w | in refdb: database
+NEW 225 The Label Is Not the Disease: Recognition Delay in Diagnosis | in refdb: database
+NEW 242 A Temporal Algebraic Framework for Data Stream Evaluation Un | in refdb: database
+NEW 321 Triage: Risk-Controlled, Cost-Aware Continue-Stop-Ask Decisi | in refdb: database
+NEW 539 Towards a Better Microcredit Decision | in refdb: database
+NEW 1079 Generalized Tensor Completion with Non-Random Missingness | in refdb: database
+NEW 1192 Learning Preference from Observed Rankings | in refdb: database
+NEW 1334 Decision Support for Marketplace Policies under Incomplete E | in refdb: database
+NEW 1335 Support-aware offline policy selection for advertising marke | in refdb: database
+NEW 1378 OrcaRouter: A Production-Oriented LLM Router with Hybrid Off | in refdb: database
+NEW 2128 Weighted Matrix Factorization with Wilson Lower Bound Score | in refdb: database
+NEW 2137 Generative Pseudo-Labeling for Pre-Ranking with Large Langua | in refdb: database
+NEW 2324 Artwork personalization at netflix | in refdb: database
+NEW 2325 Balancing Relevance and Discovery to Inspire Customers in th | in refdb: database
+NEW 2385 A Data-driven analysis of the interplay between Criminologic | in refdb: database
+NEW 2494 RankFlow: Joint Optimization of Multi-Stage Cascade Ranking  | in refdb: database
+NEW 2498 Rethinking Large-scale Pre-ranking System: Entire-chain Cros | in refdb: database
+
+FOUNDATIONAL
+2019 Risk Assessments and Fairness Under Missingness and Confounding | records 1 abstract 1 | terms []
+2023 Ground(less) Truth: A Causal Framework for Proxy Labels in Human-Algorithm  | records 1 abstract 1 | terms []
+2025 Leveraging Expert Consistency to Improve Algorithmic Decision Support | records 1 abstract 1 | terms []
+2025 Does AI help humans make better decisions? A statistical evaluation framewo | records 1 abstract 1 | terms []
+1989 Anatomy of the Selection Problem | records 1 abstract 1 | terms []
+2021 Fairness in Learning-Based Sequential Decision Algorithms: A Survey | records 1 abstract 0 | terms []
+2022 Heterogeneity in Algorithm-Assisted Decision-Making: A Case Study in Child  | records 1 abstract 1 | terms []
+2016 To Predict and Serve? | records 1 abstract 1 | terms []
+2018 Human Decisions and Machine Predictions | records 2 abstract 2 | terms []
+2018 Who Should Be Treated? Empirical Welfare Maximization Methods for Treatment | records 3 abstract 3 | terms []
+2016 Recommendations as treatments: Debiasing learning and evaluation | records 1 abstract 1 | terms ['selection bias']
+2019 Equal opportunity in online classification with partial feedback | records 1 abstract 1 | terms []
+2018 Residual unfairness in fair machine learning from prejudiced data | records 1 abstract 1 | terms []
+Balanced policy evaluation and learning ERR 'results'
+2021 Open Bandit Dataset and pipeline: Towards realistic and reproducible off-po | records 1 abstract 1 | terms ['off-policy evaluation']
+2015 Counterfactual risk minimization: Learning from logged bandit feedback | records 0 abstract 0 | terms []
+2018 Delayed impact of fair machine learning | records 1 abstract 1 | terms []
+2019 Learning from bandit feedback: An overview of the state-of-the-art | records 1 abstract 1 | terms ['bandit feedback']
+
+ARXIV
+"selective labels" hits 112 | in OpenAlex set 35 | by citation only 0 | new 77
+"selectively labeled" hits 112 | in OpenAlex set 35 | by citation only 0 | new 77
+"reject inference" hits 11 | in OpenAlex set 7 | by citation only 0 | new 4
+"one-sided feedback" hits 11 | in OpenAlex set 7 | by citation only 0 | new 4
+"logged bandit feedback" hits 11 | in OpenAlex set 9 | by citation only 1 | new 1
+"counterfactual risk minimization" hits 15 | in OpenAlex set 14 | by citation only 1 | new 0
+"apple tasting" hits 8 | in OpenAlex set 1 | by citation only 1 | new 6
+"missing not at random" AND all:recommendation hits 35 | in OpenAlex set 26 | by citation only 1 | new 8
+"exposure bias" AND all:recommendation hits 55 | in OpenAlex set 52 | by citation only 0 | new 3
+"unbiased learning to rank" hits 41 | in OpenAlex set 1 | by citation only 6 | new 34
+"counterfactual learning to rank" hits 20 | in OpenAlex set 0 | by citation only 4 | new 16
+"performative prediction" AND all:"selective labels" hits 3 | in OpenAlex set 3 | by citation only 0 | new 0
+"censored feedback" hits 20 | in OpenAlex set 17 | by citation only 0 | new 3
+"delayed feedback" AND all:conversion hits 36 | in OpenAlex set 4 | by citation only 1 | new 31
+2023 SLPT: Selective Labeling Meets Prompt Tuning on Label-Limited Lesion Segmentation < "selectively labeled"
+2021 Unsupervised Selective Labeling for More Effective Semi-Supervised Learning < "selectively labeled"
+2020 Select, Label, and Mix: Learning Discriminative Invariant Feature Representations for Partial Domain Adaptation < "selectively labeled"
+2026 Select, Label, Evaluate: Active Testing in NLP < "selectively labeled"
+2026 Judge Before You Train: Selecting Label-Correct Synthetic Data with a VLM < "selectively labeled"
+2022 Automatic Multi-Label Prompting: Simple and Interpretable Few-Shot Classification < "selectively labeled"
+2022 Radically Lower Data-Labeling Costs for Visually Rich Document Extraction Models < "selectively labeled"
+2026 Hybrid Active-Online Learning Framework for Label-Efficient Concept Drift Adaptation in Optical Network Failure Det < "selectively labeled"
+2018 A Rapidly Deployable Classification System using Visual Data for the Application of Precision Weed Management < "selectively labeled"
+2025 Active View Selection for Scene-level Multi-view Crowd Counting and Localization with Limited Labeling Budget < "selectively labeled"
+2022 RankSeg: Adaptive Pixel Classification with Image Category Ranking for Segmentation < "selectively labeled"
+2018 VIPE: A new interactive classification framework for large sets of short texts - application to opinion mining < "selectively labeled"
+2023 Something for (almost) nothing: Improving deep ensemble calibration using unlabeled data < "selectively labeled"
+2025 Unraveling Media Perspectives: A Comprehensive Methodology Combining Large Language Models, Topic Modeling, Sentime < "selectively labeled"
+2026 Which Classicality? Incidence, Simplex, and Product-Rule Tests in Finite Quantum Logics < "selectively labeled"
+2026 $\mathsf{RCA}_0$ Proves the Collapse of the Intersection Principles Hierarchy < "selectively labeled"
+2025 Bridging Discourse Treebanks with a Unified Rhetorical Structure Parser < "selectively labeled"
+2019 The Effectiveness of Variational Autoencoders for Active Learning < "selectively labeled"
+2018 Informative Object Annotations: Tell Me Something I Don't Know < "selectively labeled"
+2024 Let's Ask GNN: Empowering Large Language Model for Graph In-Context Learning < "selectively labeled"
+2017 Acceleration of diffusion in ethylammonium nitrate ionic liquid confined between parallel glass plates < "selectively labeled"
+2017 Mobile Microelectrodes: Towards active spatio-temporal control of the electric field and selective cargo assembly < "selectively labeled"
+2008 Multiplexed Multi-Color Raman Imaging of Live Cells with Isotopically Modified Single Walled Carbon Nanotubes < "selectively labeled"
+2020 Interactive Question Clarification in Dialogue via Reinforcement Learning < "selectively labeled"
+2020 On the Fairness of Randomized Trials for Recommendation with Heterogeneous Demographics and Beyond < "missing not at random" AND 
+2017 Efficient Version-Space Reduction for Visual Tracking < "selectively labeled"
+2025 Certainty and Uncertainty Guided Active Domain Adaptation < "selectively labeled"
+2022 Casual Conversations v2: Designing a large consent-driven dataset to measure algorithmic bias and robustness < "selectively labeled"
+2020 A catalog of broad morphology of Pan-STARRS galaxies based on deep learning < "selectively labeled"
+2021 Highly Efficient Representation and Active Learning Framework and Its Application to Imbalanced Medical Image Class < "selectively labeled"
+2021 Active Testing: Sample-Efficient Model Evaluation < "selectively labeled"
+2015 NV Center Electron Paramagnetic Resonance of a Single Nanodiamond Attached to an Individual Biomolecule < "selectively labeled"
+2021 Femtomolar Biodetection by a Compact Core-Shell 3D Chiral Metamaterial < "selectively labeled"
+2024 Token-based Decision Criteria Are Suboptimal in In-context Learning < "selectively labeled"
+2025 Improving Dialogue State Tracking through Combinatorial Search for In-Context Examples < "selectively labeled"
+2019 ALiPy: Active Learning in Python < "selectively labeled"
+2024 Context-Aware Token Selection and Packing for Enhanced Vision Transformer < "selectively labeled"
+2026 PUe: Biased Positive-Unlabeled Learning Enhancement by Causal Inference < "selectively labeled"
+2021 A linearized framework and a new benchmark for model selection for fine-tuning < "selectively labeled"
+2021 Improving Transformation-based Defenses against Adversarial Examples with First-order Perturbations < "selectively labeled"
+2026 Detecting Breast Carcinoma Metastasis on Whole-Slide Images by Partially Subsampled Multiple Instance Learning < "selectively labeled"
+2020 When Contrastive Learning Meets Active Learning: A Novel Graph Active Learning Paradigm with Self-Supervision < "selectively labeled"
+2026 Paintscope: Every Layer Holds a Picture < "selectively labeled"
+2020 Preference-Based Batch and Sequential Teaching < "selectively labeled"
+2020 Modularizing Deep Learning via Pairwise Learning With Kernels < "selectively labeled"
+2022 Which Pixel to Annotate: a Label-Efficient Nuclei Segmentation Framework < "selectively labeled"
+2021 Two Souls in an Adversarial Image: Towards Universal Adversarial Example Detection using Multi-view Inconsistency < "selectively labeled"
+2026 When the Label Ignores the Request: Auditing Policy-Selected Targets in Synthetic Conversational Music Recommendati < "selectively labeled"
+2021 Ranking Models in Unlabeled New Environments < "selectively labeled"
+2023 Fewshot learning on global multimodal embeddings for earth observation tasks < "selectively labeled"
+2026 When, Where, How: Active In-Context Learning for Tabular Foundation Models < "selectively labeled"
+2019 An External Knowledge Enhanced Multi-label Charge Prediction Approach with Label Number Learning < "selectively labeled"
+2024 Class-Balanced and Reinforced Active Learning on Graphs < "selectively labeled"
+2025 LLMLog: Advanced Log Template Generation via LLM-driven Multi-Round Annotation < "selectively labeled"
+2024 Label Set Optimization via Activation Distribution Kurtosis for Zero-shot Classification with Generative Models < "selectively labeled"
+2026 SemiNovo: Learning Beyond Search-Identified Spectra for De Novo Peptide Sequencing < "selectively labeled"
+2026 Graph-to-Table Interfaces Control Relational Generalisation < "selectively labeled"
+2019 Preference-Based Batch and Sequential Teaching: Towards a Unified View of Models < "selectively labeled"
+2026 LWM-CDE: A Representation Space for Wireless Data Reasoning and Transferability < "selectively labeled"
+2026 Stream-Based Active Learning with Cooperative Neural Networks for Data-Efficient Partial Inverse Design: An Automot < "selectively labeled"
+2026 Stride-Net: Fairness-Aware Disentangled Representation Learning for Chest X-Ray Diagnosis < "selectively labeled"
+2026 Weaponizing the Exit: Input Privacy Leakage via Exit Routing Manipulation in Multi-Exit Networks < "selectively labeled"
+2022 Learning from Noisy Labels with Coarse-to-Fine Sample Credibility Modeling < "selectively labeled"
+2024 Differentially Private Active Learning: Balancing Effective Data Selection and Privacy < "selectively labeled"
+2026 FalOTS: Orthogonal Target-Aware SAM for Federated Active Learning Under Global Class Imbalance < "selectively labeled"
+2026 Distilling Directional Verification < "selectively labeled"
+2022 Don't Throw it Away! The Utility of Unlabeled Data in Fair Decision Making < "selectively labeled"
+2026 UniCounting: Instance-Aware Proposal Consolidation for Image-Query-Free Multi-Category Counting < "selectively labeled"
+2026 Multivariate diagonal harmonics: character polynomials and proofs of two conjectures of Bergeron < "selectively labeled"
+2026 Labeling Training Data for Entity Matching Using Large Language Models < "selectively labeled"
+2026 Safe-Subspace Pseudo-Label Refinement for Source-Free Graph Domain Adaptation < "selectively labeled"
+2026 From Simple Sources to Quantum Advantage: Homomorphic Polynomial Transduction via Relative Decoding < "selectively labeled"
+2023 Matching Exemplar as Next Sentence Prediction (MeNSP): Zero-shot Prompt Learning for Automatic Scoring in Science E < "selectively labeled"
+2026 Self-Supervised Network-Guided Physical Candidate Inference for Reduced-Band LWIR Material Identification and Textu < "selectively labeled"
+2022 Aries: Efficient Testing of Deep Neural Networks via Labeling-Free Accuracy Estimation < "selectively labeled"
+2025 Active Learning via Vision-Language Model Adaptation with Open Data < "selectively labeled"
+2026 AAC: Admissible-by-Architecture Differentiable Landmark Compression for ALT < "selectively labeled"
+2026 Dual-Stream LLM-Guided Reward Design for Reject-Inference-Aware Reinforcement Learning in E-Commerce Payment Fraud  < "reject inference"
+2006 Evaluation de Techniques de Traitement des Refusés pour l'Octroi de Crédit < "reject inference"
+2024 From Replications to Revelations: Heteroskedasticity-Robust Inference < "reject inference"
+2026 A Model Obfuscation and Controllable Authorization Scheme for Deep Learning as a Service < "reject inference"
+2026 Learning Personalized Memory Gating from Delayed One-Sided Feedback < "apple tasting"
+2016 Identification via the Broadcast Channel < "one-sided feedback"
+2019 Advancing subgroup fairness via sleeping experts < "one-sided feedback"
+2019 Analysis and Output Tracking Design for the Direct Contact Membrane Distillation Parabolic System < "one-sided feedback"
+2025 Log-Sum-Exponential Estimator for Off-Policy Evaluation and Learning < "logged bandit feedback"
+2024 Deterministic Apple Tasting < "apple tasting"
+2026 Self-Directed Apple Tasting < "apple tasting"
+2021 Apple Tasting Revisited: Bayesian Approaches to Partially Monitored Online Binary Classification < "apple tasting"
+2025 Ambiguous Online Learning < "apple tasting"
+2026 The Price of Partial Information with Switching Costs: A Complete Characterization for Feedback Graphs < "apple tasting"
+2023 Covariate adjustment in randomized experiments with missing outcomes and covariates < "missing not at random" AND 
+2020 Extended Missing Data Imputation via GANs for Ranking Applications < "missing not at random" AND 
+2021 Choosing Imputation Models < "missing not at random" AND 
+2020 An Adaptation for Iterative Structured Matrix Completion < "missing not at random" AND 
+2018 Missing data and bias in physics education research: A case for using multiple imputation < "missing not at random" AND 
+2025 MoCap-Impute: A Comprehensive Benchmark and Comparative Analysis of Imputation Methods for IMU-based Motion Capture < "missing not at random" AND 
+2025 Imputing With Predictive Mean Matching Can Be Severely Biased When Values Are Missing At Random < "missing not at random" AND 
+2020 Modeling and Counteracting Exposure Bias in Recommender Systems < "exposure bias" AND all:reco
+2025 GFlowGR: Fine-tuning Generative Recommendation Frameworks with Generative Flow Networks < "exposure bias" AND all:reco
+2026 Generative Pseudo-Labeling for Pre-Ranking with LLMs < "exposure bias" AND all:reco
+2020 Unbiased Learning to Rank: Online or Offline? < "unbiased learning to rank"
+2022 Whole Page Unbiased Learning to Rank < "unbiased learning to rank"
+2021 Federated Unbiased Learning to Rank < "unbiased learning to rank"
+2020 Analysis of Multivariate Scoring Functions for Automatic Unbiased Learning to Rank < "unbiased learning to rank"
+2023 THUIR at WSDM Cup 2023 Task 1: Unbiased Learning to Rank < "unbiased learning to rank"
+2023 Feature-Enhanced Network with Hybrid Debiasing Strategies for Unbiased Learning to Rank < "unbiased learning to rank"
+2022 Scalar is Not Enough: Vectorization-based Unbiased Learning to Rank < "unbiased learning to rank"
+2023 Unbiased Learning to Rank with Biased Continuous Feedback < "unbiased learning to rank"
+2021 ULTRA: An Unbiased Learning To Rank Algorithm Toolbox < "unbiased learning to rank"
+2023 Identifiability Matters: Revealing the Hidden Recoverable Condition in Unbiased Learning to Rank < "unbiased learning to rank"
+2025 Addressing Personalized Bias for Unbiased Learning to Rank < "unbiased learning to rank"
+2024 Unbiased Learning to Rank Meets Reality: Lessons from Baidu's Large-Scale Search Dataset < "unbiased learning to rank"
+2022 Towards Disentangling Relevance and Bias in Unbiased Learning to Rank < "unbiased learning to rank"
+2019 Unbiased Learning to Rank: Counterfactual and Online Approaches < "unbiased learning to rank"
+2024 Contextual Dual Learning Algorithm with Listwise Distillation for Unbiased Learning to Rank < "unbiased learning to rank"
+2022 A Large Scale Search Dataset for Unbiased Learning to Rank < "unbiased learning to rank"
+2018 Position Bias Estimation for Unbiased Learning-to-Rank in eCommerce Search < "unbiased learning to rank"
+2025 Unbiased Learning to Rank with Query-Level Click Propensity Estimation: Beyond Pointwise Observation and Relevance < "unbiased learning to rank"
+2024 InfoRank: Unbiased Learning-to-Rank via Conditional Mutual Information Minimization < "unbiased learning to rank"
+2020 Handling Position Bias for Unbiased Learning to Rank in Hotels Search < "unbiased learning to rank"
+2025 Unidentified and Confounded? Understanding Two-Tower Models for Unbiased Learning to Rank < "unbiased learning to rank"
+2022 A General Framework for Pairwise Unbiased Learning to Rank < "unbiased learning to rank"
+2020 Policy-Aware Unbiased Learning to Rank for Top-k Rankings < "counterfactual learning to 
+2025 Document Similarity Enhanced IPS Estimation for Unbiased Learning to Rank < "unbiased learning to rank"
+2025 Unidentified and Confounded? Understanding Two-Tower Models for Unbiased Learning to Rank (Extended Abstract) < "unbiased learning to rank"
+2024 Understanding the Effects of the Baidu-ULTR Logging Policy on Two-Tower Models < "unbiased learning to rank"
+2020 When Inverse Propensity Scoring does not Work: Affine Corrections for Unbiased Learning to Rank < "counterfactual learning to 
+2020 Non-Clicks Mean Irrelevant? Propensity Ratio Scoring As a Correction < "unbiased learning to rank"
+2023 Unconfounded Propensity Estimation for Unbiased Ranking < "unbiased learning to rank"
+2021 Unbiased Pairwise Learning to Rank in Recommender Systems < "unbiased learning to rank"
+2023 On the Impact of Outlier Bias on User Clicks < "counterfactual learning to 
+2023 An IPW-based Unbiased Ranking Metric in Two-sided Markets < "unbiased learning to rank"
+2018 Intervention Harvesting for Context-Dependent Examination-Bias Estimation < "unbiased learning to rank"
+2018 Unbiased LambdaMART: An Unbiased Pairwise Learning-to-Rank Algorithm < "unbiased learning to rank"
+2024 Investigating the Robustness of Counterfactual Learning to Rank Models: A Reproducibility Study < "counterfactual learning to 
+2020 Accelerated Convergence for Counterfactual Learning to Rank < "counterfactual learning to 
+2024 Proximal Ranking Policy Optimization for Practical Safety in Counterfactual Learning to Rank < "counterfactual learning to 
+2021 Robust Generalization and Safe Query-Specialization in Counterfactual Learning to Rank < "counterfactual learning to 
+2021 Mixture-Based Correction for Position and Trust Bias in Counterfactual Learning to Rank < "counterfactual learning to 
+2018 A General Framework for Counterfactual Learning-to-Rank < "counterfactual learning to 
+2020 Unifying Online and Counterfactual Learning to Rank < "counterfactual learning to 
+2020 Counterfactual Learning to Rank using Heterogeneous Treatment Effect Estimation < "counterfactual learning to 
+2020 Cascade Model-based Propensity Estimation for Counterfactual Learning to Rank < "counterfactual learning to 
+2018 Consistent Position Bias Estimation without Online Interventions for Learning-to-Rank < "counterfactual learning to 
+2018 Estimating Position Bias without Intrusive Interventions < "counterfactual learning to 
+2023 An Offline Metric for the Debiasedness of Click Models < "counterfactual learning to 
+2023 SARDINE: A Simulator for Automated Recommendation in Dynamic and Interactive Environments < "counterfactual learning to 
+2026 Dynamic Persuasion: Managing Reputation under Censored Feedback < "censored feedback"
+2023 Learning Thresholds with Latent Values and Censored Feedback < "censored feedback"
+2021 Censored Semi-Bandits for Resource Allocation < "censored feedback"
+2020 Capturing Delayed Feedback in Conversion Rate Prediction via Elapsed-Time Sampling < "delayed feedback" AND all:c
+2018 A Nonparametric Delayed Feedback Model for Conversion Rate Prediction < "delayed feedback" AND all:c
+2021 Follow the Prophet: Accurate Online Conversion Rate Prediction in the Face of Delayed Feedback < "delayed feedback" AND all:c
+2026 MTL-MHOL: Predicting Online Conversions under Delayed Feedback and Data Sparsity < "delayed feedback" AND all:c
+2020 A Feedback Shift Correction in Predicting Conversion Rates under Delayed Feedback < "delayed feedback" AND all:c
+2020 Delayed Feedback Modeling for the Entire Space Conversion Rate Prediction < "delayed feedback" AND all:c
+2021 Handling many conversions per click in modeling delayed feedback < "delayed feedback" AND all:c
+2022 Generalized Delayed Feedback Model with Post-Click Information in Recommender Systems < "delayed feedback" AND all:c
+2023 Freshness or Accuracy, Why Not Both? Addressing Delayed Feedback via Dynamic Graph Neural Networks < "delayed feedback" AND all:c
+2021 Real Negatives Matter: Continuous Training with Real Negatives for Delayed Feedback Modeling < "delayed feedback" AND all:c
+2022 Asymptotically Unbiased Estimation for Delayed Feedback Modeling via Label Correction < "delayed feedback" AND all:c
+2026 Delayed Feedback Modeling for Post-Click Gross Merchandise Volume Prediction: Benchmark, Insights and Approaches < "delayed feedback" AND all:c
+2025 Delayed Feedback Modeling with Influence Functions < "delayed feedback" AND all:c
+2026 Modeling Cascaded Delay Feedback for Online Net Conversion Rate Prediction: Benchmark, Insights and Solutions < "delayed feedback" AND all:c
+2020 Learning Classifiers under Delayed Feedback with a Time Window Assumption < "delayed feedback" AND all:c
+2022 Multi-Head Online Learning for Delayed Feedback Modeling < "delayed feedback" AND all:c
+2025 Hardware-Friendly Delayed-Feedback Reservoir for Multivariate Time-Series Classification < "delayed feedback" AND all:c
+2020 Enhanced energy harvesting using time-delayed feedback control from random rotational environment < "delayed feedback" AND all:c
+2026 When Early Offline Evaluation Rejects Better Conversion Models < "delayed feedback" AND all:c
+2026 TWICE: Two-Clock, Two-Window Learning for Long-Horizon Conversion Prediction in Online Advertising < "delayed feedback" AND all:c
+2019 Dual Learning Algorithm for Delayed Conversions < "delayed feedback" AND all:c
+2026 Counterfactual Multi-task Learning for Delayed Conversion Modeling in E-commerce Sales Pre-Promotion < "delayed feedback" AND all:c
+2026 Follow the TRACE: Exploiting Post-Click Trajectories for Online Delayed Conversion Rate Prediction < "delayed feedback" AND all:c
+2021 Modeling the Sequential Dependence among Audience Multi-step Conversions with Multi-task Learning in Targeted Displ < "delayed feedback" AND all:c
+2024 Generalization bounds for mixing processes via delayed online-to-PAC conversions < "delayed feedback" AND all:c
+2022 Adaptive Experimentation with Delayed Binary Feedback < "delayed feedback" AND all:c
+2026 Stochastic resonance in time-delayed bistable active particles < "delayed feedback" AND all:c
+2022 MCMF: Multi-Constraints With Merging Features Bid Optimization in Online Display Advertising < "delayed feedback" AND all:c
+2021 Learning Under Delayed Feedback: Implicitly Adapting to Gradient Delays < "delayed feedback" AND all:c
+2026 Tackling the Scaffolding Paradox: A Person-Centered Adaptive Robotic Interview Coach < "delayed feedback" AND all:c
+2026 ORACLE: Agentic AI Orchestrator Routing Via Adaptive Verifier Calibration Feedback < "delayed feedback" AND all:c
