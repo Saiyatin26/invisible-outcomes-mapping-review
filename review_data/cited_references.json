@@ -120,6 +120,30 @@
 "status": ""
 },
 {
+"key": "arnold2018racial",
+"title": "Racial Bias in Bail Decisions",
+"year": 2018,
+"doi": "10.1093/qje/qjy012",
+"url": "",
+"venue": "The Quarterly Journal of Economics",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "background",
+"status": ""
+},
+{
+"key": "arnold2022measuring",
+"title": "Measuring Racial Discrimination in Bail Decisions",
+"year": 2022,
+"doi": "10.1257/aer.20201653",
+"url": "",
+"venue": "American Economic Review",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "background",
+"status": ""
+},
+{
 "key": "bai2024intope",
 "title": "IntOPE: Off-Policy Evaluation in the Presence of Interference",
 "year": 2024,
@@ -204,6 +228,18 @@
 "status": ""
 },
 {
+"key": "bareinboim2014recovering",
+"title": "Recovering from Selection Bias in Causal and Statistical Inference",
+"year": 2014,
+"doi": "10.1609/aaai.v28i1.9074",
+"url": "",
+"venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "background",
+"status": ""
+},
+{
 "key": "barnatchez2026debiased",
 "title": "Debiased Machine Learning for Conformal Prediction of Counterfactual Outcomes Under Runtime Confounding",
 "year": 2026,
@@ -238,6 +274,18 @@
 "preprint": false,
 "origin": "seed-arxiv",
 "status": "peer-reviewed (conference); arXiv 1902.02242; venue from proceedings listing, to verify"
+},
+{
+"key": "begg1983assessment",
+"title": "Assessment of Diagnostic Tests When Disease Verification is Subject to Selection Bias",
+"year": 1983,
+"doi": "10.2307/2530820",
+"url": "",
+"venue": "Biometrics",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "background",
+"status": ""
 },
 {
 "key": "benmichael2025ai",
@@ -640,7 +688,7 @@
 "title": "Efficient Causal Decision Making with One-sided Feedback",
 "year": 2025,
 "doi": "",
-"url": "https://openalex.org/W7236511706",
+"url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/24776754fd6b74abe7601b14f92f74f5-Abstract-Conference.html",
 "venue": "International Conference on Learning Representations",
 "meta_source": "openalex",
 "preprint": false,
@@ -677,7 +725,7 @@
 "year": 2025,
 "doi": "10.1177/2755323x251357643",
 "url": "",
-"venue": "Journal of Law &amp; Empirical Analysis",
+"venue": "Journal of Law & Empirical Analysis",
 "meta_source": "crossref",
 "preprint": false,
 "origin": "forward",
@@ -828,6 +876,18 @@
 "status": ""
 },
 {
+"key": "dobbie2018effects",
+"title": "The Effects of Pre-Trial Detention on Conviction, Future Crime, and Employment: Evidence from Randomly Assigned Judges",
+"year": 2018,
+"doi": "10.1257/aer.20161503",
+"url": "",
+"venue": "American Economic Review",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "background",
+"status": ""
+},
+{
 "key": "douglas2026logging",
 "title": "Logging Policy Design for Off-Policy Evaluation",
 "year": 2026,
@@ -873,6 +933,18 @@
 "meta_source": "crossref",
 "preprint": false,
 "origin": "database",
+"status": ""
+},
+{
+"key": "elkan2008learning",
+"title": "Learning classifiers from only positive and unlabeled data",
+"year": 2008,
+"doi": "10.1145/1401890.1401920",
+"url": "",
+"venue": "Proceedings of the 14th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "background",
 "status": ""
 },
 {
@@ -1113,6 +1185,18 @@
 "meta_source": "crossref",
 "preprint": false,
 "origin": "database",
+"status": ""
+},
+{
+"key": "guo2024automated",
+"title": "Automated Paper Screening for Clinical Reviews Using Large Language Models: Data Analysis Study",
+"year": 2024,
+"doi": "10.2196/48996",
+"url": "",
+"venue": "Journal of Medical Internet Research",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "background",
 "status": ""
 },
 {
@@ -1456,7 +1540,7 @@
 "title": "Deep Learning with Logged Bandit Feedback",
 "year": 2018,
 "doi": "",
-"url": "https://openalex.org/W2785875001",
+"url": "https://openreview.net/forum?id=SJaP_-xAb",
 "venue": "International Conference on Learning Representations",
 "meta_source": "openalex",
 "preprint": false,
@@ -1584,6 +1668,18 @@
 "status": ""
 },
 {
+"key": "khraisha2024can",
+"title": "Can large language models replace humans in systematic reviews? Evaluating GPT-4's efficacy in screening and extracting data from peer‐reviewed and grey literature in multiple languages",
+"year": 2024,
+"doi": "10.1002/jrsm.1715",
+"url": "",
+"venue": "Research Synthesis Methods",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "background",
+"status": ""
+},
+{
 "key": "kilbertus2020fair",
 "title": "Fair decisions despite imperfect predictions",
 "year": 2020,
@@ -1629,6 +1725,18 @@
 "meta_source": "openalex",
 "preprint": false,
 "origin": "database",
+"status": ""
+},
+{
+"key": "kitchenham2011using",
+"title": "Using mapping studies as the basis for further research – A participant-observer case study",
+"year": 2011,
+"doi": "10.1016/j.infsof.2010.12.011",
+"url": "",
+"venue": "Information and Software Technology",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "background",
 "status": ""
 },
 {
@@ -1948,7 +2056,7 @@
 "title": "G-Net: a Recurrent Network Approach to G-Computation for Counterfactual Prediction Under a Dynamic Treatment Regime",
 "year": 2021,
 "doi": "",
-"url": "https://openalex.org/W7238547913",
+"url": "https://proceedings.mlr.press/v158/li21a.html",
 "venue": "Proceedings of Machine Learning Research",
 "meta_source": "openalex",
 "preprint": false,
@@ -2097,6 +2205,18 @@
 "meta_source": "crossref",
 "preprint": false,
 "origin": "snowball",
+"status": ""
+},
+{
+"key": "little2019statistical",
+"title": "Statistical Analysis with Missing Data, Third Edition",
+"year": 2019,
+"doi": "10.1002/9781119482260",
+"url": "",
+"venue": "Wiley Series in Probability and Statistics",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "background",
 "status": ""
 },
 {
@@ -2436,6 +2556,18 @@
 "status": ""
 },
 {
+"key": "miao2016varieties",
+"title": "On varieties of doubly robust estimators under missingness not at random with a shadow variable",
+"year": 2016,
+"doi": "10.1093/biomet/asw016",
+"url": "",
+"venue": "Biometrika",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "background",
+"status": ""
+},
+{
 "key": "miller2021outside",
 "title": "Outside the Echo Chamber: Optimizing the Performative Risk",
 "year": 2021,
@@ -2688,6 +2820,18 @@
 "status": ""
 },
 {
+"key": "petersen2015guidelines",
+"title": "Guidelines for conducting systematic mapping studies in software engineering: An update",
+"year": 2015,
+"doi": "10.1016/j.infsof.2015.03.007",
+"url": "",
+"venue": "Information and Software Technology",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "background",
+"status": ""
+},
+{
 "key": "pombal2022prisoners",
 "title": "Prisoners of Their Own Devices: How Models Induce Data Bias in Performative Prediction",
 "year": 2022,
@@ -2784,6 +2928,18 @@
 "status": ""
 },
 {
+"key": "rethlefsen2021prisma",
+"title": "PRISMA-S: an extension to the PRISMA Statement for Reporting Literature Searches in Systematic Reviews",
+"year": 2021,
+"doi": "10.1186/s13643-020-01542-z",
+"url": "",
+"venue": "Systematic Reviews",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "background",
+"status": ""
+},
+{
 "key": "ribeiro2025balancing",
 "title": "Balancing Performance and Reject Inclusion: A Novel Confident Inlier Extrapolation Framework for Credit Scoring",
 "year": 2025,
@@ -2817,6 +2973,18 @@
 "meta_source": "crossref",
 "preprint": false,
 "origin": "database",
+"status": ""
+},
+{
+"key": "rosenbaum2002observational",
+"title": "Observational Studies",
+"year": 2002,
+"doi": "10.1007/978-1-4757-3692-2",
+"url": "",
+"venue": "Springer Series in Statistics",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "background",
 "status": ""
 },
 {
@@ -2861,7 +3029,7 @@
 "year": 2020,
 "doi": "10.1145/3394486.3403139",
 "url": "",
-"venue": "Proceedings of the 26th ACM SIGKDD International Conference on Knowledge Discovery &amp; Data Mining",
+"venue": "Proceedings of the 26th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining",
 "meta_source": "crossref",
 "preprint": false,
 "origin": "database",
@@ -2956,7 +3124,7 @@
 "title": "A Large-scale Dataset for Decision Making Algorithms",
 "year": 2021,
 "doi": "",
-"url": "https://openalex.org/W7239695394",
+"url": "https://ceur-ws.org/Vol-2911/paper2.pdf",
 "venue": "CEUR Workshop Proceedings",
 "meta_source": "openalex",
 "preprint": false,
@@ -3192,6 +3360,18 @@
 "status": ""
 },
 {
+"key": "shimodaira2000improving",
+"title": "Improving predictive inference under covariate shift by weighting the log-likelihood function",
+"year": 2000,
+"doi": "10.1016/s0378-3758(00)00115-4",
+"url": "",
+"venue": "Journal of Statistical Planning and Inference",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "snowball",
+"status": ""
+},
+{
 "key": "singh2022robust",
 "title": "Towards Robust Off-Policy Evaluation via Human Inputs",
 "year": 2022,
@@ -3388,7 +3568,7 @@
 "title": "The self-normalized estimator for counterfactual learning",
 "year": 2015,
 "doi": "",
-"url": "https://openalex.org/W2188353343",
+"url": "https://proceedings.neurips.cc/paper/2015/hash/39027dfad5138c9ca0c474d71db915c3-Abstract.html",
 "venue": "Advances in Neural Information Processing Systems",
 "meta_source": "openalex",
 "preprint": false,
@@ -3441,6 +3621,18 @@
 "meta_source": "openalex",
 "preprint": true,
 "origin": "database",
+"status": ""
+},
+{
+"key": "tan2006distributional",
+"title": "A Distributional Approach for Causal Inference Using Propensity Scores",
+"year": 2006,
+"doi": "10.1198/016214506000000023",
+"url": "",
+"venue": "Journal of the American Statistical Association",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "background",
 "status": ""
 },
 {
@@ -3588,6 +3780,18 @@
 "status": ""
 },
 {
+"key": "vanderweele2017sensitivity",
+"title": "Sensitivity Analysis in Observational Research: Introducing the E-Value",
+"year": 2017,
+"doi": "10.7326/M16-2607",
+"url": "",
+"venue": "Annals of Internal Medicine",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "background",
+"status": ""
+},
+{
 "key": "vangara2024contextual",
 "title": "Contextual Bandits in Payment Processing: Non-uniform Exploration and Supervised Learning",
 "year": 2024,
@@ -3712,7 +3916,7 @@
 "title": "Doubly robust joint learning for recommendation on data missing not at random",
 "year": 2019,
 "doi": "",
-"url": "https://openalex.org/W2945684222",
+"url": "https://proceedings.mlr.press/v97/wang19n.html",
 "venue": "International Conference on Machine Learning",
 "meta_source": "openalex",
 "preprint": false,
@@ -3933,6 +4137,18 @@
 "meta_source": "crossref",
 "preprint": false,
 "origin": "database",
+"status": ""
+},
+{
+"key": "wohlin2014guidelines",
+"title": "Guidelines for snowballing in systematic literature studies and a replication in software engineering",
+"year": 2014,
+"doi": "10.1145/2601248.2601268",
+"url": "",
+"venue": "Proceedings of the 18th International Conference on Evaluation and Assessment in Software Engineering",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "background",
 "status": ""
 },
 {
@@ -4324,7 +4540,7 @@
 "title": "Safe Optimal Design with Applications in Off-Policy Learning",
 "year": 2022,
 "doi": "",
-"url": "https://openalex.org/W7238570649",
+"url": "https://proceedings.mlr.press/v151/zhu22a.html",
 "venue": "International Conference on Artificial Intelligence and Statistics",
 "meta_source": "openalex",
 "preprint": false,

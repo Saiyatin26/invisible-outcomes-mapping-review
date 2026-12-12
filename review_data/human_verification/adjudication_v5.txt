@@ -29,7 +29,7 @@ S087 1342 Exclude(E1)  Include -> INCLUDE A2,M9,NA,Eval : offline A/B testing of
 1405 INCLUDE A2,M8,B2,Meth : design of the sampling (logging) policy for variance-optimal counterfactual A/B evaluation
 1135 INCLUDE A3,M2,B1,Meth : positive-unlabelled treatment of non-converted behaviours (sample selection bias)
 1083 INCLUDE A3,M2,B1,Meth : dual debiased recommendation for exposure bias
-# B2. Title-stage exclusions whose titles contain topic keywords (442 records; regex in scripts/code_studies_v5.py)
+# B2. Title-stage exclusions whose titles contain topic keywords (442 records; rule in scripts/title_rescreen_rule_v5.py)
 #     were re-screened on title, and promising titles on abstract. The remaining 1603 title exclusions were not re-screened.
 1968 INCLUDE A2,M7,NA,Meth : bandits with missing outcomes (missingness of the chosen arm's reward)
 2001 DUPLICATE : preprint version of the already included Ehrhardt et al. (2021) review; counted once

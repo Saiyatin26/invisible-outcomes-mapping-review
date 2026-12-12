@@ -3825,8 +3825,8 @@
 "Harrie"
 ],
 [
-"Rijke",
-"Maarten de"
+"de Rijke",
+"Maarten"
 ]
 ],
 "year": 2024,
@@ -4886,8 +4886,8 @@
 "Thorsten"
 ],
 [
-"Rijke",
-"Maarten de"
+"de Rijke",
+"Maarten"
 ]
 ],
 "year": 2016,
@@ -4924,7 +4924,7 @@
 "Ilya"
 ],
 [
-"Rijke",
+"de Rijke",
 "Maarten De"
 ]
 ],
@@ -13407,7 +13407,7 @@
 "type": "conference-paper",
 "meta_source": "openalex",
 "preprint": false,
-"url": "https://openalex.org/W7236511706",
+"url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/24776754fd6b74abe7601b14f92f74f5-Abstract-Conference.html",
 "codes": {
 "mechanism": "A1 one-sided censoring",
 "method_primary": "M7 exploration/online learning",
@@ -13753,7 +13753,7 @@
 ],
 "year": 2019,
 "title": "A novel credit scoring framework for auto loan using an imbalanced-learning-based reject inference",
-"venue": "2019 IEEE Conference on Computational Intelligence for Financial Engineering &amp; Economics (CIFEr)",
+"venue": "2019 IEEE Conference on Computational Intelligence for Financial Engineering & Economics (CIFEr)",
 "volume": "",
 "issue": "",
 "page": "1-8",
@@ -14120,7 +14120,7 @@
 "type": "conference-paper",
 "meta_source": "openalex",
 "preprint": false,
-"url": "https://openalex.org/W2945684222",
+"url": "https://proceedings.mlr.press/v97/wang19n.html",
 "codes": {
 "mechanism": "A3 exposure/self-selection MNAR",
 "method_primary": "M3 doubly/multiply robust",
@@ -15613,7 +15613,7 @@
 ],
 "year": 2021,
 "title": "Contrastive Learning for Debiased Candidate Generation in Large-Scale Recommender Systems",
-"venue": "Proceedings of the 27th ACM SIGKDD Conference on Knowledge Discovery &amp; Data Mining",
+"venue": "Proceedings of the 27th ACM SIGKDD Conference on Knowledge Discovery & Data Mining",
 "volume": "",
 "issue": "",
 "page": "3985-3995",
@@ -18954,7 +18954,7 @@
 ],
 "year": 2020,
 "title": "Counterfactual Evaluation of Slate Recommendations with Sequential Reward Interactions",
-"venue": "Proceedings of the 26th ACM SIGKDD International Conference on Knowledge Discovery &amp; Data Mining",
+"venue": "Proceedings of the 26th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining",
 "volume": "",
 "issue": "",
 "page": "1779-1788",
@@ -19373,7 +19373,7 @@
 ],
 "year": 2022,
 "title": "Approximated Doubly Robust Search Relevance Estimation",
-"venue": "Proceedings of the 31st ACM International Conference on Information &amp; Knowledge Management",
+"venue": "Proceedings of the 31st ACM International Conference on Information & Knowledge Management",
 "volume": "",
 "issue": "",
 "page": "3756-3765",
@@ -19729,7 +19729,7 @@
 ],
 "year": 2019,
 "title": "Off-policy Learning for Multiple Loggers",
-"venue": "Proceedings of the 25th ACM SIGKDD International Conference on Knowledge Discovery &amp; Data Mining",
+"venue": "Proceedings of the 25th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining",
 "volume": "",
 "issue": "",
 "page": "1184-1193",
@@ -19865,7 +19865,7 @@
 "type": "conference-paper",
 "meta_source": "openalex",
 "preprint": false,
-"url": "https://openalex.org/W7238570649",
+"url": "https://proceedings.mlr.press/v151/zhu22a.html",
 "codes": {
 "mechanism": "A2 partial (bandit) feedback",
 "method_primary": "M8 auxiliary unbiased data/experts/design",
@@ -20262,7 +20262,7 @@
 ],
 "year": 2020,
 "title": "Joint Policy-Value Learning for Recommendation",
-"venue": "Proceedings of the 26th ACM SIGKDD International Conference on Knowledge Discovery &amp; Data Mining",
+"venue": "Proceedings of the 26th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining",
 "volume": "",
 "issue": "",
 "page": "1223-1233",
@@ -20356,7 +20356,7 @@
 ],
 "year": 2020,
 "title": "Off-policy Bandits with Deficient Support",
-"venue": "Proceedings of the 26th ACM SIGKDD International Conference on Knowledge Discovery &amp; Data Mining",
+"venue": "Proceedings of the 26th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining",
 "volume": "",
 "issue": "",
 "page": "965-975",
@@ -20562,8 +20562,8 @@
 "Adith"
 ],
 [
-"Rijke",
-"Maarten de"
+"de Rijke",
+"Maarten"
 ]
 ],
 "year": 2018,
@@ -20575,7 +20575,7 @@
 "type": "conference-paper",
 "meta_source": "openalex",
 "preprint": false,
-"url": "https://openalex.org/W2785875001",
+"url": "https://openreview.net/forum?id=SJaP_-xAb",
 "codes": {
 "mechanism": "A2 partial (bandit) feedback",
 "method_primary": "M1 reweighting (IPS/IPW)",
@@ -20710,7 +20710,7 @@
 ],
 "year": 2020,
 "title": "Learning to Rank in the Position Based Model with Bandit Feedback",
-"venue": "Proceedings of the 29th ACM International Conference on Information &amp; Knowledge Management",
+"venue": "Proceedings of the 29th ACM International Conference on Information & Knowledge Management",
 "volume": "",
 "issue": "",
 "page": "2405-2412",
@@ -21018,7 +21018,7 @@
 "type": "conference-paper",
 "meta_source": "openalex",
 "preprint": false,
-"url": "https://openalex.org/W2188353343",
+"url": "https://proceedings.neurips.cc/paper/2015/hash/39027dfad5138c9ca0c474d71db915c3-Abstract.html",
 "codes": {
 "mechanism": "A2 partial (bandit) feedback",
 "method_primary": "M1 reweighting (IPS/IPW)",
@@ -21445,7 +21445,7 @@
 "type": "conference-paper",
 "meta_source": "openalex",
 "preprint": false,
-"url": "https://openalex.org/W7238547913",
+"url": "https://proceedings.mlr.press/v158/li21a.html",
 "codes": {
 "mechanism": "A4 treatment-masked outcomes",
 "method_primary": "M2 outcome model/imputation/semi-supervised",
@@ -22536,7 +22536,7 @@
 ],
 "year": 2022,
 "title": "Representation Matters When Learning From Biased Feedback in Recommendation",
-"venue": "Proceedings of the 31st ACM International Conference on Information &amp; Knowledge Management",
+"venue": "Proceedings of the 31st ACM International Conference on Information & Knowledge Management",
 "volume": "",
 "issue": "",
 "page": "2220-2229",
@@ -25282,7 +25282,7 @@
 ],
 "year": 2026,
 "title": "Conversion rate prediction in online advertising: modeling techniques, performance evaluation and future directions",
-"venue": "Information Processing &amp; Management",
+"venue": "Information Processing & Management",
 "volume": "63",
 "issue": "2",
 "page": "104450",
@@ -27290,7 +27290,7 @@
 ],
 "year": 2025,
 "title": "Error in the Loop: How Human Mistakes Can Improve Algorithmic Learning",
-"venue": "Journal of Law &amp; Empirical Analysis",
+"venue": "Journal of Law & Empirical Analysis",
 "volume": "2",
 "issue": "2",
 "page": "219-236",
@@ -27405,7 +27405,7 @@
 ],
 "year": 2021,
 "title": "Debiasing Learning based Cross-domain Recommendation",
-"venue": "Proceedings of the 27th ACM SIGKDD Conference on Knowledge Discovery &amp; Data Mining",
+"venue": "Proceedings of the 27th ACM SIGKDD Conference on Knowledge Discovery & Data Mining",
 "volume": "",
 "issue": "",
 "page": "3190-3199",
@@ -27512,7 +27512,7 @@
 ],
 "year": 2025,
 "title": "Invariant debiasing learning for recommendation via biased imputation",
-"venue": "Information Processing &amp; Management",
+"venue": "Information Processing & Management",
 "volume": "62",
 "issue": "3",
 "page": "104028",
@@ -29096,7 +29096,7 @@
 "type": "conference-paper",
 "meta_source": "openalex",
 "preprint": false,
-"url": "https://openalex.org/W7239695394"
+"url": "https://ceur-ws.org/Vol-2911/paper2.pdf"
 },
 {
 "key": "zhuang2022reinforcement",
@@ -30990,5 +30990,656 @@
 "evaluation": "real selection, real outcomes (randomized/experimental)",
 "contribution_type": "Meth"
 }
+},
+{
+"key": "bareinboim2014recovering",
+"origin": "background",
+"sid": null,
+"doi": "10.1609/aaai.v28i1.9074",
+"authors": [
+[
+"Bareinboim",
+"Elias"
+],
+[
+"Tian",
+"Jin"
+],
+[
+"Pearl",
+"Judea"
+]
+],
+"year": 2014,
+"title": "Recovering from Selection Bias in Causal and Statistical Inference",
+"venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+"volume": "28",
+"issue": "1",
+"page": "",
+"type": "journal-article",
+"meta_source": "crossref",
+"preprint": false,
+"publisher": "Association for the Advancement of Artificial Intelligence (AAAI)",
+"note": "v7: background reference, not an included study"
+},
+{
+"key": "little2019statistical",
+"origin": "background",
+"sid": null,
+"doi": "10.1002/9781119482260",
+"authors": [
+[
+"Little",
+"Roderick"
+],
+[
+"Rubin",
+"Donald"
+]
+],
+"year": 2019,
+"title": "Statistical Analysis with Missing Data, Third Edition",
+"venue": "Wiley Series in Probability and Statistics",
+"volume": "",
+"issue": "",
+"page": "",
+"type": "book",
+"meta_source": "crossref",
+"preprint": false,
+"publisher": "Wiley",
+"note": "v7: background reference, not an included study"
+},
+{
+"key": "miao2016varieties",
+"origin": "background",
+"sid": null,
+"doi": "10.1093/biomet/asw016",
+"authors": [
+[
+"Miao",
+"Wang"
+],
+[
+"Tchetgen Tchetgen",
+"Eric J."
+]
+],
+"year": 2016,
+"title": "On varieties of doubly robust estimators under missingness not at random with a shadow variable",
+"venue": "Biometrika",
+"volume": "103",
+"issue": "2",
+"page": "475-482",
+"type": "journal-article",
+"meta_source": "crossref",
+"preprint": false,
+"publisher": "Oxford University Press (OUP)",
+"note": "v7: background reference, not an included study"
+},
+{
+"key": "tan2006distributional",
+"origin": "background",
+"sid": null,
+"doi": "10.1198/016214506000000023",
+"authors": [
+[
+"Tan",
+"Zhiqiang"
+]
+],
+"year": 2006,
+"title": "A Distributional Approach for Causal Inference Using Propensity Scores",
+"venue": "Journal of the American Statistical Association",
+"volume": "101",
+"issue": "476",
+"page": "1619-1637",
+"type": "journal-article",
+"meta_source": "crossref",
+"preprint": false,
+"publisher": "Informa UK Limited",
+"note": "v7: background reference, not an included study"
+},
+{
+"key": "vanderweele2017sensitivity",
+"origin": "background",
+"sid": null,
+"doi": "10.7326/M16-2607",
+"authors": [
+[
+"VanderWeele",
+"Tyler J."
+],
+[
+"Ding",
+"Peng"
+]
+],
+"year": 2017,
+"title": "Sensitivity Analysis in Observational Research: Introducing the E-Value",
+"venue": "Annals of Internal Medicine",
+"volume": "167",
+"issue": "4",
+"page": "268-274",
+"type": "journal-article",
+"meta_source": "crossref",
+"preprint": false,
+"publisher": "American College of Physicians",
+"note": "v7: background reference, not an included study"
+},
+{
+"key": "rosenbaum2002observational",
+"origin": "background",
+"sid": null,
+"doi": "10.1007/978-1-4757-3692-2",
+"authors": [
+[
+"Rosenbaum",
+"Paul R."
+]
+],
+"year": 2002,
+"title": "Observational Studies",
+"venue": "Springer Series in Statistics",
+"volume": "",
+"issue": "",
+"page": "",
+"type": "book",
+"meta_source": "crossref",
+"preprint": false,
+"publisher": "Springer New York",
+"note": "v7: background reference, not an included study"
+},
+{
+"key": "begg1983assessment",
+"origin": "background",
+"sid": null,
+"doi": "10.2307/2530820",
+"authors": [
+[
+"Begg",
+"Colin B."
+],
+[
+"Greenes",
+"Robert A."
+]
+],
+"year": 1983,
+"title": "Assessment of Diagnostic Tests When Disease Verification is Subject to Selection Bias",
+"venue": "Biometrics",
+"volume": "39",
+"issue": "1",
+"page": "207",
+"type": "journal-article",
+"meta_source": "crossref",
+"preprint": false,
+"publisher": "JSTOR",
+"note": "v7: background reference, not an included study"
+},
+{
+"key": "dobbie2018effects",
+"origin": "background",
+"sid": null,
+"doi": "10.1257/aer.20161503",
+"authors": [
+[
+"Dobbie",
+"Will"
+],
+[
+"Goldin",
+"Jacob"
+],
+[
+"Yang",
+"Crystal S."
+]
+],
+"year": 2018,
+"title": "The Effects of Pre-Trial Detention on Conviction, Future Crime, and Employment: Evidence from Randomly Assigned Judges",
+"venue": "American Economic Review",
+"volume": "108",
+"issue": "2",
+"page": "201-240",
+"type": "journal-article",
+"meta_source": "crossref",
+"preprint": false,
+"publisher": "American Economic Association",
+"note": "v7: background reference, not an included study"
+},
+{
+"key": "arnold2018racial",
+"origin": "background",
+"sid": null,
+"doi": "10.1093/qje/qjy012",
+"authors": [
+[
+"Arnold",
+"David"
+],
+[
+"Dobbie",
+"Will"
+],
+[
+"Yang",
+"Crystal S"
+]
+],
+"year": 2018,
+"title": "Racial Bias in Bail Decisions",
+"venue": "The Quarterly Journal of Economics",
+"volume": "133",
+"issue": "4",
+"page": "1885-1932",
+"type": "journal-article",
+"meta_source": "crossref",
+"preprint": false,
+"publisher": "Oxford University Press (OUP)",
+"note": "v7: background reference, not an included study"
+},
+{
+"key": "arnold2022measuring",
+"origin": "background",
+"sid": null,
+"doi": "10.1257/aer.20201653",
+"authors": [
+[
+"Arnold",
+"David"
+],
+[
+"Dobbie",
+"Will"
+],
+[
+"Hull",
+"Peter"
+]
+],
+"year": 2022,
+"title": "Measuring Racial Discrimination in Bail Decisions",
+"venue": "American Economic Review",
+"volume": "112",
+"issue": "9",
+"page": "2992-3038",
+"type": "journal-article",
+"meta_source": "crossref",
+"preprint": false,
+"publisher": "American Economic Association",
+"note": "v7: background reference, not an included study"
+},
+{
+"key": "elkan2008learning",
+"origin": "background",
+"sid": null,
+"doi": "10.1145/1401890.1401920",
+"authors": [
+[
+"Elkan",
+"Charles"
+],
+[
+"Noto",
+"Keith"
+]
+],
+"year": 2008,
+"title": "Learning classifiers from only positive and unlabeled data",
+"venue": "Proceedings of the 14th ACM SIGKDD international conference on Knowledge discovery and data mining",
+"volume": "",
+"issue": "",
+"page": "213-220",
+"type": "proceedings-article",
+"meta_source": "crossref",
+"preprint": false,
+"publisher": "ACM",
+"note": "v7: background reference, not an included study"
+},
+{
+"key": "petersen2015guidelines",
+"origin": "background",
+"sid": null,
+"doi": "10.1016/j.infsof.2015.03.007",
+"authors": [
+[
+"Petersen",
+"Kai"
+],
+[
+"Vakkalanka",
+"Sairam"
+],
+[
+"Kuzniarz",
+"Ludwik"
+]
+],
+"year": 2015,
+"title": "Guidelines for conducting systematic mapping studies in software engineering: An update",
+"venue": "Information and Software Technology",
+"volume": "64",
+"issue": "",
+"page": "1-18",
+"type": "journal-article",
+"meta_source": "crossref",
+"preprint": false,
+"publisher": "Elsevier BV",
+"note": "v7: background reference, not an included study"
+},
+{
+"key": "kitchenham2011using",
+"origin": "background",
+"sid": null,
+"doi": "10.1016/j.infsof.2010.12.011",
+"authors": [
+[
+"Kitchenham",
+"Barbara A."
+],
+[
+"Budgen",
+"David"
+],
+[
+"Brereton",
+"O. Pearl"
+]
+],
+"year": 2011,
+"title": "Using mapping studies as the basis for further research – A participant-observer case study",
+"venue": "Information and Software Technology",
+"volume": "53",
+"issue": "6",
+"page": "638-651",
+"type": "journal-article",
+"meta_source": "crossref",
+"preprint": false,
+"publisher": "Elsevier BV",
+"note": "v7: background reference, not an included study"
+},
+{
+"key": "wohlin2014guidelines",
+"origin": "background",
+"sid": null,
+"doi": "10.1145/2601248.2601268",
+"authors": [
+[
+"Wohlin",
+"Claes"
+]
+],
+"year": 2014,
+"title": "Guidelines for snowballing in systematic literature studies and a replication in software engineering",
+"venue": "Proceedings of the 18th International Conference on Evaluation and Assessment in Software Engineering",
+"volume": "",
+"issue": "",
+"page": "1-10",
+"type": "proceedings-article",
+"meta_source": "crossref",
+"preprint": false,
+"publisher": "ACM",
+"note": "v7: background reference, not an included study"
+},
+{
+"key": "rethlefsen2021prisma",
+"origin": "background",
+"sid": null,
+"doi": "10.1186/s13643-020-01542-z",
+"authors": [
+[
+"Rethlefsen",
+"Melissa L."
+],
+[
+"Kirtley",
+"Shona"
+],
+[
+"Waffenschmidt",
+"Siw"
+],
+[
+"Ayala",
+"Ana Patricia"
+],
+[
+"Moher",
+"David"
+],
+[
+"Page",
+"Matthew J."
+],
+[
+"Koffel",
+"Jonathan B."
+],
+[
+"Blunt",
+"Heather"
+],
+[
+"Brigham",
+"Tara"
+],
+[
+"Chang",
+"Steven"
+],
+[
+"Clark",
+"Justin"
+],
+[
+"Conway",
+"Aislinn"
+],
+[
+"Couban",
+"Rachel"
+],
+[
+"de Kock",
+"Shelley"
+],
+[
+"Farrah",
+"Kelly"
+],
+[
+"Fehrmann",
+"Paul"
+],
+[
+"Foster",
+"Margaret"
+],
+[
+"Fowler",
+"Susan A."
+],
+[
+"Glanville",
+"Julie"
+],
+[
+"Harris",
+"Elizabeth"
+],
+[
+"Hoffecker",
+"Lilian"
+],
+[
+"Isojarvi",
+"Jaana"
+],
+[
+"Kaunelis",
+"David"
+],
+[
+"Ket",
+"Hans"
+],
+[
+"Levay",
+"Paul"
+],
+[
+"Lyon",
+"Jennifer"
+],
+[
+"McGowan",
+"Jessie"
+],
+[
+"Murad",
+"M. Hassan"
+],
+[
+"Nicholson",
+"Joey"
+],
+[
+"Pannabecker",
+"Virginia"
+],
+[
+"Paynter",
+"Robin"
+],
+[
+"Pinotti",
+"Rachel"
+],
+[
+"Ross-White",
+"Amanda"
+],
+[
+"Sampson",
+"Margaret"
+],
+[
+"Shields",
+"Tracy"
+],
+[
+"Stevens",
+"Adrienne"
+],
+[
+"Sutton",
+"Anthea"
+],
+[
+"Weinfurter",
+"Elizabeth"
+],
+[
+"Wright",
+"Kath"
+],
+[
+"Young",
+"Sarah"
+]
+],
+"year": 2021,
+"title": "PRISMA-S: an extension to the PRISMA Statement for Reporting Literature Searches in Systematic Reviews",
+"venue": "Systematic Reviews",
+"volume": "10",
+"issue": "1",
+"page": "39",
+"type": "journal-article",
+"meta_source": "crossref",
+"preprint": false,
+"publisher": "Springer Science and Business Media LLC",
+"note": "v7: background reference, not an included study"
+},
+{
+"key": "guo2024automated",
+"origin": "background",
+"sid": null,
+"doi": "10.2196/48996",
+"authors": [
+[
+"Guo",
+"Eddie"
+],
+[
+"Gupta",
+"Mehul"
+],
+[
+"Deng",
+"Jiawen"
+],
+[
+"Park",
+"Ye-Jean"
+],
+[
+"Paget",
+"Michael"
+],
+[
+"Naugler",
+"Christopher"
+]
+],
+"year": 2024,
+"title": "Automated Paper Screening for Clinical Reviews Using Large Language Models: Data Analysis Study",
+"venue": "Journal of Medical Internet Research",
+"volume": "26",
+"issue": "",
+"page": "e48996",
+"type": "journal-article",
+"meta_source": "crossref",
+"preprint": false,
+"publisher": "JMIR Publications Inc.",
+"note": "v7: background reference, not an included study"
+},
+{
+"key": "khraisha2024can",
+"origin": "background",
+"sid": null,
+"doi": "10.1002/jrsm.1715",
+"authors": [
+[
+"Khraisha",
+"Qusai"
+],
+[
+"Put",
+"Sophie"
+],
+[
+"Kappenberg",
+"Johanna"
+],
+[
+"Warraitch",
+"Azza"
+],
+[
+"Hadfield",
+"Kristin"
+]
+],
+"year": 2024,
+"title": "Can large language models replace humans in systematic reviews? Evaluating GPT-4's efficacy in screening and extracting data from peer‐reviewed and grey literature in multiple languages",
+"venue": "Research Synthesis Methods",
+"volume": "15",
+"issue": "4",
+"page": "616-626",
+"type": "journal-article",
+"meta_source": "crossref",
+"preprint": false,
+"publisher": "Wiley",
+"note": "v7: background reference, not an included study"
 }
 ]
