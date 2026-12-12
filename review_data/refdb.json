@@ -32104,7 +32104,7 @@
   "sid": 321,
   "doi": "10.5281/zenodo.24485437",
   "url": "",
-  "title": "Triage: Risk-Controlled, Cost-Aware Continue-Stop-Ask Decisions for Agents under Self-Censored Feedback",
+  "title": "Controlling Risk and Cost When Stopping, Continuing, or Reviewing Agent Runs",
   "authors": [
    [
     "Lu",
@@ -32112,7 +32112,7 @@
    ]
   ],
   "year": 2026,
-  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "venue": "Zenodo",
   "volume": "",
   "issue": "",
   "page": "",
