@@ -3420,18 +3420,6 @@
 "status": ""
 },
 {
-"key": "sen2017contextual",
-"title": "Contextual Bandits with Latent Confounders: An NMF Approach",
-"year": 2017,
-"doi": "10.48550/arxiv.1606.00119",
-"url": "",
-"venue": "International Conference on Artificial Intelligence and Statistics",
-"meta_source": "openalex",
-"preprint": false,
-"origin": "database",
-"status": ""
-},
-{
 "key": "she2025fairsense",
 "title": "FairSense: Long-Term Fairness Analysis of ML-Enabled Systems",
 "year": 2025,
@@ -4626,18 +4614,6 @@
 "doi": "10.1145/3366423.3380037",
 "url": "",
 "venue": "Proceedings of the Web Conference 2020",
-"meta_source": "crossref",
-"preprint": false,
-"origin": "database",
-"status": ""
-},
-{
-"key": "zhang2025addressing",
-"title": "Addressing Correlated Latent Exogenous Variables in Debiased Recommender Systems",
-"year": 2025,
-"doi": "10.1145/3711896.3736832",
-"url": "",
-"venue": "Proceedings of the 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2",
 "meta_source": "crossref",
 "preprint": false,
 "origin": "database",

@@ -1,5 +1,5 @@
 # Reproduce the reported results from the coded data: agreement statistics, association tests, sensitivity analyses,
-# LaTeX tables and data figures (written to output/), then compare the headline numbers with those in the article.
+# LaTeX tables and data figures (written to output/), then compare the headline numbers with the recorded values.
 # Usage: python scripts/reproduce.py     Exit code 0 means that every comparison matched.
 import subprocess, sys, os, json, csv, collections, filecmp, shutil, tempfile
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); D = os.path.join(R, "review_data"); S = os.path.join(R, "scripts"); O = os.path.join(R, "output")
@@ -24,7 +24,7 @@ pct = lambda a, b: int(100 * a / b + .5)
 def share(m, b): s = [r for r in det if r["mechanism"].startswith(m)]; return (len(s), pct(sum(r["assumption"].startswith(b) for r in s), len(s)))
 ft = list(csv.DictReader(open(os.path.join(D, "fulltext_validation_v5.csv"), encoding="utf-8"))); ev = J("evidence_claim_audit_v5_summary.json")
 k = lambda t: (round(ag[t]["agreement"] * 100), round(ag[t]["kappa"], 2))
-C = [  # (description, recomputed, value reported in the article)
+C = [  # (description, recomputed, recorded value)
  ("records retrieved", raw, 3054), ("unique records", uniq, 2625), ("duplicates", raw - uniq, 429), ("title-stage exclusions", uniq - len(ab), 1995),
  ("abstracts screened", len(ab), 630), ("abstract-stage exclusions", len(ex), 59), ("E1-E5", [ec[f"E{i}"] for i in range(1, 6)], [18, 6, 19, 2, 14]),
  ("coded studies", len(rows), 571), ("backward / forward / foundational", [org["snowball"], org["forward"], org["seed"] + org["seed-arxiv"]], [67, 154, 18]),

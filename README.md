@@ -13,7 +13,9 @@ pip install -r requirements.txt
 python scripts/reproduce.py
 ```
 
-No internet connection or API key is needed. The script recomputes the agreement statistics, association tests and sensitivity analyses, writes the LaTeX tables and data figures to `output/`, and compares the headline numbers with those in the article. It prints `MATCH` or `DIFF` for each.
+No internet connection or API key is needed. The script recomputes the agreement statistics, association tests and sensitivity analyses, writes the LaTeX tables and data figures to `output/`, and compares the headline numbers with the recorded values. It prints `MATCH` or `DIFF` for each.
+
+The article reports quantitative findings only for the observation mechanism, which two coders classified reliably. The assumption, method, evaluation-evidence, domain and fairness codes, and the analyses built on them (association tests, sensitivity analyses, Figs. 5–9 of earlier versions), are released here for transparency; because agreement on these codes was moderate or untested, the article does not interpret them as findings.
 
 ## Contents
 
