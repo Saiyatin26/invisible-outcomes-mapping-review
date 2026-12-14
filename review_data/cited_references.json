@@ -252,18 +252,6 @@
 "status": ""
 },
 {
-"key": "bao2026orcarouter",
-"title": "OrcaRouter: A Production-Oriented LLM Router with Hybrid Offline-Online Learning",
-"year": 2026,
-"doi": "10.48550/arxiv.2605.30736",
-"url": "",
-"venue": "arXiv",
-"meta_source": "datacite",
-"preprint": true,
-"origin": "database",
-"status": "verified v8"
-},
-{
 "key": "barakova2013sample",
 "title": "Sample selection bias in acquisition credit scoring models: an evaluation of the supplemental-data approach",
 "year": 2013,
@@ -360,18 +348,6 @@
 "status": ""
 },
 {
-"key": "bi2026generative",
-"title": "Generative Pseudo-Labeling for Pre-Ranking with Large Language Models",
-"year": 2026,
-"doi": "10.1145/3799682.3840123",
-"url": "",
-"venue": "Proceedings of the 35th ACM International Conference on Information and Knowledge Management",
-"meta_source": "crossref",
-"preprint": false,
-"origin": "database",
-"status": "verified v8"
-},
-{
 "key": "biswas2026adaptive",
 "title": "Adaptive Budgeted Sampling for Off-Policy Evaluation from Multiple Loggers",
 "year": 2026,
@@ -392,18 +368,6 @@
 "venue": "Proceedings of the 1st International Workshop on Dependability and Trustworthiness of Safety-Critical Systems with Machine Learned Components",
 "meta_source": "crossref",
 "preprint": false,
-"origin": "database",
-"status": ""
-},
-{
-"key": "bonin2025offline",
-"title": "Offline A/B Testing of Slate Recommendation Systems with LLMs: Reducing the Dependency on Pre-Collected User Interaction Data",
-"year": 2025,
-"doi": "10.48550/arxiv.2511.04541",
-"url": "",
-"venue": "arXiv",
-"meta_source": "arxiv+manual",
-"preprint": true,
 "origin": "database",
 "status": ""
 },
@@ -2484,18 +2448,6 @@
 "status": ""
 },
 {
-"key": "lu2026triage",
-"title": "Controlling Risk and Cost When Stopping, Continuing, or Reviewing Agent Runs",
-"year": 2026,
-"doi": "10.5281/zenodo.24485437",
-"url": "",
-"venue": "Zenodo",
-"meta_source": "datacite",
-"preprint": true,
-"origin": "database",
-"status": "verified v8"
-},
-{
 "key": "lum2016predict",
 "title": "To Predict and Serve?",
 "year": 2016,
@@ -4375,18 +4327,6 @@
 "url": "",
 "venue": "Annals of Operations Research",
 "meta_source": "crossref",
-"preprint": false,
-"origin": "database",
-"status": ""
-},
-{
-"key": "fard2026growthhacker",
-"title": "GrowthHacker: Automated Off-Policy Evaluation Optimization Using Code-Modifying LLM Agents",
-"year": 2026,
-"doi": "10.1145/3815588",
-"url": "",
-"venue": "ACM Transactions on Software Engineering and Methodology",
-"meta_source": "openalex",
 "preprint": false,
 "origin": "database",
 "status": ""
