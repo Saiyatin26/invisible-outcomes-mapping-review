@@ -45,7 +45,7 @@ In the repository only (not in Online Resource 1):
 
 | Folder | Content |
 |---|---|
-| `manuscript_anonymised/` | Version 10 of the manuscript (PDF, DOCX, LaTeX with bibliography and figures) without author names, affiliations and initials. The version for the journal carries a title page with names |
+| `manuscript_anonymised/` | Version 10.1 of the manuscript (PDF, DOCX, LaTeX with bibliography and figures) without author names, affiliations and initials. The version for the journal carries a title page with names |
 | `supplementary/` | PRISMA 2020 checklist and supplementary tables |
 | `release_documents/` | Internal release audit, change log, version comparison, journal checklist, simulated reviewer questions, open author tasks, and the answers of an AI-filled check workbook (no abstracts). These are working documents. The simulated reviews are not real reviews, and the workbook answers are **not** human verification |
 

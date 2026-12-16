@@ -17,17 +17,17 @@
 `Final_Research_Submission_Package_v9_3_author_approval_fixed.zip` was **not found** in the Downloads, Desktop and Documents folders. A search of the whole home folder was stopped because it blocked the other checks. `FInal_one.zip` has the change that this name describes (approval paragraph removed, PDF and Word rebuilt on 15 December at 13:10), so it was used as that version. If your file differs, compare its SHA-256 with the table. Versions 5 to 8 are earlier stages and were not compared file by file.
 
 ## What changed between the main versions
-| Step | Change | Decision in version 10 |
+| Step | Change | Decision |
 |---|---|---|
 | v9 to v9.1 | Workbook filled in, all initials "AI" | Kept as received. Not used as human verification |
 | v9.2 to v9.3 | Paragraph on a web-based terminology audit | Removed. Replaced by a real OpenAlex search with its own log |
 | v9.3 | 40 of 40 (mechanism) separated from 18 of 40 (evaluation evidence) | Kept |
-| v9.3 to FInal_one | Author-approval paragraph removed | Kept removed |
+| v9.3 to FInal_one | Author-approval paragraph removed | Kept removed in version 10. Added again in 10.1, after the first author reported the approval of all five authors |
 | FInal_one, Word file | Kappa values missing in one paragraph ("assumptions ()") | Not used. The Word file is rebuilt from LaTeX |
 | FInal_one, ESM 1 | Contained output files, caches and package notes | Not used. Rebuilt clean |
 | FInal_one, "no public randomised data for one-sided censoring" | Too strong | Corrected: one lending experiment has public data |
 | v9.3 to 16 December | 571 to 681 coded, 810 to 904 included | Kept. AI-only decisions, stated openly |
-| To version 10 | 13 corrections | See `Scientific_Change_Log.md` |
+| To versions 10 and 10.1 | 13 and 2 corrections | See `Scientific_Change_Log.md` |
 
 ## Old labels that remain on purpose
 Script and data names such as `analysis_v8.py` and `extraction_v8.csv` show where the data came from, so they were not renamed.

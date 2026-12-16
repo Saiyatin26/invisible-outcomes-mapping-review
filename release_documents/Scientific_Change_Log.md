@@ -1,5 +1,11 @@
 # Scientific change log
 
+## Version 10.1 (16 December 2026)
+| # | Original issue | Correction | Location | Reason | Evidence | Author confirmation |
+|---|---|---|---|---|---|---|
+| 1 | The paper said the second reviewer used AI "to draft short notes" but not when, or how the notes are labelled | Order (decision first, note afterwards) given as reported by the reviewer; the label "AI-Assisted Preliminary Assessment" and the missing record of the order are stated | 3.5, 3.8 | The label could be read as AI judging first | The reviewer's file (private); account relayed by the first author | Reported |
+| 2 | No approval sentence | "All authors read and approved the final manuscript." added; matching sentence in the cover letter | Declarations, cover letter | Approval of all five authors reported | Statement of the first author | Reported; keep a written record |
+
 ## Version 10 (16 December 2026), release audit
 | # | Original issue | Correction | Location | Reason | Evidence | Author confirmation |
 |---|---|---|---|---|---|---|
@@ -26,4 +32,3 @@ The statement that no randomised data exist for one-sided censoring was correcte
 ## Not changed on purpose
 - The kappa values, sample sizes and seeds.
 - The evidence base in this audit: no study was added, removed or recoded in version 10.
-- No statement of author approval was added.

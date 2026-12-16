@@ -1,7 +1,13 @@
 # Author task list
-**Status: not ready for submission.** Nothing here has been marked as done on anyone's behalf.
+Version 10.1, 16 December 2026.
 
-## Needed before submission
+**Reported as done by the first author:** the second reviewer worked alone, did not see the first-pass answers and decided before using AI for the notes (task 1); all five authors, including the supervising authors, approved the paper (tasks 9 and 10).
+
+**Still needed before submission:** show the changes of version 10.1 to the other authors (9), and tasks 8, 11, 12 and 13.
+
+**Recommended but not done:** tasks 2 to 7. The paper states that these decisions rest on AI alone.
+
+## All tasks
 | # | Who | Task | Where |
 |---|---|---|---|
 | 1 | Second reviewer (third author) and first author | State in writing what the second reviewer did before the independent check. The declarations list this person under both screening and independent verification | Section 3.5, Author contributions |

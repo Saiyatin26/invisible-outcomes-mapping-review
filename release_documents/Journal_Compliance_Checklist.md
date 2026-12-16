@@ -9,7 +9,7 @@ Checked on **16 December 2026** on the journal's own pages:
 | Author names, affiliation with city and country, corresponding e-mail | Requires author confirmation | Present; the authors must confirm order and spelling |
 | ORCID iDs "if available" | Requires author confirmation | None supplied |
 | No change of authors after submission | Requires author confirmation | Settle the list first |
-| Approval by all co-authors and the institution (implied by submitting) | **Non-compliant until confirmed** | No approval is documented |
+| Approval by all co-authors and the institution (implied by submitting) | Requires author confirmation | Approval by all five authors reported by the first author on 16 December 2026. The changes of version 10.1 must be shown to the others; keep a written record |
 | Abstract 150 to 250 words, no undefined abbreviations or references | Compliant | Word count in Release_Audit.md |
 | 4 to 6 keywords | Compliant | 6 |
 | At most three heading levels, decimal | Compliant | Run-in paragraph titles are not numbered |

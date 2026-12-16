@@ -1,5 +1,5 @@
 # Reviewer questions and evidence-based answers
-Version 10, 16 December 2026. An internal simulation written with an AI assistant from the manuscript and its data. **These are not real reviews, and the answers are not statements by the authors.** Section numbers refer to the manuscript (MS); OR = Online Resource.
+Version 10.1, 16 December 2026. An internal simulation written with an AI assistant from the manuscript and its data. **These are not real reviews, and the answers are not statements by the authors.** Section numbers refer to the manuscript (MS); OR = Online Resource.
 
 Severity: critical, major, moderate, minor. Status: **answered** (the manuscript or data answer it), **partly** (a real weakness remains), **open** (needs an author).
 
@@ -59,11 +59,11 @@ Severity: critical, major, moderate, minor. Status: **answered** (the manuscript
 | # | Question and why it is asked | Where | Evidence-based answer | Change in v10 | Left for authors | Severity / status |
 |---|---|---|---|---|---|---|
 | 5.1 | What did the AI do and what did people do? | MS 3.5, 3.8 | AI: first-pass screening and coding, later re-screening, the supplementary search, full-text checks and drafting. People: a second reviewer decided 100 screening and 50 coding cases. | Supplementary search and audit use listed in 3.8 | Confirm that 3.5 to 3.8 are true | Critical / open |
-| 5.2 | Is the second reviewer independent? | MS 3.5, 12.3; declarations | The second reviewer is an author and is also listed under "literature search and screening". | None | **State what this person did before the check** | Critical / open |
+| 5.2 | Is the second reviewer independent? | MS 3.5, 12.3; declarations | The second reviewer is an author, worked alone and did not see the first-pass answers. The notes in the file are labelled "AI-Assisted Preliminary Assessment"; the reviewer reports deciding first. The file does not show the order. | **Stated in 3.5 and 3.8 (version 10.1)** | Keep a written statement by the reviewer | Critical / partly |
 | 5.3 | Were later decisions checked by people? | MS 3.3, 3.8 | No. First-pass decisions outside the two samples, the 18 studies of the third correction, the 110 supplementary studies and the 56-text check have no second person. The MS says so in 3.8. | None | Complete the two check workbooks | Critical / open |
 | 5.4 | Is there any sign of unsupported verification claims? | Workbook v2 | Its initials all read "AI" and Reviewer 2 is empty in sheet 6. It is not cited as human verification anywhere. | Audit in Release_Audit.md | Fill in with real initials | Critical / answered in MS, open in fact |
 | 5.5 | How were disagreements resolved? | MS 3.5; OR1 `adjudication_v5.txt` | AI-proposed resolutions with reasons, checked by the authors (confirmed by the first author). | None | All authors confirm | Major / open |
-| 5.6 | Have all authors approved? | Declarations, cover letter | Not documented. No approval is claimed. | None | Written approval of this exact version | Critical / open |
+| 5.6 | Have all authors approved? | Declarations, cover letter | Yes, as reported by the first author on 16 December 2026. | Approval sentence added (version 10.1) | Show the last changes to all; keep written approvals | Critical / partly |
 
 ## Reviewer 6: editor
 | # | Question and why it is asked | Where | Evidence-based answer | Change in v10 | Left for authors | Severity / status |

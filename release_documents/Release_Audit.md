@@ -1,5 +1,5 @@
-# Release audit, version 10
-16 December 2026. **Status: NOT YET READY FOR SUBMISSION.** The files are consistent. What is missing is human verification and author approval.
+# Release audit, version 10.1
+16 December 2026. **Status: ready for author approval of the final wording, then for submission.** The files are consistent. The optional human checks below were not done; the paper says which decisions rest on AI alone.
 
 ## Check A: scientific and editorial
 | Check | Result |
@@ -10,7 +10,8 @@
 | Kappa values | Pass, recomputed with separate code |
 | Number checks in the paper | 43 of 43 pass (`qa_checks.py`, kept by the authors) |
 | Old numbers (571, 810, 3054, 2625) | Only where the main search is described as such |
-| Placeholders, TODO, FIXME, approval sentence | None in the manuscript |
+| Placeholders, TODO, FIXME | None in the manuscript |
+| Approval sentence | Added in version 10.1 because the first author reported the approval of all five authors. No written record was seen |
 | Claims of validation for TLDO | None; described as unvalidated each time |
 | Comparison with existing reviews | Extended from 24 to 36; novelty claims narrowed |
 | Abstract and keywords | Within 150 to 250 words; 6 keywords |
@@ -53,5 +54,5 @@ The reported agreement values come from a different, earlier check (100 screenin
 6. TLDO is untested.
 
 ## Possible problems for the authors to settle
-- The second reviewer is listed both under "Literature search and screening" and "Independent verification". If this person took part in the first screening of the same records, the check was not independent.
-- No document shows that all five authors approved this version.
+- The notes on all 150 records in the second reviewer's file are labelled "AI-Assisted Preliminary Assessment". The first author reports that the reviewer decided first and used AI only afterwards for the notes, without seeing the first-pass answers. The file cannot show the order, and the paper now says so.
+- Keep written records of the five approvals and of the second reviewer's account.
