@@ -38,7 +38,7 @@ C = [  # (description, recomputed, recorded value)
  ("Cramer's V", [round(an[x]["cramers_v"], 2) for x in ("mech_x_method", "mech_x_assumption", "mech_x_evaluation", "domain_x_method", "domain_x_assumption")], [0.42, 0.44, 0.18, 0.28, 0.26]),
  ("full texts / evaluation code agrees / randomised", [len(ft), sum(r["agree"] == "yes" for r in ft), sum(r["eval_fulltext"].startswith("randomised") for r in ft)], [40, 18, 13]),
  ("policy-value full texts with bounds (screen)", [ev["policy value"]["n"], ev["policy value"]["sensitivity_or_bounds"]], [20, 0]),
- ("fairness / LLM studies", [sum(r["fairness"] == "yes" for r in rows), sum(r["llm_related"] == "yes" for r in rows)], [62, 16])]
+ ("fairness / LLM studies", [sum(r["fairness"] == "yes" for r in rows), sum(r["llm_related"] == "yes" for r in rows)], [62, 17])]
 bad = 0
 for d, v, e in C:
     ok = v == e; bad += not ok; print("MATCH" if ok else "DIFF ", d, "| recomputed:", v, "" if ok else f"| reported: {e}")

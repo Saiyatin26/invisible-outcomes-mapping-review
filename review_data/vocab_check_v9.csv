@@ -1,0 +1,142 @@
+vocabulary,openalex_id,doi,year,type,title,cited_by,abstract,in_review
+ULTR,https://openalex.org/W2507134384,https://doi.org/10.1145/3018661.3018699,2017,conference-paper,Unbiased Learning-to-Rank with Biased Feedback,746,yes,included
+ULTR,https://openalex.org/W2769473018,https://doi.org/10.1145/3159652.3159732,2018,conference-paper,Position Bias Estimation for Unbiased Learning to Rank in Personal Search,352,yes,included
+ULTR,https://openalex.org/W2797400361,https://doi.org/10.1145/3209978.3209986,2018,conference-paper,Unbiased Learning to Rank with Unbiased Propensity Estimation,290,yes,not retrieved
+Delayed feedback,https://openalex.org/W2021866613,https://doi.org/10.1145/2623330.2623634,2014,conference-paper,Modeling delayed feedback in display advertising,254,yes,included
+CLTR,https://openalex.org/W2905569957,https://doi.org/10.1145/3289600.3291017,2019,conference-paper,Estimating Position Bias without Intrusive Interventions,184,yes,not retrieved
+Delayed feedback,https://openalex.org/W3187615801,https://doi.org/10.1145/3447548.3467071,2021,conference-paper,Modeling the Sequential Dependence among Audience Multi-step Conversions with Multi-task Learning in Targeted Display Advertising,162,yes,not retrieved
+CLTR,https://openalex.org/W2955421345,https://doi.org/10.1145/3331184.3331202,2019,conference-paper,A General Framework for Counterfactual Learning-to-Rank,152,yes,not retrieved
+ULTR,https://openalex.org/W2912255075,https://doi.org/10.1145/3308558.3313447,2019,conference-paper,Unbiased LambdaMART: An Unbiased Pairwise Learning-to-Rank Algorithm,119,yes,not retrieved
+ULTR,https://openalex.org/W2911802745,https://doi.org/10.1145/3308558.3313697,2019,conference-paper,Addressing Trust Bias for Unbiased Learning-to-Rank,116,yes,not retrieved
+ULTR; CLTR,https://openalex.org/W3028135017,https://doi.org/10.1145/3397271.3401102,2020,conference-paper,Policy-Aware Unbiased Learning to Rank for Top-k Rankings,90,yes,not retrieved
+ULTR; CLTR,https://openalex.org/W4288079518,https://doi.org/10.1145/3340531.3412031,2020,conference-paper,When Inverse Propensity Scoring does not Work: Affine Corrections for Unbiased Learning to Rank,83,yes,not retrieved
+CLTR,https://openalex.org/W3112511105,https://doi.org/10.1145/3437963.3441794,2021,conference-paper,Unifying Online and Counterfactual Learning to Rank: A Novel Counterfactual Estimator that Effectively Utilizes Online Interventions,81,yes,not retrieved
+ULTR,https://openalex.org/W3130740428,https://doi.org/10.1145/3439861,2021,article,Unbiased Learning to Rank: Online or Offline?,78,yes,not retrieved
+ULTR,https://openalex.org/W2899259597,https://doi.org/10.1145/3331184.3331238,2019,conference-paper,Intervention Harvesting for Context-Dependent Examination-Bias Estimation,77,yes,not retrieved
+Delayed feedback,https://openalex.org/W2785978487,https://doi.org/10.48550/arxiv.1802.00255,2018,preprint,A Nonparametric Delayed Feedback Model for Conversion Rate Prediction,62,yes,not retrieved
+ULTR,https://openalex.org/W2947404296,https://doi.org/10.1145/3292500.3330676,2019,conference-paper,Combining Decision Trees and Neural Networks for Learning-to-Rank in Personal Search,61,yes,not retrieved
+Delayed feedback,https://openalex.org/W2768307941,https://doi.org/10.1145/3124749.3124750,2017,conference-paper,A Practical Framework of Conversion Rate Prediction for Online Display Advertising,58,yes,not retrieved
+ULTR,https://openalex.org/W4307539157,https://doi.org/10.1145/3569453,2023,article,Doubly Robust Estimation for Correcting Position Bias in Click Feedback for Unbiased Learning to Rank,56,yes,included
+Delayed feedback,https://openalex.org/W3110889227,https://doi.org/10.1609/aaai.v35i5.16587,2021,conference-paper,Capturing Delayed Feedback in Conversion Rate Prediction via Elapsed-Time Sampling,56,yes,not retrieved
+CLTR,https://openalex.org/W3026200234,https://doi.org/10.1145/3397271.3401299,2020,conference-paper,Cascade Model-based Propensity Estimation for Counterfactual Learning to Rank,50,yes,not retrieved
+Delayed feedback,https://openalex.org/W3004726539,https://doi.org/10.1145/3366423.3380032,2020,conference-paper,A Feedback Shift Correction in Predicting Conversion Rates under Delayed Feedback,50,yes,not retrieved
+ULTR,https://openalex.org/W3080913646,https://doi.org/10.1145/3394486.3403336,2020,conference-paper,Debiasing Grid-based Product Search in E-commerce,49,yes,not retrieved
+Delayed feedback,https://openalex.org/W3167758559,https://doi.org/10.1145/3447548.3467086,2021,conference-paper,Real Negatives Matter: Continuous Training with Real Negatives for Delayed Feedback Modeling,48,yes,not retrieved
+ULTR,https://openalex.org/W3115487106,https://doi.org/10.1145/3437963.3441751,2021,conference-paper,Unbiased Learning to Rank in Feeds Recommendation,45,yes,not retrieved
+Delayed feedback,https://openalex.org/W4224308256,https://doi.org/10.1145/3485447.3511965,2022,conference-paper,Asymptotically Unbiased Estimation for Delayed Feedback Modeling via Label Correction,44,yes,not retrieved
+ULTR,https://openalex.org/W2897785891,https://doi.org/10.1145/3269206.3274274,2018,conference-paper,Unbiased Learning to Rank: Theory and Practice,42,yes,not retrieved
+ULTR,https://openalex.org/W7133209813,https://doi.org/10.52202/068431-0083,2022,conference-paper,A Large Scale Search Dataset for Unbiased Learning to Rank,42,yes,not retrieved
+Delayed feedback,https://openalex.org/W3034260007,https://doi.org/10.24963/ijcai.2020/487,2020,conference-paper,An Attention-based Model for Conversion Rate Prediction with Delayed Feedback via Post-click Calibration,36,yes,not retrieved
+ULTR,https://openalex.org/W3115087172,https://doi.org/10.1145/3437963.3441798,2021,conference-paper,Non-Clicks Mean Irrelevant? Propensity Ratio Scoring As a Correction,35,yes,not retrieved
+ULTR,https://openalex.org/W4284672561,https://doi.org/10.1145/3477495.3531837,2022,conference-paper,Revisiting Two-tower Models for Unbiased Learning to Rank,34,yes,not retrieved
+ULTR,https://openalex.org/W4393968591,https://doi.org/10.1145/3626772.3657892,2024,conference-paper,Unbiased Learning to Rank Meets Reality: Lessons from Baidu's Large-Scale Search Dataset,33,yes,not retrieved
+ULTR,https://openalex.org/W4385562516,https://doi.org/10.1145/3580305.3599914,2023,conference-paper,Towards Disentangling Relevance and Bias in Unbiased Learning to Rank,31,yes,not retrieved
+CLTR,https://openalex.org/W3155345376,https://doi.org/10.1145/3404835.3462901,2021,conference-paper,Adapting Interactional Observation Embedding for Counterfactual Learning to Rank,30,yes,not retrieved
+CLTR,https://openalex.org/W7125791522,https://doi.org/10.69987/jacs.2025.51201,2025,article,Counterfactual Learning-to-Rank for Ads: Off-Policy Evaluation on the Open Bandit Dataset,30,yes,included
+Delayed feedback,https://openalex.org/W3106911951,https://doi.org/10.48550/arxiv.2011.11826,2020,preprint,Delayed Feedback Modeling for the Entire Space Conversion Rate Prediction,30,yes,not retrieved
+CLTR,https://openalex.org/W4367860606,https://doi.org/10.1145/3539618.3591760,2023,conference-paper,Safe Deployment for Counterfactual Learning to Rank with Exposure-Based Risk Minimization,29,yes,included
+ULTR,https://openalex.org/W2985671795,https://doi.org/10.1145/3357384.3358131,2019,conference-paper,Correcting for Recency Bias in Job Recommendation,28,yes,not retrieved
+ULTR,https://openalex.org/W4392384534,https://doi.org/10.1145/3616855.3636451,2024,conference-paper,Unbiased Learning to Rank: On Recent Advances and Practical Applications,27,yes,included
+ULTR,https://openalex.org/W3089214483,https://doi.org/10.1145/3383313.3411552,2020,conference-paper,Counterfactual learning for recommender system,26,yes,included
+Delayed feedback,https://openalex.org/W4385261955,https://doi.org/10.1145/3580305.3599536,2023,conference-paper,Unbiased Delayed Feedback Label Correction for Conversion Rate Prediction,26,yes,included
+CLTR,https://openalex.org/W3015271280,https://doi.org/10.1007/978-3-030-45439-5_28,2020,conference-paper,Counterfactual Online Learning to Rank,25,no,included
+ULTR; CLTR,https://openalex.org/W2958135906,https://doi.org/10.1145/3366424.3383107,2020,conference-paper,Unbiased Learning to Rank: Counterfactual and Online Approaches,23,yes,not retrieved
+Apple tasting,https://openalex.org/W7133203602,https://doi.org/10.52202/075280-3500,2023,conference-paper,Strategic Apple Tasting,23,yes,included
+ULTR,https://openalex.org/W4321485563,https://doi.org/10.1145/3539597.3570395,2023,conference-paper,Model-based Unbiased Learning to Rank,22,yes,included
+CLTR,https://openalex.org/W3126910119,https://doi.org/10.1145/3442381.3450018,2021,conference-paper,Robust Generalization and Safe Query-Specializationin Counterfactual Learning to Rank,22,yes,not retrieved
+Delayed feedback,https://openalex.org/W3035466949,https://doi.org/10.1145/3397271.3401282,2020,conference-paper,Dual Learning Algorithm for Delayed Conversions,22,yes,not retrieved
+ULTR,https://openalex.org/W3210297745,https://doi.org/10.1145/3459637.3482020,2021,conference-paper,ULTRA: An Unbiased Learning To Rank Algorithm Toolbox,20,yes,not retrieved
+Delayed feedback,https://openalex.org/W4387848672,https://doi.org/10.1145/3583780.3615475,2023,conference-paper,Entire Space Cascade Delayed Feedback Modeling for Effective Conversion Rate Prediction,20,yes,included
+Delayed feedback,https://openalex.org/W3153549356,https://doi.org/10.1145/3404835.3463045,2021,conference-paper,Follow the Prophet: Accurate Online Conversion Rate Prediction in the Face of Delayed Feedback,20,yes,not retrieved
+Delayed feedback,https://openalex.org/W7133199656,https://doi.org/10.52202/068431-1899,2022,conference-paper,Generalized Delayed Feedback Model with Post-Click Information in Recommender Systems,20,yes,not retrieved
+CLTR,https://openalex.org/W3194610749,https://doi.org/10.1145/3459637.3482275,2021,conference-paper,Mixture-Based Correction for Position and Trust Bias in Counterfactual Learning to Rank,19,yes,not retrieved
+ULTR,https://openalex.org/W2978789038,https://doi.org/10.1007/978-3-030-32686-9_4,2019,conference-paper,Position Bias Estimation for Unbiased Learning-to-Rank in eCommerce Search,18,no,not retrieved
+ULTR,https://openalex.org/W4367292839,https://doi.org/10.48550/arxiv.2304.12650,2023,preprint,THUIR at WSDM Cup 2023 Task 1: Unbiased Learning to Rank,18,yes,not retrieved
+Delayed feedback,https://openalex.org/W4387846179,https://doi.org/10.1145/3583780.3614856,2023,conference-paper,Dually Enhanced Delayed Feedback Modeling for Streaming Conversion Rate Prediction,18,yes,not retrieved
+ULTR,https://openalex.org/W4400524681,https://doi.org/10.1145/3626772.3657772,2024,conference-paper,Unbiased Learning-to-Rank Needs Unconfounded Propensity Estimation,14,yes,not retrieved
+ULTR; CLTR,https://openalex.org/W4367701268,https://doi.org/10.1145/3539618.3591745,2023,conference-paper,On the Impact of Outlier Bias on User Clicks,14,yes,not retrieved
+CLTR,https://openalex.org/W4401202336,https://doi.org/10.1145/3627673.3679531,2024,conference-paper,Practical and Robust Safety Guarantees for Advanced Counterfactual Learning to Rank,14,yes,included
+ULTR,https://openalex.org/W4306316890,https://doi.org/10.1145/3511808.3557483,2022,conference-paper,Unbiased Learning to Rank with Biased Continuous Feedback,13,yes,not retrieved
+ULTR,https://openalex.org/W4372280083,https://doi.org/10.1145/3539618.3594247,2023,conference-paper,Recent Advances in the Foundations and Applications of Unbiased Learning to Rank,13,yes,included
+CLTR,https://openalex.org/W4394569847,https://doi.org/10.1145/3656481,2024,article,SARDINE: Simulator for Automated Recommendation in Dynamic and Interactive Environments,13,yes,not retrieved
+CLTR,https://openalex.org/W3028556448,https://doi.org/10.1145/3397271.3401069,2020,conference-paper,Accelerated Convergence for Counterfactual Learning to Rank,12,yes,not retrieved
+CLTR,https://openalex.org/W4366559947,https://doi.org/10.1145/3539618.3591639,2023,conference-paper,An Offline Metric for the Debiasedness of Click Models,12,yes,not retrieved
+Delayed feedback,https://openalex.org/W4306317215,https://doi.org/10.1145/3511808.3557557,2022,conference-paper,Calibrated Conversion Rate Prediction via Knowledge Distillation under Delayed Feedback in Online Advertising,12,yes,not retrieved
+Delayed feedback,https://openalex.org/W4281879013,https://doi.org/10.48550/arxiv.2205.12406,2022,preprint,Multi-Head Online Learning for Delayed Feedback Modeling,12,yes,not retrieved
+ULTR,https://openalex.org/W4290878292,https://doi.org/10.1145/3534678.3539468,2022,conference-paper,Scalar is Not Enough: Vectorization-based Unbiased Learning to Rank,11,yes,not retrieved
+Delayed feedback,https://openalex.org/W4299296448,https://doi.org/10.1145/3487553.3524217,2022,conference-paper,A Multi-Task Learning Approach for Delayed Feedback Modeling,11,yes,not retrieved
+ULTR,https://openalex.org/W4396723302,https://doi.org/10.1145/3589334.3645474,2024,conference-paper,Whole Page Unbiased Learning to Rank,10,yes,not retrieved
+CLTR,https://openalex.org/W4224943401,https://doi.org/10.1145/3477495.3531958,2022,conference-paper,Counterfactual Learning To Rank for Utility-Maximizing Query Autocompletion,10,yes,included
+Delayed feedback,https://openalex.org/W4384625621,https://doi.org/10.1145/3539618.3591747,2023,conference-paper,Online Conversion Rate Prediction via Neural Satellite Networks in Delayed Feedback Advertising,10,yes,not retrieved
+ULTR,https://openalex.org/W3006786016,https://doi.org/10.48550/arxiv.2002.12528,2020,preprint,Handling Position Bias for Unbiased Learning to Rank in Hotels Search,9,yes,not retrieved
+CLTR,https://openalex.org/W2806205339,https://doi.org/10.48550/arxiv.1806.03555,2018,preprint,Consistent Position Bias Estimation without Online Interventions for Learning-to-Rank,9,yes,not retrieved
+CLTR,https://openalex.org/W3156096500,https://doi.org/10.1145/3404835.3462937,2021,conference-paper,How do Online Learning to Rank Methods Adapt to Changes of Intent?,9,yes,not retrieved
+CLTR,https://openalex.org/W3193395366,https://doi.org/10.1145/3483382.3483402,2020,article,Learning from user interactions with rankings: a unification of the field,9,yes,included
+ULTR,https://openalex.org/W4412673554,https://doi.org/10.1145/3731120.3744604,2025,conference-paper,Unidentified and Confounded? Understanding Two-Tower Models for Unbiased Learning to Rank,8,yes,not retrieved
+Delayed feedback,https://openalex.org/W4393148161,https://doi.org/10.1609/aaai.v38i8.28726,2024,conference-paper,Online Conversion Rate Prediction via Multi-Interval Screening and Synthesizing under Delayed Feedback,8,yes,not retrieved
+ULTR,https://openalex.org/W3072481648,https://doi.org/10.1145/3340531.3412128,2020,conference-paper,Analysis of Multivariate Scoring Functions for Automatic Unbiased Learning to Rank,7,yes,not retrieved
+ULTR,https://openalex.org/W7171501744,https://doi.org/10.1109/caibda70336.2026.11621270,2026,conference-paper,Counterfactual Group-Aware Debiasing for Fair Ad Ranking under Exposure Confounding,7,yes,included
+CLTR,https://openalex.org/W4412673518,https://doi.org/10.1145/3731120.3744583,2025,conference-paper,Towards Two-Stage Counterfactual Learning to Rank,7,yes,included
+Delayed feedback,https://openalex.org/W4387847064,https://doi.org/10.1145/3583780.3615161,2023,conference-paper,Leveraging Post-Click User Behaviors for Calibrated Conversion Rate Prediction Under Delayed Feedback in Online Advertising,7,yes,not retrieved
+Apple tasting,https://openalex.org/W4388093165,https://doi.org/10.48550/arxiv.2310.19064,2024,conference-paper,Apple Tasting: Combinatorial Dimensions and Minimax Rates,7,yes,not retrieved
+ULTR,https://openalex.org/W3163042679,https://doi.org/10.48550/arxiv.2105.04761,2021,preprint,Federated Unbiased Learning to Rank,6,yes,not retrieved
+ULTR,https://openalex.org/W4396735732,https://doi.org/10.1145/3589334.3645356,2024,conference-paper,InfoRank: Unbiased Learning-to-Rank via Conditional Mutual Information Minimization,6,yes,not retrieved
+ULTR,https://openalex.org/W7133202396,https://doi.org/10.52202/068431-2420,2022,conference-paper,LBD: Decouple Relevance and Observation for Individual-Level Unbiased Learning to Rank,6,yes,not retrieved
+ULTR,https://openalex.org/W4327644052,https://doi.org/10.1007/978-3-031-28244-7_26,2023,conference-paper,Contrasting Neural Click Models and Pointwise IPS Rankers,6,no,not retrieved
+ULTR,https://openalex.org/W4388955642,https://doi.org/10.1145/3624918.3625340,2023,conference-paper,Unbiased Top-$k$ Learning to Rank with Causal Likelihood Decomposition,6,yes,included
+CLTR,https://openalex.org/W3118007541,https://doi.org/10.48550/arxiv.2012.04426,2020,preprint,Unifying Online and Counterfactual Learning to Rank,6,yes,not retrieved
+Delayed feedback,https://openalex.org/W7152404613,https://doi.org/10.1145/3774904.3792348,2026,conference-paper,"Delayed Feedback Modeling for Post-Click Gross Merchandise Volume Prediction: Benchmark, Insights and Approaches",6,yes,not retrieved
+Delayed feedback,https://openalex.org/W7152700261,https://doi.org/10.1145/3774904.3792327,2026,conference-paper,"Modeling Cascaded Delay Feedback for Online Net Conversion Rate Prediction: Benchmark, Insights and Solutions",6,yes,not retrieved
+ULTR,https://openalex.org/W7144063865,https://doi.org/10.20736/0002002310,2022,conference-paper,Overview of the NTCIR-16 Unbiased Learning to Rank Evaluation (ULTRE) Task,5,yes,not retrieved
+ULTR,https://openalex.org/W4321172858,https://doi.org/10.48550/arxiv.2302.07530,2023,preprint,Feature-Enhanced Network with Hybrid Debiasing Strategies for Unbiased Learning to Rank,5,yes,not retrieved
+ULTR,https://openalex.org/W4387158362,https://doi.org/10.48550/arxiv.2309.15560,2024,conference-paper,Identifiability Matters: Revealing the Hidden Recoverable Condition in Unbiased Learning to Rank,5,yes,not retrieved
+ULTR,https://openalex.org/W7144350200,https://doi.org/10.20736/0002001320,2023,conference-paper,Overview of the NTCIR-17 Unbiased Learning to Rank Evaluation 2 (ULTRE-2) Task,5,yes,not retrieved
+ULTR,https://openalex.org/W3095367057,https://doi.org/10.1007/978-3-030-60290-1_4,2020,conference-paper,Debiasing Learning to Rank Models with Generative Adversarial Networks,5,no,not retrieved
+CLTR,https://openalex.org/W3043282743,https://doi.org/10.48550/arxiv.2007.09798,2020,preprint,Counterfactual Learning to Rank using Heterogeneous Treatment Effect Estimation,5,yes,not retrieved
+Apple tasting,https://openalex.org/W4403570682,https://doi.org/10.48550/arxiv.2410.10404,2025,conference-paper,Deterministic Apple Tasting,5,yes,not retrieved
+ULTR,https://openalex.org/W4412377267,https://doi.org/10.1145/3726302.3729954,2025,conference-paper,Distributionally Robust Optimization for Unbiased Learning to Rank,4,yes,not retrieved
+ULTR,https://openalex.org/W4414449967,https://doi.org/10.1145/3746252.3761377,2025,conference-paper,Addressing Personalized Bias for Unbiased Learning to Rank,4,yes,not retrieved
+ULTR,https://openalex.org/W4377157057,https://doi.org/10.48550/arxiv.2305.09918,2023,preprint,Unconfounded Propensity Estimation for Unbiased Ranking,4,yes,not retrieved
+Delayed feedback,https://openalex.org/W4407832232,https://doi.org/10.1109/icdm59182.2024.00115,2024,conference-paper,Addressing Delayed Feedback in Conversion Rate Prediction: A Domain Adaptation Approach,4,yes,not retrieved
+Delayed feedback,https://openalex.org/W7137868436,https://doi.org/10.1609/aaai.v40i17.38483,2026,conference-paper,Delayed Feedback Modeling with Influence Functions,4,yes,not retrieved
+ULTR,https://openalex.org/W3094590156,https://doi.org/10.1145/3340531.3412144,2020,conference-paper,Bridging the Gap between Click and Relevance for Learning-to-Rank with Minimal Supervision,3,yes,not retrieved
+CLTR,https://openalex.org/W4412378001,https://doi.org/10.1145/3726302.3730310,2025,conference-paper,Investigating the Robustness of Counterfactual Learning to Rank Models: A Reproducibility Study,3,yes,not retrieved
+CLTR,https://openalex.org/W3188832012,https://doi.org/10.24963/ijcai.2021/656,2021,conference-paper,Unifying Online and Counterfactual Learning to Rank: A Novel Counterfactual Estimator that Effectively Utilizes Online Interventions (Extended Abstract),3,yes,not retrieved
+CLTR,https://openalex.org/W4367318941,https://doi.org/10.1145/3543873.3587610,2023,conference-paper,Intent-Aware Propensity Estimation via Click Pattern Stratification,3,yes,not retrieved
+ULTR,https://openalex.org/W4412377065,https://doi.org/10.1145/3726302.3730179,2025,conference-paper,Document Similarity Enhanced IPS Estimation for Unbiased Learning to Rank,2,yes,not retrieved
+ULTR,https://openalex.org/W4407699120,https://doi.org/10.1145/3701716.3715458,2025,conference-paper,Unbiased Learning to Rank with Query-Level Click Propensity Estimation: Beyond Pointwise Observation and Relevance,2,yes,not retrieved
+ULTR,https://openalex.org/W4321485279,https://doi.org/10.1145/3539597.3570393,2023,conference-paper,Separating Examination and Trust Bias from Click Predictions for Unbiased Relevance Ranking,2,yes,included
+CLTR,https://openalex.org/W4388955650,https://doi.org/10.1145/3624918.3625325,2023,conference-paper,Towards Sequential Counterfactual Learning to Rank,2,yes,included
+CLTR,https://openalex.org/W7133570163,https://doi.org/10.1145/3799914.3799936,2025,article,"Safe, Efficient, and Robust Reinforcement Learning for Ranking and Diffusion Models",2,yes,"retrieved, not included"
+Delayed feedback,https://openalex.org/W4386858758,https://doi.org/10.1109/icws60048.2023.00059,2023,conference-paper,"Freshness or Accuracy, Why Not Both? Addressing Delayed Feedback via Dynamic Graph Neural Networks",2,yes,not retrieved
+ULTR,https://openalex.org/W4391760810,https://doi.org/10.1145/3632754.3632942,2023,conference-paper,Recent Advancements in Unbiased Learning to Rank,1,yes,included
+ULTR,https://openalex.org/W4413521374,https://doi.org/10.1145/3745533.3745583,2025,conference-paper,Unbiased learning to rank algorithm based on VS-GAN,1,yes,not retrieved
+ULTR,https://openalex.org/W4293248099,https://doi.org/10.1145/3539813.3545119,2022,conference-paper,A General Framework for Pairwise Unbiased Learning to Rank,1,yes,not retrieved
+ULTR,https://openalex.org/W4402502436,https://doi.org/10.48550/arxiv.2408.09817,2024,preprint,Contextual Dual Learning Algorithm with Listwise Distillation for Unbiased Learning to Rank,1,yes,not retrieved
+ULTR,https://openalex.org/W7207627020,https://doi.org/10.20736/0002002312,2022,conference-paper,UTIRL at the NTCIR-16 ULTRE Task,1,yes,not retrieved
+ULTR,https://openalex.org/W4385014717,https://doi.org/10.48550/arxiv.2307.10204,2023,preprint,An IPW-based Unbiased Ranking Metric in Two-sided Markets,1,yes,not retrieved
+ULTR,https://openalex.org/W3216511821,https://doi.org/10.48550/arxiv.2111.12929,2021,preprint,Unbiased Pairwise Learning to Rank in Recommender Systems,1,yes,not retrieved
+CLTR,https://openalex.org/W7239570112,,2024,conference-paper,Counterfactual Learning to Rank via Knowledge Distillation,1,yes,included
+CLTR,https://openalex.org/W4403670677,https://doi.org/10.48550/arxiv.2409.09881,2024,preprint,Proximal Ranking Policy Optimization for Practical Safety in Counterfactual Learning to Rank,1,yes,not retrieved
+Delayed feedback,https://openalex.org/W4402817483,https://doi.org/10.3390/e26090792,2024,article,Debiasing the Conversion Rate Prediction Model in the Presence of Delayed Implicit Feedback,1,yes,included
+Delayed feedback,https://openalex.org/W4406770584,https://doi.org/10.1007/978-981-96-1024-2_14,2025,conference-paper,Predicting Calibrated Conversion Rate of Online Advertising Using a Multi-task Mixture-of-Experts Calibration Model,1,no,not retrieved
+Apple tasting,https://openalex.org/W7222976478,https://doi.org/10.48550/arxiv.2610.23812,2026,preprint,Learning Personalized Memory Gating from Delayed One-Sided Feedback,1,yes,not retrieved
+Apple tasting,https://openalex.org/W4414684757,https://doi.org/10.48550/arxiv.2506.19810,2026,conference-paper,Ambiguous Online Learning,1,yes,not retrieved
+ULTR,https://openalex.org/W4365800483,https://doi.org/10.1145/3582084.3582085,2022,conference-paper,Propensity-Dependent Model for Unbiased Learning-to-Rank,0,yes,not retrieved
+ULTR,https://openalex.org/W7163064742,https://doi.org/10.1109/cai68641.2026.11536539,2026,conference-paper,A Causal Information-Flow Framework for Unbiased Learning-to-Rank,0,yes,included
+ULTR,https://openalex.org/W7168370018,https://doi.org/10.1145/3805712.3809640,2026,conference-paper,Diagnosing Identifiability in Two-Tower Models for Unbiased Learning to Rank,0,yes,not retrieved
+ULTR,https://openalex.org/W4415993202,https://doi.org/10.48550/arxiv.2508.21698,2025,preprint,Unidentified and Confounded? Understanding Two-Tower Models for Unbiased Learning to Rank (Extended Abstract),0,yes,not retrieved
+ULTR,https://openalex.org/W7239515417,,2021,conference-paper,ULTRE Framework: a Framework for Unbiased Learning to Rank Evaluation based on Simulation of User Behavior,0,yes,"retrieved, not included"
+ULTR,https://openalex.org/W7143970004,https://doi.org/10.20736/0002002311,2022,conference-paper,RUCIR21 at the NTCIR-16 ULTRE Task,0,yes,not retrieved
+ULTR,https://openalex.org/W4403746599,https://doi.org/10.48550/arxiv.2409.12043,2024,preprint,Understanding the Effects of the Baidu-ULTR Logging Policy on Two-Tower Models,0,yes,not retrieved
+CLTR,https://openalex.org/W7237204194,https://doi.org/10.1109/cloudcom71355.2026.00020,2026,conference-paper,CausalRank: Counterfactual Learning to Rank for Zero-Shot Workflow Scheduling in Heterogeneous Edge–Cloud Systems,0,yes,not retrieved
+Delayed feedback,https://openalex.org/W4385818208,https://doi.org/10.4108/eai.2-6-2023.2334607,2023,conference-paper,Understanding Elapsed-time Sampling Delayed Feedback,0,yes,not retrieved
+Delayed feedback,https://openalex.org/W7239358360,https://doi.org/10.48550/arxiv.2611.30648,2026,preprint,MTL-MHOL: Predicting Online Conversions under Delayed Feedback and Data Sparsity,0,yes,not retrieved
+Delayed feedback,https://openalex.org/W7167912077,https://doi.org/10.1145/3805712.3809862,2026,conference-paper,Follow the TRACE: Exploiting Post-Click Trajectories for Online Delayed Conversion Rate Prediction,0,yes,not retrieved
+Delayed feedback,https://openalex.org/W7167918635,https://doi.org/10.1145/3805712.3808419,2026,conference-paper,Cheaper is Better: A Discount-Aware Network for Conversion Rate Prediction in E-commerce Recommendation System,0,yes,included
+Delayed feedback,https://openalex.org/W7249631565,https://doi.org/10.48550/arxiv.2612.13650,2026,preprint,When Early Offline Evaluation Rejects Better Conversion Models,0,yes,not retrieved
+Delayed feedback,https://openalex.org/W4412544616,https://doi.org/10.1177/14727978251361523,2025,article,Using multimodal features and user classification to evaluate the design effectiveness of online advertising,0,yes,not retrieved
+Delayed feedback,https://openalex.org/W7171703319,https://doi.org/10.48550/arxiv.2607.25404,2026,preprint,"TWICE: Two-Clock, Two-Window Learning for Long-Horizon Conversion Prediction in Online Advertising",0,yes,not retrieved
+Delayed feedback,https://openalex.org/W7242316198,https://doi.org/10.1109/access.2026.3758523,2026,article,CenCaM-Net: Cascaded State-Space Learning for Net Conversion Prediction with Delayed Purchase–Refund Feedback and Temporal Drift,0,yes,not retrieved
+Apple tasting,https://openalex.org/W7225344655,https://doi.org/10.48550/arxiv.2611.06677,2026,preprint,Self-Directed Apple Tasting,0,yes,not retrieved
+Apple tasting,https://openalex.org/W7204949749,https://doi.org/10.5281/zenodo.22218930,2026,preprint,The Complete Phase Diagram of Deterministic Apple Tasting with Expert Advice,0,yes,not retrieved

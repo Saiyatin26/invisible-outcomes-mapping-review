@@ -69,3 +69,4 @@ sid,change,from,to,reason,status
 2525,domain,Recommendation and search,General / methodological (no domain),Keyword rule corrected (word boundaries),rule correction
 539,assumption code,B1 ignorability given covariates,not determinable,States that MAR does not correspond to reality in its setting; no replacement assumption is stated,"AI-assisted full-text reading, human confirmation pending"
 2325,fairness flag,yes,no,Keyword matched another sense: a fair amount of,checked against the abstract by the AI assistant
+155,LLM flag,no,yes,The abstract names large language models as the tool that constructs the measurements (found while checking the v9.1 package),"checked against the abstract by the AI assistant, human confirmation pending"

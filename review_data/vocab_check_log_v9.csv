@@ -1,0 +1,5 @@
+timestamp,database,vocabulary,query,filters,hits
+2026-12-16T10:00:36,OpenAlex,ULTR,"title_and_abstract.search.exact: ""unbiased learning to rank""","from_publication_date:2010-01-01,type:article|preprint|review|book-chapter|conference-paper",71
+2026-12-16T10:00:37,OpenAlex,CLTR,"title_and_abstract.search.exact: ""counterfactual learning to rank""","from_publication_date:2010-01-01,type:article|preprint|review|book-chapter|conference-paper",34
+2026-12-16T10:00:39,OpenAlex,Delayed feedback,"title_and_abstract.search.exact: ""delayed feedback"" AND ""conversion rate""","from_publication_date:2010-01-01,type:article|preprint|review|book-chapter|conference-paper",38
+2026-12-16T10:00:40,OpenAlex,Apple tasting,"title_and_abstract.search.exact: ""apple tasting"" AND (learning OR feedback)","from_publication_date:2010-01-01,type:article|preprint|review|book-chapter|conference-paper",7

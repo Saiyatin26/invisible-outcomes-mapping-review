@@ -27,7 +27,8 @@ The article reports quantitative findings only for the observation mechanism, wh
 | `abstract_screen_v5_exclusions.txt` | Final abstract-stage exclusions with codes E1-E5 (earlier rounds: `abstract_screen_*`, `screening_v3_corrections.txt`) |
 | `rescreen_v8.txt` | Reasons for all 75 candidates considered when the remaining title-stage exclusions were re-read |
 | `extraction_v8.csv` | **Final coded dataset, 571 studies** (earlier rounds: `extraction.csv`, `_v2`, `_v3`, `_v5`) |
-| `coding_changes_v8.csv` | Every study added, merged or recoded between the v5 and v8 datasets, with the reason |
+| `coding_changes_v8.csv` | Every study added, merged or recoded between the v5 and v8 datasets, with the reason; the last row (study 155) was added on 16 December 2026 |
+| `vocab_check_v9.csv`, `vocab_check_log_v9.csv` | Diagnostic of 16 December 2026: OpenAlex records for four vocabularies missing from the search terms, and whether the review already held them. These records were not screened and are not included studies |
 | `fulltext_b1_v8.csv` | Targeted check of 56 full texts with weakly supported B1 codes |
 | `included_studies.csv` | **All 810 included studies** and how each was identified |
 | `human_verification/` | Second-reviewer decisions matched to the first pass, agreement statistics, and the resolution of every disagreement with its reason |

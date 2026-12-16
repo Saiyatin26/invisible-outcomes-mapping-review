@@ -32015,7 +32015,8 @@
   "codes": {
    "mechanism": "A3 exposure/self-selection MNAR",
    "method_primary": "M5 bounds/sensitivity/partial identification",
-   "assumption": "B4 unobserved confounding allowed"
+   "assumption": "B4 unobserved confounding allowed",
+   "llm_related": "yes"
   }
  },
  {
@@ -32745,5 +32746,31 @@
    "method_primary": "M4 selection/joint model",
    "assumption": "B1 ignorability given covariates"
   }
+ },
+ {
+  "key": "karlan2011microcredit",
+  "origin": "background",
+  "sid": null,
+  "doi": "10.1126/science.1200138",
+  "authors": [
+   [
+    "Karlan",
+    "Dean"
+   ],
+   [
+    "Zinman",
+    "Jonathan"
+   ]
+  ],
+  "year": 2011,
+  "title": "Microcredit in Theory and Practice: Using Randomized Credit Scoring for Impact Evaluation",
+  "venue": "Science",
+  "volume": "332",
+  "issue": "6035",
+  "page": "1278-1284",
+  "type": "journal-article",
+  "meta_source": "crossref",
+  "preprint": false,
+  "note": "v9.4: cited as an evaluation resource, not an eligible study of the review"
  }
 ]

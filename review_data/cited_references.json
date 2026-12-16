@@ -1716,6 +1716,18 @@
 "status": ""
 },
 {
+"key": "karlan2011microcredit",
+"title": "Microcredit in Theory and Practice: Using Randomized Credit Scoring for Impact Evaluation",
+"year": 2011,
+"doi": "10.1126/science.1200138",
+"url": "",
+"venue": "Science",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "background",
+"status": ""
+},
+{
 "key": "kato2020off",
 "title": "Off-Policy Evaluation of Bandit Algorithm from Dependent Samples under Batch Update Policy",
 "year": 2020,
