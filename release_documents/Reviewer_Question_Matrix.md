@@ -41,7 +41,7 @@ Severity: critical, major, moderate, minor. Status: **answered** (the manuscript
 | 3.4 | Are 100 and 50 enough? | MS Table 3, 3.5 | The intervals are wide (mechanism 0.74 to 0.97) and reported. | None | Optional larger sample | Moderate / partly |
 | 3.5 | What do the low kappas for assumptions and methods mean? | MS 3.4, 3.5, 7, 12.3 | Abstracts do not carry enough information. These codes are released but not used for findings. | None | None | Major / answered |
 | 3.6 | Are denominators consistent? | MS 7, 12.3 | Shares use 681 only. 904 is used only for the qualitative synthesis. | Stale count in 5.2 corrected (205 to 206; two to five) | None | Major / answered |
-| 3.7 | Can others reproduce the numbers? | Repository README | `reproduce.py` runs offline. See Release_Audit.md for the clean-environment run. It tests arithmetic, not the decisions. | Four new comparisons added | None | Moderate / answered |
+| 3.7 | Can others reproduce the numbers? | Repository README | `reproduce.py` runs offline. See Release_Audit.md for the clean-environment run. It tests arithmetic, not the decisions. | Five new comparisons added | None | Moderate / answered |
 | 3.8 | Are the 40 full texts representative? | MS 3.6 | No. 30 random and 10 A1 studies, only with open arXiv versions. | None | None | Moderate / answered |
 
 ## Reviewer 4: novelty

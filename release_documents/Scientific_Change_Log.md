@@ -14,7 +14,7 @@
 | 9 | Nothing said directly that doubly robust estimation does not fix a violated assumption | Sentence added | 2.3 | Common misunderstanding | Standard result | No |
 | 10 | Public dataset cited only by a DOI in the text | Added to the reference list | 7.2 | Journal advice on data citation | DataCite record | No |
 | 11 | A section referred to itself; wrong section number in the codebook | Corrected | 7.5, Online Resource 3 | Accuracy | - | No |
-| 12 | `reproduce.py` contained a typed number for the supplementary hits | Read from the log; four comparisons added | Repository | Better audit trail | - | No |
+| 12 | `reproduce.py` contained a typed number for the supplementary hits | Read from the log; five comparisons added | Repository | Better audit trail | - | No |
 | 13 | "Three of 40 title exclusions were overturned by the second reviewer" did not match Table 3 (4 disagreements) | Four disagreements, three overturned at adjudication | 12.3 | Accuracy | `adjudication_v5.txt` | No |
 
 ## Earlier on 16 December 2026: supplementary search

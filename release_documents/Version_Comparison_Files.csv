@@ -48,14 +48,14 @@ release_documents/Author_Task_List.md,"FInal_one.zip (v9.3 corrected, 15 Dec)",f
 release_documents/Journal_Compliance_Checklist.md,-,,,0296d9d6b3845b49,added,release documentation or build file,no,use the version 10 file
 release_documents/Release_Audit.md,"FInal_one.zip (v9.3 corrected, 15 Dec)",a4123e5131e5266a,,3d9e1eec09b54667,yes,release documentation or build file,no,use the version 10 file
 release_documents/Reproduction_Log.txt,"FInal_one.zip (v9.3 corrected, 15 Dec)",26cc39f11c0315e6,,32210f0c6bb9a027,yes,release documentation or build file,no,use the version 10 file
-release_documents/Reviewer_Question_Matrix.md,"FInal_one.zip (v9.3 corrected, 15 Dec)",965c0e4cdb860a76,b4426f8d2f57847a,7940c7910054e93f,yes,release documentation or build file,no,use the version 10 file
-release_documents/Scientific_Change_Log.md,-,,,770698d1677e3230,added,release documentation or build file,no,use the version 10 file
-release_documents/Version_Comparison_Files.csv,-,,,ffa6e356661306c8,added,release documentation or build file,no,use the version 10 file
-release_documents/Version_Comparison_Report.md,-,,,669063c33496186f,added,release documentation or build file,no,use the version 10 file
+release_documents/Reviewer_Question_Matrix.md,"FInal_one.zip (v9.3 corrected, 15 Dec)",965c0e4cdb860a76,b4426f8d2f57847a,196e7c41468353d8,yes,release documentation or build file,no,use the version 10 file
+release_documents/Scientific_Change_Log.md,-,,,147234288062fe63,added,release documentation or build file,no,use the version 10 file
+release_documents/Version_Comparison_Files.csv,-,,,9bcb8fce6117265d,added,release documentation or build file,no,use the version 10 file
+release_documents/Version_Comparison_Report.md,-,,,0ba781361d1d83a7,added,release documentation or build file,no,use the version 10 file
 release_documents/Workbook_Answers_AI_Filled.csv,-,,,3c5cd6f60174e907,added,release documentation or build file,no,use the version 10 file
 submission_documents/Cover_Letter.md,"FInal_one.zip (v9.3 corrected, 15 Dec)",8251fa36506a4a49,db3dd1d65101f009,8b00b30bb9de5dbe,yes,evidence statement and review comparison corrected,yes,use the version 10 file
 submission_documents/Submission_Checklist.md,"FInal_one.zip (v9.3 corrected, 15 Dec)",1b9d2ffadb8b325d,45ef501feec38a7a,a6c1078c23211b54,yes,release documentation or build file,no,use the version 10 file
-supplementary/ESM_1.zip,"FInal_one.zip (v9.3 corrected, 15 Dec)",4f379bffc3bdc886,34311124d1ae873b,083ee3237cab392f,yes,"data of the supplementary search, log-based check, output files and caches removed",yes,use the version 10 file
+supplementary/ESM_1.zip,"FInal_one.zip (v9.3 corrected, 15 Dec)",4f379bffc3bdc886,34311124d1ae873b,5c07498a8e120706,yes,"data of the supplementary search, log-based check, output files and caches removed",yes,use the version 10 file
 supplementary/ESM_2.pdf,"FInal_one.zip (v9.3 corrected, 15 Dec)",ce13101b82203036,a97c0f4031996ea3,c46ea8085fac764b,yes,section references and counts,yes,use the version 10 file
 supplementary/ESM_3.pdf,"FInal_one.zip (v9.3 corrected, 15 Dec)",bceaa8aa07e0992b,7cead0621821005e,f65aa8127c98ecdb,yes,ranking rule made consistent,yes,use the version 10 file
 supplementary/ESM_4.pdf,"FInal_one.zip (v9.3 corrected, 15 Dec)",d6eb4b14efb5bd76,1e505745952c4521,9f3a5c9c30d91877,yes,LLM table completed,yes,use the version 10 file
