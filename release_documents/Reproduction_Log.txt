@@ -1,0 +1,20 @@
+Reproduction log, version 10
+Date:        16 December 2026
+Input:       a fresh copy of the repository working files (without .git), placed in a new empty directory
+Environment: Windows 11, new Python virtual environment, Python 3.13.14
+             numpy 2.5.5, scipy 1.18.1, matplotlib 3.11.2 (installed from requirements.txt, which does not fix versions)
+Commands:    python -m venv v
+             v/Scripts/python -m pip install -r requirements.txt
+             v/Scripts/python scripts/reproduce.py
+Exit code:   0
+Scripts run: agreement_v5.py, analysis_v8.py, gen_tables_v8.py, make_figs.py (all "ok")
+Outputs:     8 LaTeX tables, 6 data figures as EPS and PDF with previews, fig_data_summary.txt in output/
+Result:      30 of 30 comparisons match
+Warnings:    none from the scripts (pip reported that a newer pip exists)
+
+A separate calculation written for this audit, from the paired ratings in matched.json, gave the same kappa values:
+screening 0.68, mechanism 0.87, assumption 0.41, method 0.50.
+
+Not re-run: the database searches (live database, results change), the scripts that need abstracts or full texts
+(code_studies*, fairness_v8, evidence_claim_audit_v5), and the first-pass AI decisions, which are archived as data.
+A match shows that the numbers follow from the archived decisions. It does not show that the decisions are right.

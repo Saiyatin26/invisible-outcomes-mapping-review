@@ -1,7 +1,7 @@
 # Reproduce the reported results from the coded data: agreement statistics, association tests, sensitivity analyses,
 # LaTeX tables and data figures (written to output/), then compare the headline numbers with the recorded values.
 # Usage: python scripts/reproduce.py     Exit code 0 means that every comparison matched.
-import subprocess, sys, os, json, csv, collections, filecmp, shutil, tempfile
+import subprocess, sys, os, re, json, csv, collections, filecmp, shutil, tempfile
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); D = os.path.join(R, "review_data"); S = os.path.join(R, "scripts"); O = os.path.join(R, "output")
 os.makedirs(O, exist_ok=True)
 def run(*a):
@@ -13,7 +13,7 @@ J = lambda f: json.load(open(os.path.join(D, f), encoding="utf-8"))
 rows = list(csv.DictReader(open(os.path.join(D, "extraction_v8.csv"), encoding="utf-8")))
 def ids(f): return {int(x) for l in open(os.path.join(D, f), encoding="utf-8") if not l.startswith("#") for x in l.split()}
 def codes(f): return {int(l.split()[0]): l.split()[1][:2] for l in open(os.path.join(D, f), encoding="utf-8") if l.strip() and not l.startswith("#")}
-raw = sum(v["records_retrieved"] for v in J("search_counts.json").values()) + 150  # supplementary search, see vocab_check_log_v9.csv
+raw = sum(v["records_retrieved"] for v in J("search_counts.json").values()) + sum(int(r["hits"]) for r in csv.DictReader(open(os.path.join(D, "vocab_check_log_v9.csv"), encoding="utf-8")))
 SS = {int(l.split("|")[0]): l.split("|")[1].split() for l in open(os.path.join(D, "supp_screen_v10.txt"), encoding="utf-8") if not l.startswith("#")}
 merged = {s for s, v in SS.items() if v[0] == "DUPLICATE"}; uniq = len(J("deduplicated_v2.json")) - 3 - len(merged)
 DUP = {1042, 1052, 1348}  # earlier versions of other included studies, merged in v8
@@ -41,6 +41,12 @@ C = [  # (description, recomputed, recorded value)
  ("full texts / evaluation code agrees / randomised", [len(ft), sum(r["agree"] == "yes" for r in ft), sum(r["eval_fulltext"].startswith("randomised") for r in ft)], [40, 18, 13]),
  ("policy-value full texts with bounds (screen)", [ev["policy value"]["n"], ev["policy value"]["sensitivity_or_bounds"]], [20, 0]),
  ("fairness / LLM studies", [sum(r["fairness"] == "yes" for r in rows), sum(r["llm_related"] == "yes" for r in rows)], [63, 18])]
+rank2 = sum(bool(re.search(r"learning.to.rank|position.bias|\brank(ing|er)?s?\b|click", r["title"], re.I)) for r in rows if r["mechanism"].startswith("A2"))
+C += [("ranking studies coded A2; shares of A2, A3 if all were A3 (%)", [rank2, pct(A["A2"] - rank2, len(rows)), pct(A["A3"] + rank2, len(rows))], [31, 28, 48]),
+      ("second-reviewer coding sample, first-pass A1-A5", [sum(r[2] == f"A{i}" for r in J("human_verification/matched.json")["coding"]) for i in range(1, 6)], [10, 16, 14, 6, 4]),
+      ("AI re-reading of 100 title exclusions: possibly eligible, unclear", [sum(r["possibly_eligible"] == k for r in csv.DictReader(open(os.path.join(D, "title_exclusion_reread_v10.csv"), encoding="utf-8-sig"))) for k in ("yes", "unsure")], [3, 9]),
+      ("A2 studies not resting on B2", sum(not r["assumption"].startswith("B2") for r in det if r["mechanism"].startswith("A2")), 47),
+      ("A3 studies resting on B2", sum(r["assumption"].startswith("B2") for r in det if r["mechanism"].startswith("A3")), 5)]
 bad = 0
 for d, v, e in C:
     ok = v == e; bad += not ok; print("MATCH" if ok else "DIFF ", d, "| recomputed:", v, "" if ok else f"| reported: {e}")

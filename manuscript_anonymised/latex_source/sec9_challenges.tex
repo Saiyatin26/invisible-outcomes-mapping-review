@@ -1,0 +1,82 @@
+\section{Open challenges and future research directions}\label{sec:challenges}
+
+The evidence and failure analyses point to seven open problems. For each, we state the gap as evidenced by the review and a concrete research direction. Fig.~\ref{fig:agenda} relates them to the two axes of the taxonomy, and a summary table at the end of the section separates the evidence from this review from the directions that we propose.
+
+\begin{figure}[!tbp]
+\centering
+\begin{tikzpicture}[font=\footnotesize, node distance=0.3cm,
+  ch/.style={draw, rounded corners=2pt, align=left, text width=6.2cm, inner sep=3pt, fill=white},
+  tag/.style={draw, fill=gray!15, rounded corners=2pt, align=center, text width=2.6cm, inner sep=3pt},
+  arr/.style={-{Latex[length=1.8mm]}}]
+\node[ch] (c1) {\textbf{C1} Evaluation without support: deterministic historical policies};
+\node[ch, below=of c1] (c2) {\textbf{C2} Credible inference under unobserved confounding};
+\node[ch, below=of c2] (c3) {\textbf{C3} Benchmarks with real selection and ground truth};
+\node[ch, below=of c3] (c4) {\textbf{C4} Fairness auditing under selective labels};
+\node[ch, below=of c4] (c5) {\textbf{C5} Long-horizon feedback and performativity};
+\node[ch, below=of c5] (c6) {\textbf{C6} Logged feedback of LLM-based systems};
+\node[ch, below=of c6] (c7) {\textbf{C7} Human--AI decision pipelines and proxy labels};
+\node[tag, right=1.1cm of c2] (ax) {Axis B: move towards B4 and B5 (weaker or secured by design)};
+\node[tag, right=1.1cm of c5] (am) {Axis A: extend to A5 and new mechanisms};
+\draw[arr] (c1.east) -- (ax); \draw[arr] (c2.east) -- (ax); \draw[arr] (c3.east) -- (ax); \draw[arr] (c4.east) -- (ax);
+\draw[arr] (c5.east) -- (am); \draw[arr] (c6.east) -- (am); \draw[arr] (c7.east) -- (am);
+\end{tikzpicture}
+\caption{Open challenges identified by the review and their relation to the two axes of the taxonomy}
+\label{fig:agenda}
+\end{figure}
+
+\paragraph{C1 Evaluation without support.} Credit cut-offs, clinical guidelines and production ranking systems are frequently deterministic, so the positivity condition in~(\ref{eq:ignorability}) fails for exactly the units of interest. Work on deficient-support logging \citep{narita2023counterfactual}, overlap violations \citep{tamano2025dolce}, deterministic top-$k$ allocation \citep{li2026you} and pessimistic learning \citep{jeunen2023pessimistic,cief2024pessimistic} provides building blocks. Missing is a framework that states explicitly how much extrapolation an estimate requires and attaches honest uncertainty to it. Threshold-based randomisation, a small region of randomised decisions around the cut-off, combined with logging-policy design \citep{douglas2026logging}, is a promising and ethically defensible route.
+
+\paragraph{C2 Credible inference under unobserved confounding.} Widely used estimators for exposure MNAR and reject inference are unbiased only under ignorability given covariates (Section~\ref{sec:methods}), even though the decision-makers plausibly use unrecorded information. Bounded-confounding frameworks \citep{rambachan2026robust,kallus2018confounding} and sensitivity analyses \citep{ding2022addressing} should become standard reporting practice. A useful norm would be to report, alongside every point estimate, the degree of confounding that would overturn the conclusion. A further direction is to combine weak auxiliary signals, such as expert consistency \citep{dearteaga2025leveraging} or a few unbiased observations \citep{li2023balancing}, with partial identification to tighten bounds.
+
+\paragraph{C3 Benchmarks with real selection.} The randomised test data in use come from a handful of public resources in recommendation and bandit settings (Table~\ref{tab:evalresources}); we identified no comparable public benchmark for credit, criminal justice or clinical decisions. The randomised lending experiment of \citet{karlan2011microcredit} shows that such data can be collected and shared. The field needs shared benchmarks in which the selection mechanism is real and the counterfactual outcomes are known, at least for a subset. Examples would be credit datasets with a randomly approved fraction, clinical datasets linked to trials, or platform logs with documented exploration, following the Open Bandit Dataset and KuaiRand \citep{saito2021open,gao2022kuairand}. Simulation studies remain useful, but should include selection on unobservables so that they can expose failures of B1-based methods \citep{anderson2022monte}. Authors should also state the evaluation design in the abstract.
+
+\paragraph{C4 Fairness auditing under selective labels.} Group fairness metrics that condition on outcomes cannot be computed for unlabelled units, and naive estimates can be badly biased \citep{kallus2018residual,coston2020counterfactual}. Identification results for fairness--accuracy frontiers \citep{liu2026identification,coston2021characterizing} show what can be learned. Practical auditing tools that combine DR estimation, bounds and limited exploration remain to be developed, and they matter for regulatory audits of high-stakes AI. We recommend that fairness studies under selective labels state which groups' outcomes are missing, which metric is targeted and whether it depends on those outcomes, and report the identification limits of the resulting estimate.
+
+\paragraph{C5 Long-horizon feedback and performativity.} Static corrections do not account for the fact that today's model is tomorrow's logging policy. Work joining performative prediction with selective labels is only beginning \citep{valdrighi2026performative,pombal2022prisoners}. Open questions include the conditions under which repeated retraining on selectively labelled data converges to a socially desirable policy, and how much exploration is needed to prevent self-confirming equilibria \citep{kilbertus2020fair,ensign2018runaway,liu2018delayed}.
+
+\paragraph{C6 Logged feedback of LLM-based systems.} LLM services generate exactly the data structure reviewed here. A router or a deployed model chooses one response or model per query, users react only to what they see, and the next model is trained or evaluated on these logs. Early work applies OPE to LLM routing \citep{wei2025learning}, amortised off-policy evaluation for LLMs \citep{choi2026amortized}, budgeted counterfactual annotation that uses LLMs as noisy annotators of unobserved actions \citep{xiang2026budgeted}, continual updates of LLM-based recommenders from bandit feedback \citep{kim2026don} and calibrated decision heads learned from logged feedback \citep{yuan2026learning}. Characteristic difficulties include enormous action spaces (all possible responses), policy shift between model versions, refusals and abandonment as informative non-responses, and the use of proxy rewards. These make the field a natural extension of the A2 and A3 literatures, but it has not yet been connected systematically to their estimators and evaluation designs. Further examples include unbiased and causal reward modelling from implicit or observational user feedback for alignment \citep{wang2026unbiased,wang2026causalrm}, prompt optimisation and personalised generation from logged bandit data \citep{kiyohara2025prompt,kiyohara2025off}, LLM-generated annotations for policy evaluation \citep{mandyam2026april}, counterfactual risk minimisation for retrieval-augmented generation \citep{liu2026semantic}, budget-constrained routing \citep{panda2025adaptive} and efficient evaluation of best-of-$N$ inference-time policies \citep{schweisthal2026efficient}. This is an early-stage area. Table~S2 (Online Resource~4) applies the review's core model to the LLM-related studies we identified: for each, it identifies the system decision, the feedback that is observed, the outcome that stays hidden and the resulting evaluation risk.
+
+\paragraph{C7 Human--AI decision pipelines and proxy labels.} Many systems recommend while humans decide, so the logging policy combines an algorithm with human discretion, and recorded labels are proxies for the target construct \citep{guerdan2023ground}. Evaluating whether AI assistance improves decisions requires designs that account for both selection and human response \citep{benmichael2025ai,cheng2022heterogeneity}. Research is needed on estimands and identification for such composite policies, including heterogeneity among human decision-makers, which is both a nuisance and, through contraction-type designs \citep{lakkaraju2017selective}, a source of identification.
+
+\paragraph{Recommendations for authors and reviewers.} Table~\ref{tab:gaps} summarises the seven challenges. The findings translate into a reporting checklist (Table~\ref{tab:checklist}) and a conceptual framework, TLDO (Section~\ref{sec:tldo}). Each checklist item responds to a specific gap documented in this review.
+
+\begin{table}[!tbp]
+\centering
+\caption{Open problems: the gap evidenced by this review, why it matters, and the direction we propose}
+\label{tab:gaps}
+\footnotesize
+\begin{tabularx}{\textwidth}{L{2.3cm} Y Y Y}
+\toprule
+Challenge & Evidence from this review & Why it matters & Proposed direction (our proposal) \\
+\midrule
+C1 Evaluation without support & Deterministic cut-offs and rankings are standard in A1 and A2; support-aware methods are few and recent (Section~\ref{sec:a2}) & Estimates for never-selected units rest on extrapolation & Report the extrapolation required; threshold-based randomisation; logging design \\
+C2 Unobserved confounding & Common exposure-MNAR and reject-inference estimators require B1 (Section~\ref{sec:methods}) & Conclusions can be wrong in unknown direction where decision-makers use unrecorded information & Report bounds or the degree of confounding that would overturn a conclusion \\
+C3 Benchmarks with real selection & Public randomised benchmarks identified only for A2 and A3 (Table~\ref{tab:evalresources}) & Methods are validated only on selection mechanisms that satisfy their own assumptions & Benchmarks with randomised subsets in credit and health; simulations with selection on unobservables \\
+C4 Fairness auditing & Outcome-conditioned fairness metrics cannot be computed for unlabelled units \citep{kallus2018residual} & Biased audits for exactly the populations that are excluded & Audit tools combining DR estimation, bounds and limited exploration \\
+C5 Long-horizon feedback & A5 has 30 of 681 studies & Static corrections fail once the logging policy is learned & Conditions for convergence of retraining under selective labels; exploration budgets \\
+C6 LLM-based systems & Early work only \citep{wei2025learning,choi2026amortized} & LLM services generate partial-feedback logs at very large scale & Connect LLM routing and feedback learning to OPE estimators and evaluation designs \\
+C7 Human--AI pipelines & Few studies model composite human--algorithm logging policies (Section~\ref{sec:a1}) & Most deployed systems recommend while humans decide & Estimands and identification for composite policies; leniency-based designs \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[!tbp]
+\centering
+\caption{Reporting checklist for studies of learning and evaluation under decision-dependent outcome observation, derived from the gaps documented in this review}
+\label{tab:checklist}
+\footnotesize
+\begin{tabularx}{\textwidth}{L{2.6cm} Y Y}
+\toprule
+Item & What to report & Finding that motivates it \\
+\midrule
+1 Observation mechanism & Which outcomes are hidden by which decision (axis A), and whether the decision also changes the outcome (A4) or future data (A5) & The same structure is described under at least six names (Table~\ref{tab:crosswalk}) \\
+2 Identifying assumption & The assumption that identifies the target (axis B), stated explicitly, and why it is plausible in the application & Validity depends more on the assumption than on the technique (Table~\ref{tab:estimators}) \\
+3 Propensities and overlap & Whether propensities are logged or estimated, and how positivity was checked & Deterministic policies make positivity fail by design (Section~\ref{sec:model}) \\
+4 Estimator & The estimator, its assumptions and its known failure modes & Estimators fail in characteristic ways when assumptions fail (Table~\ref{tab:estimators}) \\
+5 Data requirements & Any auxiliary, randomised, expert or external data used, and how representative they are & B5 designs depend on the representativeness of auxiliary data \\
+6 Validation design & Whether ground truth comes from randomisation, simulation or the selected sample, stated in the abstract & Simulated selection cannot reveal failures of the method's own assumption (Section~\ref{sec:evidence}) \\
+7 Robustness & Bounds or a sensitivity analysis where B1 or B3 is assumed & Conclusions under B1 or B3 can be wrong in an unknown direction (Section~\ref{sec:failure}) \\
+8 Limitations and release & Limitations of the selection model; code and, where possible, the logging policy & Reproducibility across communities \\
+\bottomrule
+\end{tabularx}
+\end{table}

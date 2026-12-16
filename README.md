@@ -31,6 +31,7 @@ The article reports quantitative findings only for the observation mechanism, wh
 | `vocab_check_v9.csv`, `vocab_check_log_v9.csv` | Supplementary search of 16 December 2026 (four vocabularies): queries, hits, and the state of each record before it was screened |
 | `supp_screen_v10.txt` | Screening decision, codes and reason for each of the 129 new records (AI assistant alone, not checked by a person) |
 | `supp_bibliography_v10.csv` | Bibliographic source of each added study and studies moved from the citation route |
+| `title_exclusion_reread_v10.csv` | AI-assisted re-reading of 100 random title-stage exclusions: 3 possibly eligible, 9 unclear; not resolved by a person |
 | `fulltext_b1_v8.csv` | Targeted check of 56 full texts with weakly supported B1 codes |
 | `included_studies.csv` | **All 904 included studies** and how each was identified |
 | `human_verification/` | Second-reviewer decisions matched to the first pass, agreement statistics, and the resolution of every disagreement with its reason |
@@ -39,6 +40,14 @@ The article reports quantitative findings only for the observation mechanism, wh
 | `snowball_*`, `forward_*` | Backward and forward citation searching |
 | `seed_verification*.csv` | Verification of known foundational works |
 | `refdb.json`, `cited_references.json` | Bibliographic metadata; entries with origin `excluded-v3`, `duplicate-*` or `background` are not included studies |
+
+In the repository only (not in Online Resource 1):
+
+| Folder | Content |
+|---|---|
+| `manuscript_anonymised/` | Version 10 of the manuscript (PDF, DOCX, LaTeX with bibliography and figures) without author names, affiliations and initials. The version for the journal carries a title page with names |
+| `supplementary/` | PRISMA 2020 checklist and supplementary tables |
+| `release_documents/` | Internal release audit, change log, version comparison, journal checklist, simulated reviewer questions, open author tasks, and the answers of an AI-filled check workbook (no abstracts). These are working documents. The simulated reviews are not real reviews, and the workbook answers are **not** human verification |
 
 `codebook.pdf` defines all codes and columns. `SEARCH_NOTES.md` explains the two executions of the search. `QA/` holds the reference verification records (`reference_changes_v8.csv` lists the corrections) and the search diagnostics (`search_diagnostics_v8.txt`).
 

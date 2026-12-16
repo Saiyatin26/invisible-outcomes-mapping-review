@@ -1,0 +1,102 @@
+\section{Evidence analysis across communities}\label{sec:synthesis}
+
+This section reports quantitative findings only for dimensions with adequate support. The observation mechanism was the most reliably coded dimension (90\% agreement; $\kappa=0.87$ in the independent sample) and matched the coded mechanism in 40 accessible full texts; this does not prove error-free coding across the corpus, because the full-text sample was conditioned on availability and is not a representative validation of all 681 records. Publication year and venue type are taken from the index, and evaluation designs are synthesised from the cited studies and the full-text check. Assumption, method, evaluation-evidence and domain codes are released in Online Resource~1, but their agreement was moderate or their validity from abstracts was limited (Table~\ref{tab:verif}); their frequency distributions are therefore not presented as findings. Where the synthesis needs them, it relies on the cited studies rather than on code counts.
+
+\subsection{Growth and composition of the literature}
+
+Fig.~\ref{fig:years} shows the annual number of coded studies by observation mechanism. The literature is recent, and the number of studies is growing: 321 of the 681 studies (47\%) were published in 2024--2026, and only 39 (6\%) in 2010--2017. Counting complete years only, the number of coded studies rose from 57 in 2020 to 77 in 2023 and 99 in 2025. The 2026 bar (137 studies) covers records indexed up to the search dates of 9--16 December 2026, that is, almost the whole year; OpenAlex dates a record by its earliest publication, so the 53 preprints and the online-first articles among the 2026 records are counted in the year they first appeared. These are raw counts, not normalised for the growth of AI publishing overall, so they do not show that the topic is gaining share. Exposure and self-selection MNAR (A3, $n=295$) forms the largest group, followed by partial feedback (A2, $n=220$) and one-sided censoring (A1, $n=113$). Dynamic feedback loops (A5, $n=30$) and treatment-masked outcomes (A4, $n=23$) are much smaller. The venues reflect the field's conference culture: 415 of the coded studies (61\%) are conference papers, and 127 (19\%) are preprints. Taken together, 515 of the 681 studies (76\%) concern partial feedback or exposure-driven missingness, the settings in which platforms control the logging policy, whereas one-sided censoring and treatment-masked outcomes, the settings in which people decide on information that may not be recorded, account for 136 (20\%).
+
+\begin{figure}[!tbp]
+\centering
+\includegraphics[width=\textwidth]{Fig4.pdf}
+\caption{Number of coded database-identified studies per publication year, by observation mechanism ($n=681$). Publication year is the year of first publication recorded in OpenAlex (preprint or online-first where applicable). Hatching distinguishes mechanisms for monochrome and colour-vision-deficient readers. The 2026 bar covers records indexed up to the search date (9--16 December 2026)}
+\label{fig:years}
+\end{figure}
+
+\subsection{Evaluation evidence: where ground truth comes from}\label{sec:evidence}
+
+The central evidential problem is that the outcomes needed to validate a method may be unavailable for units not selected by the historical decision process. Table~\ref{tab:evalresources} summarises designs and resources that provide evidence beyond the selected sample. Public resources with randomised or otherwise controlled outcome observation are available in some partial-feedback and recommendation settings, including randomised logging and replay, the Open Bandit Dataset and randomly exposed or fully observed interaction data \citep{li2011unbiased,saito2021open,gao2022kuairand,gao2022kuairec}. For one-sided censoring, the review did not identify a comparable public benchmark with randomised outcomes; this conclusion is bounded by our search and does not prove that no such resource exists. A targeted web check on 16 December 2026 found one close candidate from development economics, which is not among the coded studies. In a lending experiment in the Philippines, \citet{karlan2011microcredit} randomised the approval of 1601 marginal applicants with known probabilities (60\% or 85\%, depending on the credit score), and the data are publicly archived \citep{karlan2016data}. Within that score band, approval was assigned at random, which is the design that A1 evaluation lacks. The experiment was built to measure the effects of credit rather than to test selective-label methods; applicants outside the band were approved or rejected automatically, some assignments were not followed, and we did not verify whether the archive contains loan-level repayment. Stronger A1 evaluations instead use quasi-random assignment to decision-makers with different leniency or external outcome records for rejected applicants \citep{lakkaraju2017selective,kleinberg2017human,barakova2013sample}. Other studies simulate a selection rule on fully labelled data; such simulations provide known counterfactual outcomes under the simulated process, but their evidential value depends on whether that process represents the confounding and support problems of the intended application.
+
+\begin{table}[!tbp]
+\centering
+\caption{Evaluation designs and resources that provide ground truth beyond the selected sample}
+\label{tab:evalresources}
+\footnotesize
+\begin{tabularx}{\textwidth}{L{3.4cm} L{1.2cm} Y L{3.3cm}}
+\toprule
+Design or resource & Mech. & Source of ground truth & Studies \\
+\midrule
+Randomised logging and replay & A2 & Uniformly random exposure of a fraction of traffic & \citet{li2011unbiased,lefortier2016large} \\
+Open Bandit Dataset & A2 & Logs from two policies, including uniform random, on a fashion e-commerce platform & \citet{saito2021open} \\
+Real-world counterfactual logs & A2 & Randomised or exhaustively logged alternatives & \citet{prochazka2019vertical,saito2021large} \\
+Randomly exposed or fully observed interaction data & A3 & Random exposure (KuaiRand) or a fully observed sub-matrix (KuaiRec) & \citet{gao2022kuairand,gao2022kuairec} \\
+Real click logs with expert relevance labels & A3 & Expert judgements that do not depend on what users were shown; labels may differ from user preferences & \citet{zou2022large,hager2024unbiased} \\
+Small uniform subsets & A3 & Randomly exposed ratings used for training and evaluation & \citet{wang2021combating,liu2020general,chen2021autodebias,liu2023bounding} \\
+Quasi-random assignment to decision-makers & A1 & Variation in leniency across decision-makers & \citet{lakkaraju2017selective,kleinberg2017human,chen2025learning} \\
+Randomised approval in a lending experiment & A1 & Random approval of marginal applicants with known probabilities; not built as a benchmark & \citet{karlan2011microcredit} \\
+External outcome records & A1 & Credit-bureau records on rejected applicants & \citet{barakova2013sample} \\
+Randomised trials combined with observational data & A4 & Trial arms provide outcomes under each treatment & \citet{nguyen2020counterfactual,voter2025counterfactual} \\
+Simulation of selection on labelled data & A1--A4 & Exact labels, synthetic selection & \citet{anderson2022monte,mykhaylov2019three,li2026you} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Simulating a selection rule on fully labelled data gives exact ground truth, but only for selection mechanisms that the simulator chose. Examples include converting a supervised dataset into bandit feedback and imposing an acceptance cut-off on a labelled credit dataset. Typically, the simulated mechanisms satisfy B1 or B2 by construction. Such benchmarks therefore cannot reveal failures caused by unobserved confounding, which is the failure mode most likely in practice. Studies that re-examine off-policy estimators and reject-inference strategies under more demanding protocols caution that conclusions are sensitive to the evaluation design \citep{saito2021evaluating,korovaitceva2026revisiting,kiyohara2024assessing,scarone2026illusion}.
+
+\subsection{Reliability of the coding}
+
+Table~\ref{tab:valid} compares the abstract-based codes with the full-text judgements for 40 accessible studies. Mechanism codes matched in all 40; this is encouraging but limited to the accessible sample. Every explicitly stated assumption matched its code in the 16 studies that stated one. The evaluation-evidence code agreed with the full text in only 18 of 40 cases, usually because the abstract understated the evaluation design. Together with the moderate agreement between coders for assumptions ($\kappa=0.41$) and methods ($\kappa=0.50$; Table~\ref{tab:verif}), this supports restricting quantitative findings to the observation mechanism and bibliographic descriptors.
+
+\input{tab_valid}
+
+\subsection{Robustness of the mechanism map}\label{sec:robustness}
+
+The combined share of exposure MNAR and partial feedback is stable, but the balance between the two depends on the search vocabulary. Excluding the 127 preprints, the 54 studies coded from titles only, the 26 reviews and position papers, or the 74 studies added by re-screening changes the share of any mechanism by at most five percentage points, and A2 and A3 together account for 75--78\% of the studies in each of these subsets. Excluding the 110 studies of the supplementary search has a larger effect. On the 571 studies of the main search alone, A2 is the largest group (38\%; A3: 34\%), and the two account for 72\%; with the supplementary search, A3 is the largest (43\%; A2: 32\%), and they account for 76\%. Most of the added studies concern click data in ranking and delayed conversions. Without the 30 added studies on delayed conversions, whose inclusion depends on the eligibility rule in Section~\ref{sec:selection}, the shares of A3 and A2 are 41\% and 34\%. The boundary between A2 and A3 for ranking studies (Section~\ref{sec:axisA}) matters as well: 31 studies coded A2 have ranking or click terms in their titles, and coding all of them as A3 would change the shares to 28\% for A2 and 48\% for A3 and leave their sum unchanged. The conclusion that A2 and A3 dominate this corpus therefore holds in every case, whereas the ranking of A2 and A3 should not be interpreted. These checks assess stability within the coded database corpus only. They do not address studies missed by the single-database search, errors shared by both coders, or further vocabularies absent from the search strategy, and they are not evidence that the search captured the full literature.
+
+\subsection{Transfer opportunities across communities}\label{sec:transfer}
+
+Comparing the method families of Section~\ref{sec:methods} across mechanisms identifies techniques that are established in one community and applicable in another under stated assumptions. Table~\ref{tab:transfer} lists the most promising. We emphasise four. A clear asymmetry motivates the first. Doubly robust estimation combines an outcome model with propensity weights and is consistent if either is correct and positivity holds (Section~\ref{sec:background}). It is a mature family in A2 and A3 \citep{dudik2014doubly,su2019doubly,guo2021enhanced,li2023multiple,wang2019doubly,li2023stabledr}. In A1, by contrast, we found a single application, the doubly robust evaluation of counterfactual risk assessments by \citet{coston2020counterfactual}. Reject inference, conversely, has explored a wide range of semi-supervised labelling techniques that have rarely been compared with the reweighting and DR estimators standard in OPE. Under B1, reject inference with an estimated acceptance model is formally analogous to off-policy evaluation with an estimated logging propensity (Section~\ref{sec:background}), so this is a clear opportunity for transfer; the analogy does not hold when acceptance depends on unrecorded information.
+
+\begingroup
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{L{2.4cm} L{1.2cm} L{1.2cm} L{3.4cm} L{3.0cm} L{2.6cm}}
+\caption{Transfer matrix: techniques established in one community and applicable in another, with the assumptions and data they require, the main barriers, and whether the transfer is already documented}\label{tab:transfer}\\
+\toprule
+Technique & From & To & Requirements (estimand, overlap, auxiliary data) & Validation burden and barriers & Status \\
+\midrule
+\endfirsthead
+\multicolumn{6}{l}{\small \tablename~\thetable{} (continued)}\\
+\toprule
+Technique & From & To & Requirements (estimand, overlap, auxiliary data) & Validation burden and barriers & Status \\
+\midrule
+\endhead
+\midrule
+\multicolumn{6}{r}{\emph{continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+Doubly robust and pessimistic estimators \citep{dudik2014doubly,jeunen2023pessimistic} & A2, A3 & A1 & Population default risk as the value of an approve-all policy; B1; positivity fails below cut-offs, so pessimism or bounds are needed there & Needs an acceptance-propensity model; no randomised ground truth to validate & Proposed; a single A1 application found \citep{coston2020counterfactual} \\
+Uniform-data and expert-consistency designs \citep{wang2021combating,dearteaga2018learning} & A3, A1 & A1, A4 & A small randomised or expert-labelled subset representative of the target & Randomising credit or treatment decisions needs ethical review; expert labels may be biased & Partly documented in A1 and A4 \\
+Partial identification and sensitivity bounds \citep{manski1989anatomy,rambachan2026robust} & A1 & A3, A4 & Bounded outcomes; a sensitivity parameter for confounding & Intervals may be wide; practitioners must choose the sensitivity parameter & Proposed; first extension to OPE without overlap \citep{khan2024off} \\
+Logging-policy design for evaluability \citep{douglas2026logging,tucker2023variance} & A2 & A1, A4 & Record decision probabilities; randomise near thresholds & Operational change to production systems; consent and fairness review & Proposed \\
+Contraction and leniency designs \citep{lakkaraju2017selective,kleinberg2017human} & A1 & A3, A4 & As-good-as-random assignment to decision-makers with different leniency & Requires decision-maker identifiers and enough variation & Proposed \\
+Entire-space joint modelling \citep{ma2018entire,liu2022rmt} & A3 & A1 & Joint model of application, approval and repayment; B1 or B3 & Functional-form assumptions; validation needs rejected-applicant outcomes & Documented in A1 \citep{liu2022rmt} \\
+Treatment-strategy estimands \citep{vangeloven2020prediction,coston2020counterfactual} & A4 & A1, A2 & An explicit decision under which the risk is defined & Changes how scores are reported and audited & Partly documented in counterfactual risk assessment \\
+\end{longtable}
+\endgroup
+
+\emph{From OPE to reject inference.} With $D$ denoting approval, a scorecard's population default rate can be written as the value of a policy that approves everyone, estimated from data logged by the historical acceptance policy. Under B1, reweighting-type augmentation in reject inference \citep{banasik2007reject} is IPS with an estimated propensity. Several OPE techniques therefore apply directly:
+\begin{itemize}
+\item doubly robust estimation;
+\item variance control through weight shrinkage or smoothing \citep{su2019doubly,sakhi2024logarithmic};
+\item pessimistic learning that avoids extrapolation where support is thin \citep{jeunen2023pessimistic};
+\item recent results for deficient support and deterministic logging \citep{sachdeva2020off,felicioni2022off,tanaka2026off}.
+\end{itemize}
+Reject-aware multi-task models \citep{liu2022rmt} show that the recommender-systems funnel models are already crossing over, but DR estimators are not. A recent re-examination of reject-inference strategies cautions that apparent improvements may be an artefact of evaluation on selected data \citep{scarone2026illusion}, which strengthens the case for importing OPE's evaluation methodology as well.
+
+\emph{From recommender systems to high-stakes domains.} Uniform-data methods \citep{wang2021combating,li2023balancing,zhang2025temporally} show that a small randomised subset can reduce reliance on ignorability. In lending and clinical decision-making, full randomisation is unacceptable. Limited, ethically reviewed randomisation close to the decision threshold could play the same role. So could expert-consistency signals and expert annotations of counterfactual outcomes \citep{dearteaga2018learning,shen2026learning}.
+
+\emph{From econometrics to machine learning.} Partial identification \citep{manski1989anatomy} and bounded-confounding analyses \citep{rambachan2026robust} provide honest uncertainty statements. Their recent extension to off-policy evaluation without overlap \citep{khan2024off} shows that they are compatible with ML-scale estimators, yet they remain rare in recommender and clinical studies. Reporting such bounds alongside point estimates would make the dependence of conclusions on B1 explicit.
+
+\emph{From clinical epidemiology to AI decision systems.} The clinical literature insists on specifying the treatment strategy under which a prediction is meant \citep{vangeloven2020prediction,dickerman2020counterfactual}. This corresponds to the distinction between status-quo and counterfactual risk assessments \citep{coston2020counterfactual}. Making the estimand explicit would remove a major source of ambiguity in credit and criminal-justice risk scores.

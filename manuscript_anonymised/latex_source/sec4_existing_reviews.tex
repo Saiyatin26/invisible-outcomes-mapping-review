@@ -1,0 +1,64 @@
+\section{Positioning against existing reviews}\label{sec:reviews}
+
+Table~\ref{tab:reviews} lists the 36 reviews and tutorials among the included studies and the cited background literature that overlap with the scope of this review and whose abstract could be read. The comparison rests mainly on titles and abstracts. For each, we note the publication year, whether a systematic protocol is reported in its title or abstract, the research community covered, and which of the five observation mechanisms of Section~\ref{sec:axisA} fall within its scope. Three observations follow.
+
+\begingroup
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{L{2.9cm} L{0.85cm} L{1.65cm} L{2.4cm} L{1.35cm} L{5.45cm}}
+\caption{Existing reviews related to decision-dependent outcome observation. Mechanisms: A1 one-sided censoring, A2 partial (bandit) feedback, A3 exposure/self-selection MNAR, A4 treatment-masked outcomes, A5 dynamic feedback loops. ``Protocol'' indicates whether a systematic or scoping protocol is stated in the title or abstract}\label{tab:reviews}\\
+\toprule
+Review & Year & Protocol & Community & Mech. & Main focus and remaining gap relative to this review \\
+\midrule
+\endfirsthead
+\multicolumn{6}{l}{\small \tablename~\thetable{} (continued)}\\
+\toprule
+Review & Year & Protocol & Community & Mech. & Main focus and remaining gap relative to this review \\
+\midrule
+\endhead
+\midrule
+\multicolumn{6}{r}{\emph{continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\citet{jeunen2019overview} & 2019 & Not stated & Bandits, recommendation & A2 & Short overview of estimators for batch learning from bandit feedback; preprint; predates most estimators for large action spaces and ranking \\
+\citet{joachims2016counterfactual}; \citet{saito2022counterfactual} & 2016, 2022 & Tutorials & Search, recommendation, advertising & A2 & Counterfactual evaluation and learning from logs of interactive systems; censoring by lending, judicial or clinical decisions is not covered \\
+\citet{ai2018unbiasedb}; \citet{oosterhuis2020unbiased}; \citet{gupta2024unbiased} & 2018--24 & Tutorials & Information retrieval & A3 (A2) & Unbiased learning to rank from clicks, counterfactual and online; ranking only \\
+\citet{oosterhuis2020learning} & 2020 & Not stated & Information retrieval & A2, A3 & Unifies counterfactual and online learning to rank; restricted to ranking and click models \\
+\citet{ehrhardt2021reject} & 2021 & Not stated & Credit scoring & A1 & Classical and model-based reject inference with practitioner guidelines; no link to selective labels, OPE or ML-era methods \\
+\citet{lin2021scoping} & 2021 & Scoping & Clinical prediction & A4 & Causal methods enabling predictions under hypothetical interventions; does not cover AI decision systems outside medicine \\
+\citet{saito2021counterfactual} & 2021 & Tutorial & Recommender systems & A2, A3 & Foundations, implementations and recent advances in counterfactual learning and evaluation for recommendation \\
+\citet{chen2021bias} & 2021 & Tutorial & Recommender systems & A3 & Bias types and debiasing solutions in recommendation; precursor of the survey by \citet{chen2023bias} \\
+\citet{zhang2021fairness} & 2021 & Not stated & Fairness, sequential decisions & A5 (A1) & Fairness in learning-based sequential decision algorithms; estimation under missing outcomes is secondary \\
+\citet{wu2022opportunity} & 2022 & Not stated & Recommender systems & A3 & Causal learning in recommendation: foundations, estimation and evaluation \\
+\citet{chen2023bias} & 2023 & Not stated & Recommender systems & A3 (A2, A5) & Comprehensive taxonomy of biases (selection, exposure, position, popularity) and debiasing methods; recommendation only \\
+\citet{wang2023causal} & 2023 & Not stated & Recommender systems & A3 & Progress and future directions of causal recommendation \\
+\citet{gao2024causal} & 2024 & Not stated & Recommender systems & A3 & Survey of causal inference for recommendation, including debiasing \\
+\citet{zhu2023causal}; \citet{luo2024survey}; \citet{li2025survey}; \citet{xu2025causal}; \citet{huang2026causal} & 2023--26 & Not stated & Recommender systems & A3 & Surveys of causal inference for recommendation, including debiasing under selection and exposure; \citet{huang2026causal} use two dimensions, confounder observability and time-variance, and \citet{zhu2023causal} also analyse evaluation strategies \\
+\citet{vandenakker2024practical} & 2024 & Tutorial & Bandits, industry & A2 & Practical use of bandits, including off-policy set-ups and delayed feedback \\
+\citet{gohar2025long} & 2025 & Not stated & Fairness & A5, A1 & Long-term fairness notions, methods and challenges \\
+\citet{hardt2025performative} & 2025 & Not stated & ML theory & A5 & Performative prediction: stability, optimality and dynamics; missing outcomes are not the focus \\
+\citet{stoecker2025bias} & 2025 & Systematic & Recommender systems & A5, A3 & Systematic review and taxonomy of bias mitigation for feedback loops in recommender systems; preprint \\
+\citet{valdrighi2025best} & 2025 & Not stated & Credit scoring & A1 & Non-systematic tutorial on fairness, reject inference and explainability in credit scoring \\
+\citet{anderson2026mapping} & 2026 & Systematic & Credit scoring & A1 & Systematic review and topic modelling of reject inference research; credit only \\
+\citet{fybish2026predictions} & 2026 & Not stated & ML, socio-technical & A5 & Mechanisms, risks and solutions of performative prediction, with an assessment matrix; missing outcomes are not the focus; preprint \\
+\citet{ge2026review} & 2026 & Not stated & Causal decision-making & A2, A4 & Review of causal decision-making, including policy learning from observational data \\
+\citet{jiao2026causal} & 2026 & Not stated & Recommender systems & A3 & Methods, challenges and applications of causal inference in recommendation \\
+\citet{kehrenberg2026dissecting} & 2026 & Not stated & ML theory & A5 & Comprehensive survey of performative prediction \\
+\citet{pereira2026main} & 2026 & Not stated & Credit scoring & A1 & Main challenges of machine learning for credit scoring, including sample bias \\
+\citet{rateike2026algorithmic} & 2026 & Not stated & Fairness & A5, A1 & Algorithmic fairness under feedback loops; preprint \\
+\citet{uehara2026review} & 2026 & Not stated & Reinforcement learning & A2 & Off-policy evaluation in reinforcement learning; complementary to our single-decision scope \\
+\citet{xue2026conversion} & 2026 & Not stated & Advertising & A3 & Conversion-rate prediction models by technique, with their reported performance; advertising only \\
+\citet{zheng2026comprehensive} & 2026 & Not stated & Recommender systems & A3 & Rating imputation methods, from sparsity-driven completion to estimation-oriented treatments of missing ratings \\
+\midrule
+\textbf{This review} & 2026 & PRISMA 2020 & All of the above & A1--A5 & Unified formulation, two-axis taxonomy (mechanism $\times$ identifying assumption), coded evidence map and analysis of evaluation practice across communities \\
+\end{longtable}
+\endgroup
+
+First, \emph{almost every existing review is confined to one community or to one data structure}. The counterfactual-learning tutorials \citep{joachims2016counterfactual,saito2021counterfactual,saito2022counterfactual} span search, recommendation and advertising, but all of these share logged platform feedback. The broad review of causal decision-making by \citet{ge2026review} is an exception in scope, but it does not address decision-dependent outcome observation as such. The recommender-systems reviews \citep{chen2023bias,gao2024causal,wu2022opportunity,luo2024survey,xu2025causal} are the most developed, and they treat selection and exposure bias with considerable technical depth. They do not, however, connect these biases to reject inference or to the selective labels literature, even though inverse propensity weighting, doubly robust estimation and joint modelling of the selection process are used in all three literatures. Conversely, the reject-inference reviews \citep{ehrhardt2021reject,anderson2026mapping} do not draw on the extensive work on doubly robust estimation and evaluation that has developed for logged bandit feedback.
+
+Second, \emph{identifying assumptions are rarely the organising principle}. Most existing taxonomies classify methods by technique (reweighting, imputation, representation learning) or by bias type. The survey of \citet{huang2026causal} comes closest: its taxonomy has two dimensions, one of which is whether confounders are observed. It covers recommendation only. A practitioner choosing a method needs to know primarily which assumption about the past decision process the method requires, and whether that assumption is plausible when human decision-makers act on unrecorded information. Our taxonomy makes this the second axis.
+
+Third, \emph{the way the empirical evidence is generated is not compared across communities}. A distinctive difficulty of this problem is that ground truth is, by construction, unavailable for the units that matter. Claims of improved performance therefore depend critically on how the evaluation data were obtained: by randomisation, by simulating a selection process on fully labelled data, or by evaluating on the same selected data. Single-community surveys do discuss it; \citet{zhu2023causal}, for example, analyse evaluation strategies for causal recommender systems. To our knowledge, none compares it across communities. Section~\ref{sec:evidence} does so qualitatively, because our full-text check showed that abstracts do not report evaluation designs reliably enough to count them (Section~\ref{sec:fulltext}).
+
+Two systematic reviews \citep{anderson2026mapping,stoecker2025bias} and one scoping review \citep{lin2021scoping} are the closest in methodology. Each addresses a single domain: credit scoring, recommender feedback loops and clinical prediction, respectively. None of them addresses the identifying assumptions or evaluation evidence across AI decision systems more broadly. The present review is therefore complementary to, rather than duplicative of, the existing literature. Concretely, it contributes four things that, to our knowledge, none of the reviews in Table~\ref{tab:reviews} provides: (i) a common formal representation and terminology crosswalk that place reject inference, selective labels, MNAR feedback, logged bandit feedback, treatment-masked outcomes and performative feedback side by side (Section~\ref{sec:background}); (ii) a classification of methods across communities by the identifying assumption they require, separately from the technique they use (Section~\ref{sec:framework}); (iii) a coded map of 681 studies across communities, checked on samples by an independent second reviewer, that records which assumption each study states or implies and how that code was obtained (Section~\ref{sec:synthesis}); and (iv) a cross-community assessment of how evaluation evidence is generated and reported, including a diagnostic full-text check of 40 accessible studies (Sections~\ref{sec:fulltext} and \ref{sec:evidence}).

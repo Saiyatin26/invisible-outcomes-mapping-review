@@ -36870,5 +36870,31 @@
 "method_primary": "M9 evaluation methodology/benchmark",
 "assumption": "not determinable"
 }
+},
+{
+"key": "karlan2016data",
+"origin": "background",
+"sid": null,
+"doi": "10.7910/DVN/VOTBOK",
+"authors": [
+[
+"Karlan",
+"Dean"
+],
+[
+"Zinman",
+"Jonathan"
+]
+],
+"year": 2016,
+"title": "Microcredit in Theory and Practice: Using Randomized Credit Scoring for Impact Evaluation [Dataset]",
+"venue": "Harvard Dataverse",
+"volume": "",
+"issue": "",
+"page": "",
+"type": "dataset",
+"meta_source": "datacite",
+"preprint": false,
+"note": "dataset reference; not an eligible study of the review"
 }
 ]

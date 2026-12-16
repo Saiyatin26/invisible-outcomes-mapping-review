@@ -1,0 +1,28 @@
+\section{Coding scheme}\label{app:coding}
+
+Table~\ref{tab:coding} summarises the codes used for data extraction. Each study received one code per dimension. The full codebook, with assignment rules, worked examples of ambiguous cases and a data dictionary for the coded dataset of the 681 database-identified studies, is Online Resource~3; the dataset itself is in Online Resource~1.
+
+\begin{table}[!htbp]
+\centering
+\caption{Coding scheme for data extraction (summary of Online Resource 3)}
+\label{tab:coding}
+\footnotesize
+\begin{tabularx}{\textwidth}{L{3.0cm} Y}
+\toprule
+Dimension & Codes and definitions \\
+\midrule
+Observation mechanism (axis A) & A1 one-sided censoring; A2 partial (bandit) feedback; A3 exposure/self-selection MNAR; A4 treatment-masked outcomes; A5 dynamic feedback loops (definitions in Section~\ref{sec:axisA}) \\
+Identifying assumption (axis B) & B1 ignorability given covariates; B2 known/logged propensities; B3 parametric MNAR or selection model; B4 unobserved confounding allowed; B5 auxiliary data, exploration or natural experiment; not reported/unclear; not determinable. Coded as stated or as implied by the estimator, never by default (Table~\ref{tab:assumptions}) \\
+Basis of the assumption code & Stated in full text; stated in abstract; implied by weighting estimator; implied by outcome model; design or method named; default only (coded unclear); title only \\
+Method category & M0 problem analysis or characterisation; M1 reweighting (including reweighting-type augmentation); M2 outcome modelling, imputation, semi-supervised (including fuzzy augmentation); M3 doubly/multiply robust; M4 selection or joint model; M5 bounds, sensitivity, partial identification; M6 domain adaptation, representation; M7 exploration, online learning; M8 auxiliary unbiased data, experts, logging design; M9 evaluation methodology, benchmark, dataset; M10 distributionally robust, pessimistic; R review \\
+Contribution type & Method; Theory; Evaluation (protocols, benchmarks, comparative studies); Application; Review; Position \\
+Evaluation evidence (keyword rule on abstract) & Randomised or experimental ground truth; simulated selection on real data; no ground-truth protocol reported; not determinable (no abstract) \\
+Application domain (keyword rule) & Credit and lending; criminal justice and policing; healthcare and medicine; hiring, education and social services; LLM and language technology; advertising and e-commerce; recommendation and search; general or methodological (first matching rule in this order) \\
+Flags & Fairness-related (yes/no); LLM-related (yes/no); preprint (yes/no) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Exclusion codes}\label{app:exclusion}
+
+E1: missingness not induced by a decision or policy, or problem outside scope. E2: non-technical contribution (legal or opinion commentary, teaching case). E3: insufficient traceability, either E3a (thesis or dissertation) or E3b (not peer-reviewed and no abstract in the index). E4: peer-reviewed record without an abstract whose title is too ambiguous to judge eligibility. E5: off-policy evaluation for sequential reinforcement learning.

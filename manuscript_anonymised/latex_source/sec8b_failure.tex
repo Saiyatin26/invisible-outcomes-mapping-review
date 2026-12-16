@@ -1,0 +1,45 @@
+\section{Failure analysis: how and where methods break}\label{sec:failure}
+
+Sections~\ref{sec:methods} and \ref{sec:synthesis} show which methods exist and what evidence supports them. This section asks the reverse question: under which conditions do these methods fail, how would the failure show, and what can be done about it? We organise the answer by the condition that is violated rather than by the method, because the same violation defeats several method families at once (Table~\ref{tab:failure}). The failure modes are drawn from the reviewed studies, and the table names studies that document each one.
+
+\paragraph{F1 No support (positivity fails).} When a decision rule is deterministic, some units have no chance of being observed: no applicant below a credit cut-off is approved, and a deterministic ranking never shows some items. Reweighting is then undefined for those units, and outcome models still return predictions, so the failure is silent \citep{banasik2003sample,ehrhardt2021reject}. In OPE, deficient support and deterministic logging were identified as a distinct problem \citep{sachdeva2020off,tanaka2026off}, and offline evaluation under deterministic top-$k$ allocation can mislead \citep{li2026you}. The failure can be detected by overlap diagnostics. Remedies are to bound rather than extrapolate \citep{khan2024off}, to optimise pessimistically \citep{jeunen2023pessimistic}, or to explore near the boundary.
+
+\paragraph{F2 Unrecorded information drives the decision (ignorability fails).} Loan officers, judges and clinicians use information that is not recorded, and users choose what to rate for reasons the system does not see. Ignorability given recorded covariates then fails, and B1 methods can be biased in an unknown direction \citep{lakkaraju2017selective,rambachan2026robust,ding2022addressing}. Variables used by historical decision-makers may also be missing at deployment \citep{coston2020runtime}, and in diagnosis a model trained on tested patients can appear accurate while failing to recover the target condition \citep{schubert2026target}. We regard this as the most consequential failure mode, because it cannot be detected from the selected data alone and is most plausible in credit, criminal justice and healthcare, where the stakes are highest. Remedies are sensitivity analysis and bounds (M5), confounding-robust learning \citep{kallus2018confounding} and auxiliary data (B5).
+
+\paragraph{F3 Wrong or unstable propensities.} Weighting methods need correct propensities. When propensities are estimated rather than logged, errors in the propensity model bias the estimate, and small propensities make it highly variable \citep{ionides2008truncated,swaminathan2015self,su2019doubly}. Production systems often lack logged propensities altogether \citep{malmir2026ips,narita2023counterfactual}. Calibrating propensities \citep{hu2025uncertainty}, doubly robust estimation (M3) and logging the action probabilities at decision time (B2) reduce this risk.
+
+\paragraph{F4 The recorded label is not the target.} Recorded outcomes are often proxies: arrests for offences, recorded diagnoses for disease, clicks for satisfaction. Selection then acts on the proxy, and correcting the selection does not repair the proxy \citep{guerdan2023ground,guerdan2023counterfactual,tal2023target}. Recorded diagnoses can be both delayed and selective \citep{jeong2026label}, and settlements and appeals can make legal outcomes indeterminate \citep{steging2025label}. Detection requires an external measurement of the construct; the remedy is to state the construct and to measure it on a sample.
+
+\paragraph{F5 The decision changes the outcome (wrong estimand).} When high-risk patients are treated, a model trained on observed outcomes learns risk under current care and understates untreated risk, the treatment paradox \citep{cheongsee2016prediction,vangeloven2020prediction}. The same error occurs when evaluation targets outcomes under the status quo instead of under the decision being evaluated \citep{coston2020counterfactual}. The remedy is to define the estimand as the outcome under a specified decision or treatment strategy (Step 2 of TLDO in Section~\ref{sec:tldo}).
+
+\paragraph{F6 The model shapes its own data (feedback loops).} After deployment, the model's decisions select the next training data. Predictive policing can enter runaway loops \citep{ensign2018runaway}, recommenders can homogenise exposure \citep{chaney2018algorithmic}, and learning only from one's own decisions can fail to reach a fair and accurate policy \citep{kilbertus2020fair} or censor entire subgroups \citep{chien2023algorithmic}. Static corrections do not suffice here; exploration, monitoring of each model version and performative analyses \citep{perdomo2020performative} are needed. Only 30 of the 681 coded studies address this mechanism (A5).
+
+\paragraph{F7 The evaluation cannot reveal the failure.} The failures above are invisible when a method is evaluated on the selected data themselves, or on simulated selection that satisfies the method's own assumption. Evaluating on observed ratings can mislead \citep{steck2010training}, and re-examinations under more demanding protocols question improvements reported for reject inference and debiasing \citep{crook2004reject,scarone2026illusion,wang2025debias,saito2021evaluating}. For one-sided censoring, we identified no public benchmark built for this purpose, and only one public experiment with randomised approval (Table~\ref{tab:evalresources}). Remedies are randomised or external test data and evaluation frameworks that account for the selection \citep{kozodoi2025fighting}.
+
+\begingroup
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{L{2.2cm} L{2.0cm} L{3.0cm} L{2.6cm} L{2.6cm} L{2.4cm}}
+\caption{Failure analysis: conditions under which methods for decision-dependent observation fail, the mechanisms and methods most exposed, how the failure shows, how it can be detected or mitigated, and studies that document it. Mechanism, assumption and method codes as in Tables~\ref{tab:assumptions} and \ref{tab:families}. Author synthesis}\label{tab:failure}\\
+\toprule
+Failure mode & Most exposed & What goes wrong & Detection & Mitigation & Documented in \\
+\midrule
+\endfirsthead
+\multicolumn{6}{l}{\small \tablename~\thetable{} (continued)}\\
+\toprule
+Failure mode & Most exposed & What goes wrong & Detection & Mitigation & Documented in \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+F1 No support (positivity fails) & A1, A2 with deterministic rules; M1, M3, and M2 silently & Weights undefined; outcome models extrapolate silently & Overlap and propensity diagnostics & Bounds (M5); pessimism (M10); exploration (M7) & \citep{sachdeva2020off,tanaka2026off,khan2024off} \\
+F2 Unrecorded information (ignorability fails) & A1, A3, A4; all B1 methods & Bias of unknown direction and size & Sensitivity analysis; comparison with randomised or external data & Bounds (M5); confounding-robust learning; auxiliary data (B5) & \citep{lakkaraju2017selective,rambachan2026robust,kallus2018confounding} \\
+F3 Wrong or unstable propensities & A2, A3; M1, M3 & Bias from a misspecified propensity model; high variance & Weight diagnostics; comparison of estimators & Logged propensities (B2); DR (M3); calibration & \citep{swaminathan2015self,su2019doubly,malmir2026ips} \\
+F4 Label is a proxy & A1, A4, A3 & Selection corrected, target still wrong & External measurement of the construct & State the construct; measure it on a sample & \citep{guerdan2023ground,tal2023target} \\
+F5 Decision changes the outcome & A4, A1 & Risk under current care mistaken for untreated risk & Check the estimand against the decision & Estimand under a specified strategy & \citep{vangeloven2020prediction,coston2020counterfactual} \\
+F6 Feedback loops & A5, A1, A3 & Model confirms its own errors; groups censored & Monitoring across model versions & Exploration; monitoring & \citep{ensign2018runaway,kilbertus2020fair} \\
+F7 Evaluation cannot reveal failure & All, especially A1 & Improvements that are artefacts of the evaluation & Randomised or external test data & Randomised, external or selection-aware evaluation & \citep{steck2010training,scarone2026illusion,kozodoi2025fighting} \\
+\end{longtable}
+\endgroup
+
+Two patterns stand out. First, the failure modes are shared across communities, but the protections are not: logged propensities protect much of A2 against F2 and F3, whereas one-sided censoring is exposed to F1, F2 and F7 at once. Second, the protections against F2 and F7, bounds and randomised evaluation, need either a sensitivity parameter that the data cannot fix or data that the historical decisions never produced, so they cannot be added afterwards and must be planned together with the logging policy. The TLDO framework in Section~\ref{sec:tldo} turns these failure modes into questions to be answered before a method is chosen, and the open challenges in Section~\ref{sec:challenges} follow from them.

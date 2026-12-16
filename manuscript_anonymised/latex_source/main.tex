@@ -1,0 +1,80 @@
+%% Manuscript prepared for submission to Artificial Intelligence Review (Springer Nature).
+%% Uses the standard article class with author-year citations (natbib) following the journal's
+%% reference style. The source can be moved into the official Springer Nature LaTeX template
+%% (sn-jnl.cls, option sn-basic) without changes to the body text.
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[scaled=0.92]{helvet}% sans-serif (Helvetica) lettering inside diagrams, as recommended by the journal
+\usepackage{etoolbox}
+\usepackage{placeins}
+\AtBeginEnvironment{tikzpicture}{\sffamily\hyphenpenalty=10000\exhyphenpenalty=10000}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,bm}
+\usepackage{graphicx}
+\usepackage{booktabs,tabularx,longtable,multirow,array}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,fit,calc,backgrounds}
+\usepackage[authoryear,round]{natbib}
+\bibpunct{(}{)}{;}{a}{}{,}% journal style: (Thompson 1990; Abbott 1991a, b)
+\usepackage{setspace}
+\usepackage{lineno}
+\usepackage{caption}
+\captionsetup{labelfont=bf,font=small,labelsep=space}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
+\renewcommand{\figurename}{Fig.}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{R}[1]{>{\raggedleft\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Prob}{\mathbb{P}}
+\newcommand{\indep}{\perp\!\!\!\perp}
+\setlength{\parskip}{0.3em}
+\onehalfspacing
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.75}
+\setcounter{topnumber}{3}
+\setcounter{totalnumber}{4}
+\linenumbers
+
+\title{Learning from Decisions with Invisible Outcomes: A Systematic Mapping Review of Selective Feedback, Missing Labels and Counterfactual Evaluation in AI Systems}
+
+\author{Anonymous authors}
+\date{}
+
+\newcommand{\repositorylink}{\url{https://anonymous.4open.science/r/review-data-and-code-3431/}}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent In many deployed artificial intelligence systems, decisions determine which outcomes become observable: a rejected loan applicant does not reveal whether they would have repaid, and a treated patient does not reveal the untreated course of disease. Related problems are studied across communities as selective labels, reject inference, missing-not-at-random feedback, off-policy evaluation, treatment-masked outcomes and performative feedback. We report a systematic mapping review guided by the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA 2020) guideline, with eligibility and coding based primarily on titles and abstracts. The OpenAlex search (2010--2026) yielded 2745 unique records, of which 681 database-identified studies were coded; citation searching and verified foundational works added 223 studies to the qualitative synthesis (904 in total). We propose a unified formulation and a two-axis taxonomy distinguishing observation mechanisms from identifying assumptions, and synthesise methods, evaluation designs and failure conditions. Agreement between two coders was strongest for the observation mechanism (Cohen's $\kappa=0.87$) and lower for screening ($\kappa=0.68$), assumptions ($\kappa=0.41$) and methods ($\kappa=0.50$). The mechanism code matched all 40 full texts checked, a random sample limited to openly available papers. Exposure-driven missingness and partial feedback accounted for 515 of the 681 database-identified studies (76\%), one-sided censoring and treatment-masked outcomes for 136 (20\%); these shares describe this corpus, not the whole literature. We identify seven failure modes and propose an unvalidated conceptual framework (TLDO). Open problems include deterministic historical decisions, unobserved confounding, fairness audits under selective labels and logged feedback from language-model systems.
+\end{abstract}
+
+\noindent\textbf{Keywords:} Selective labels $\cdot$ Reject inference $\cdot$ Off-policy evaluation $\cdot$ Missing not at random $\cdot$ Counterfactual evaluation $\cdot$ Algorithmic decision-making
+
+\input{sec1_introduction}
+\input{sec2_background}
+\input{sec3_methodology}
+\input{sec4_existing_reviews}
+\input{sec5_framework}
+\input{sec6_methods}
+\input{sec7_synthesis}
+\input{sec8_applications}
+\input{sec8b_failure}
+\input{sec8c_tldo}
+\input{sec9_challenges}
+\input{sec10_discussion}
+\input{sec11_conclusion}
+\input{declarations}
+
+\input{references}
+
+\appendix
+\input{appendix}
+
+\end{document}

@@ -1,0 +1,63 @@
+﻿file (version 10 name),earlier version,sha256 v9.3 corrected,sha256 v9.4/v9 Strong,sha256 version 10,changed?,nature of change,scientifically meaningful?,decision
+Honest_Review_v9_Strong.md,Version_9_Strong_Package.zip (16 Dec),,828c1925a317f13c,,not in version 10,release documentation or build file,no,retain the old file only in the archive
+Manuscript.docx,"FInal_one.zip (v9.3 corrected, 15 Dec)",d8f10224cc04b966,c0869d3aebd69ece,7d7bff85c89b916c,yes,rebuilt from the corrected LaTeX,yes,use the version 10 file
+Manuscript.pdf,"FInal_one.zip (v9.3 corrected, 15 Dec)",815e7fa02d724ca7,02b6ff376c46dcc0,8026a1ae47d86523,yes,rebuilt from the corrected LaTeX,yes,use the version 10 file
+PACKAGE_RECONCILIATION.md,Version_9_Strong_Package.zip (16 Dec),,24278945dfe23581,,not in version 10,release documentation or build file,no,retain the old file only in the archive
+README.md,"FInal_one.zip (v9.3 corrected, 15 Dec)",fafd39b272bbd7f8,,6aaa99417a34d04d,yes,release documentation or build file,no,use the version 10 file
+VERIFICATION_WORKBOOK_AUDIT.md,"FInal_one.zip (v9.3 corrected, 15 Dec)",d94a05f4f94ea1bc,,,not in version 10,release documentation or build file,no,retain the old file only in the archive
+What_Was_Removed.md,Version_9_Strong_Package.zip (16 Dec),,3d684f36534f7fa6,,not in version 10,release documentation or build file,no,retain the old file only in the archive
+latex_source/Fig1.eps,"FInal_one.zip (v9.3 corrected, 15 Dec)",3875f52a70d3d77e,3875f52a70d3d77e,3875f52a70d3d77e,no,identical,no,retain
+latex_source/Fig1.pdf,"FInal_one.zip (v9.3 corrected, 15 Dec)",478f7bd8d74c45d7,74cc51509f7e685a,74cc51509f7e685a,yes,"same drawing, new file timestamp",no,use the version 10 file
+latex_source/Fig2.eps,"FInal_one.zip (v9.3 corrected, 15 Dec)",7411eea26df3b691,f0114674589a59fe,f0114674589a59fe,yes,PRISMA counts,yes,use the version 10 file
+latex_source/Fig2.pdf,"FInal_one.zip (v9.3 corrected, 15 Dec)",13a2b20985b54b31,e8cc63203baf2bec,e8cc63203baf2bec,yes,PRISMA counts,yes,use the version 10 file
+latex_source/Fig3.eps,"FInal_one.zip (v9.3 corrected, 15 Dec)",044f46b596dc0642,044f46b596dc0642,044f46b596dc0642,no,identical,no,retain
+latex_source/Fig3.pdf,"FInal_one.zip (v9.3 corrected, 15 Dec)",39f1545ee4d3e935,b7a9a7b7ad5c7961,b7a9a7b7ad5c7961,yes,"same drawing, new file timestamp",no,use the version 10 file
+latex_source/Fig4.eps,"FInal_one.zip (v9.3 corrected, 15 Dec)",6abfc33b77a3c445,f7c763c9d5e721a0,f7c763c9d5e721a0,yes,681 studies,yes,use the version 10 file
+latex_source/Fig4.pdf,"FInal_one.zip (v9.3 corrected, 15 Dec)",511bb69c86a007fc,ddb9a5e22baee131,ddb9a5e22baee131,yes,681 studies,yes,use the version 10 file
+latex_source/Fig5.eps,"FInal_one.zip (v9.3 corrected, 15 Dec)",ea7bb1dd7cd961c7,ea7bb1dd7cd961c7,ea7bb1dd7cd961c7,no,identical,no,retain
+latex_source/Fig5.pdf,"FInal_one.zip (v9.3 corrected, 15 Dec)",0909a575d734c08c,7ba094bc0fcf5989,7ba094bc0fcf5989,yes,"same drawing, new file timestamp",no,use the version 10 file
+latex_source/Fig6.eps,"FInal_one.zip (v9.3 corrected, 15 Dec)",956abb4b33645989,956abb4b33645989,956abb4b33645989,no,identical,no,retain
+latex_source/Fig6.pdf,"FInal_one.zip (v9.3 corrected, 15 Dec)",312d55c1e1bd2303,f03d388acf2b9e32,f03d388acf2b9e32,yes,"same drawing, new file timestamp",no,use the version 10 file
+latex_source/appendix.tex,"FInal_one.zip (v9.3 corrected, 15 Dec)",82a5a1c9f8c49ea2,61ec743400d24475,61ec743400d24475,yes,wording,no,use the version 10 file
+latex_source/declarations.tex,"FInal_one.zip (v9.3 corrected, 15 Dec)",c6314caa6d14ae0a,fe11e78f78ced9a5,fe11e78f78ced9a5,yes,counts; approval sentence stays removed,yes,use the version 10 file
+latex_source/main.aux,"FInal_one.zip (v9.3 corrected, 15 Dec)",ca44f032c38c3192,,,not in version 10,release documentation or build file,no,retain the old file only in the archive
+latex_source/main.fdb_latexmk,"FInal_one.zip (v9.3 corrected, 15 Dec)",7f66a531b1a559a9,,,not in version 10,release documentation or build file,no,retain the old file only in the archive
+latex_source/main.fls,"FInal_one.zip (v9.3 corrected, 15 Dec)",cabfac446e93100e,,,not in version 10,release documentation or build file,no,retain the old file only in the archive
+latex_source/main.log,"FInal_one.zip (v9.3 corrected, 15 Dec)",205f76d1ed885b34,,,not in version 10,release documentation or build file,no,retain the old file only in the archive
+latex_source/main.out,"FInal_one.zip (v9.3 corrected, 15 Dec)",f2bc36c5f7b7ca44,,,not in version 10,release documentation or build file,no,retain the old file only in the archive
+latex_source/main.pdf,"FInal_one.zip (v9.3 corrected, 15 Dec)",815e7fa02d724ca7,02b6ff376c46dcc0,8026a1ae47d86523,yes,rebuilt from the corrected LaTeX,yes,use the version 10 file
+latex_source/main.tex,"FInal_one.zip (v9.3 corrected, 15 Dec)",e685ab5e25f7f129,719894508666fa2f,719894508666fa2f,yes,abstract counts,yes,use the version 10 file
+latex_source/references.tex,"FInal_one.zip (v9.3 corrected, 15 Dec)",96f47574d454179d,8f58429398bd06b7,f29c39500f4dd93f,yes,works added by the corrections,yes,use the version 10 file
+latex_source/sec10_discussion.tex,"FInal_one.zip (v9.3 corrected, 15 Dec)",c7fcae28bfa7b76b,f8a896716da6a2b8,9c926626433d9847,yes,counts; possible omissions reported; adjudication wording,yes,use the version 10 file
+latex_source/sec11_conclusion.tex,"FInal_one.zip (v9.3 corrected, 15 Dec)",796ee11e204c4101,6f2f41945bebe777,6f2f41945bebe777,yes,counts,yes,use the version 10 file
+latex_source/sec1_introduction.tex,"FInal_one.zip (v9.3 corrected, 15 Dec)",19f7dfe38e585ee4,215a100234eb5efa,bbf7726d43556846,yes,novelty claim narrowed; 36 reviews instead of 24; counts after the supplementary search,yes,use the version 10 file
+latex_source/sec2_background.tex,"FInal_one.zip (v9.3 corrected, 15 Dec)",c9cab1d0e06f63bb,c9cab1d0e06f63bb,22b1f527f7f7e12e,yes,sentence on the limits of double robustness,yes,use the version 10 file
+latex_source/sec3_methodology.tex,"FInal_one.zip (v9.3 corrected, 15 Dec)",6ed1f2033e2a4c01,7c32846d79557440,0f4dd6f4a45658a7,yes,supplementary search replaces the web audit; limits of the agreement samples; re-reading of 100 exclusions,yes,use the version 10 file
+latex_source/sec4_existing_reviews.tex,"FInal_one.zip (v9.3 corrected, 15 Dec)",0ddb1110cc610c9c,4aed56af51396b20,dc5c91608498b543,yes,12 reviews and tutorials added; claims narrowed,yes,use the version 10 file
+latex_source/sec5_framework.tex,"FInal_one.zip (v9.3 corrected, 15 Dec)",fc14eccfdf2bee73,fc14eccfdf2bee73,53a7385a79c2fe1c,yes,boundaries between mechanisms explained; two stale counts corrected,yes,use the version 10 file
+latex_source/sec6_methods.tex,"FInal_one.zip (v9.3 corrected, 15 Dec)",457568877dca15d0,a80b4b02330ecb23,a80b4b02330ecb23,yes,text on ranking and delayed feedback after the supplementary search,yes,use the version 10 file
+latex_source/sec7_synthesis.tex,"FInal_one.zip (v9.3 corrected, 15 Dec)",d12bb814af0862cc,03fc58440176f7f1,9680e770855b814c,yes,"new counts, sensitivity of the ranking boundary, public lending experiment",yes,use the version 10 file
+latex_source/sec8_applications.tex,"FInal_one.zip (v9.3 corrected, 15 Dec)",2b46241fb8ef2848,2b46241fb8ef2848,2b46241fb8ef2848,no,identical,no,retain
+latex_source/sec8b_failure.tex,"FInal_one.zip (v9.3 corrected, 15 Dec)",5dd7a047c7554d58,510c98643ef9d803,510c98643ef9d803,yes,statement on randomised lending data corrected,yes,use the version 10 file
+latex_source/sec8c_tldo.tex,"FInal_one.zip (v9.3 corrected, 15 Dec)",fada0e951daee700,fada0e951daee700,fada0e951daee700,no,identical,no,retain
+latex_source/sec9_challenges.tex,"FInal_one.zip (v9.3 corrected, 15 Dec)",1db7c43bf28c815d,ae4c9e9bff061cb9,ae4c9e9bff061cb9,yes,statement on randomised lending data corrected,yes,use the version 10 file
+latex_source/tab_fair_numbers.tex,Version_9_Strong_Package.zip (16 Dec),,5c9f60930b318b4c,,not in version 10,release documentation or build file,no,retain the old file only in the archive
+latex_source/tab_valid.tex,"FInal_one.zip (v9.3 corrected, 15 Dec)",d0e46c4c9091dfa0,d0e46c4c9091dfa0,d0e46c4c9091dfa0,no,identical,no,retain
+latex_source/tab_verif.tex,"FInal_one.zip (v9.3 corrected, 15 Dec)",7402a6016859adc5,7402a6016859adc5,7402a6016859adc5,no,identical,no,retain
+release_documents/Author_Task_List.md,"FInal_one.zip (v9.3 corrected, 15 Dec)",fe416f7ab175fa46,4e5326214add29de,8544edc753e031c3,yes,release documentation or build file,no,use the version 10 file
+release_documents/Journal_Compliance_Checklist.md,-,,,0296d9d6b3845b49,added,release documentation or build file,no,use the version 10 file
+release_documents/Release_Audit.md,"FInal_one.zip (v9.3 corrected, 15 Dec)",a4123e5131e5266a,,3d9e1eec09b54667,yes,release documentation or build file,no,use the version 10 file
+release_documents/Reproduction_Log.txt,"FInal_one.zip (v9.3 corrected, 15 Dec)",26cc39f11c0315e6,,32210f0c6bb9a027,yes,release documentation or build file,no,use the version 10 file
+release_documents/Reviewer_Question_Matrix.md,"FInal_one.zip (v9.3 corrected, 15 Dec)",965c0e4cdb860a76,b4426f8d2f57847a,7940c7910054e93f,yes,release documentation or build file,no,use the version 10 file
+release_documents/Scientific_Change_Log.md,-,,,770698d1677e3230,added,release documentation or build file,no,use the version 10 file
+release_documents/Version_Comparison_Files.csv,-,,,ffa6e356661306c8,added,release documentation or build file,no,use the version 10 file
+release_documents/Version_Comparison_Report.md,-,,,669063c33496186f,added,release documentation or build file,no,use the version 10 file
+release_documents/Workbook_Answers_AI_Filled.csv,-,,,3c5cd6f60174e907,added,release documentation or build file,no,use the version 10 file
+submission_documents/Cover_Letter.md,"FInal_one.zip (v9.3 corrected, 15 Dec)",8251fa36506a4a49,db3dd1d65101f009,8b00b30bb9de5dbe,yes,evidence statement and review comparison corrected,yes,use the version 10 file
+submission_documents/Submission_Checklist.md,"FInal_one.zip (v9.3 corrected, 15 Dec)",1b9d2ffadb8b325d,45ef501feec38a7a,a6c1078c23211b54,yes,release documentation or build file,no,use the version 10 file
+supplementary/ESM_1.zip,"FInal_one.zip (v9.3 corrected, 15 Dec)",4f379bffc3bdc886,34311124d1ae873b,083ee3237cab392f,yes,"data of the supplementary search, log-based check, output files and caches removed",yes,use the version 10 file
+supplementary/ESM_2.pdf,"FInal_one.zip (v9.3 corrected, 15 Dec)",ce13101b82203036,a97c0f4031996ea3,c46ea8085fac764b,yes,section references and counts,yes,use the version 10 file
+supplementary/ESM_3.pdf,"FInal_one.zip (v9.3 corrected, 15 Dec)",bceaa8aa07e0992b,7cead0621821005e,f65aa8127c98ecdb,yes,ranking rule made consistent,yes,use the version 10 file
+supplementary/ESM_4.pdf,"FInal_one.zip (v9.3 corrected, 15 Dec)",d6eb4b14efb5bd76,1e505745952c4521,9f3a5c9c30d91877,yes,LLM table completed,yes,use the version 10 file
+verification/Human_Verification_Workbook_v2.xlsx,"FInal_one.zip (v9.3 corrected, 15 Dec)",7ed4e93b1b852154,b26c01173da02126,b26c01173da02126,yes,notes sheet only; all answers unchanged,no,use the version 10 file
+verification/Supplementary_Screening_Check.xlsx,Version_9_Strong_Package.zip (16 Dec),,5c2d1e6594b4dec4,5c2d1e6594b4dec4,added,new sheet for human checks,yes,use the version 10 file

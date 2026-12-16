@@ -1,0 +1,101 @@
+\section{Background and problem formulation}\label{sec:background}
+
+\subsection{A unified model of decision-dependent observation}\label{sec:model}
+
+We consider units $i=1,\dots,n$ (applicants, defendants, users, patients or queries), described by recorded covariates $X_i\in\mathcal{X}$ and, potentially, unrecorded information $U_i$ that influenced historical decisions. A historical decision-maker, which may be a human, a rule or an earlier model and which we call the \emph{logging policy} $\pi_0$, assigns decision $D_i\in\mathcal{D}$ according to $\pi_0(d\mid X_i,U_i)$. In the potential-outcomes notation \citep{rubin1974estimating}, each unit has potential outcomes $\{Y_i(d): d\in\mathcal{D}\}$. The realised outcome under consistency is $Y_i=Y_i(D_i)$, but it is not necessarily recorded. The observed record can therefore be represented as $(X_i,D_i,R_i,R_iY_i)$, where $R_i\in\{0,1\}$ indicates whether the realised outcome is available (Fig.~\ref{fig:framework}). This compact record is a bookkeeping representation; the data-generating meaning of $R_i$ differs across the mechanisms below and must not be interpreted as a single common missingness model.
+
+\begin{figure}[!tbp]
+\centering
+\begin{tikzpicture}[every node/.style={font=\small},
+  var/.style={draw, rounded corners=2pt, minimum width=1.6cm, minimum height=0.8cm, align=center, fill=white},
+  hid/.style={draw, dashed, rounded corners=2pt, minimum width=1.6cm, minimum height=0.8cm, align=center, fill=white},
+  arr/.style={-{Latex[length=2.2mm]}, thick}]
+\node[var] (X) at (0,0) {Covariates\\$X$};
+\node[hid] (U) at (0,2.2) {Unrecorded\\information $U$};
+\node[var] (D) at (3.4,0) {Decision $D$\\$\sim\pi_0(d\mid x,u)$};
+\node[hid] (Yd) at (6.6,2.2) {Potential outcomes\\$\{Y(d)\}_{d\in\mathcal{D}}$};
+\node[var] (R) at (6.6,0) {Observation\\indicator $R$};
+\node[var] (Yobs) at (10.2,0) {Recorded data\\$(X,D,R,RY)$};
+\node[var, fill=gray!8] (M) at (6.6,-2.1) {New model $f$ or policy $\pi$\\trained / evaluated on recorded data};
+\draw[arr] (X) -- (D); \draw[arr, dashed] (U) -- (D);
+\draw[arr, dashed] (U) -- (Yd); \draw[arr] (X) to[bend left=10] (Yd);
+\draw[arr] (D) -- (R); \draw[arr] (R) -- (Yobs);
+\draw[arr, dashed] (Yd) -- node[right, font=\scriptsize]{A3, A5} (R);
+\draw[arr] (Yd) -| (Yobs);
+\draw[arr] (Yobs) |- (M);
+\draw[arr, dotted] (M.west) -| (D.south);
+\node[font=\footnotesize, align=center] at (1.5,-1.75) {deployment: $\pi$ becomes\\the next $\pi_0$};
+\end{tikzpicture}
+\caption{Generic data-generating process for learning from decisions with invisible outcomes. Solid boxes are recorded; dashed boxes are unobserved. Bias arises when the decision $D$ depends on quantities (observed $X$ or unrecorded $U$) that are also associated with the potential outcomes. The meaning of the observation indicator $R$ depends on the mechanism (Section~\ref{sec:model}): under A1 it follows the decision; under A2 and A4 the realised outcome is recorded but the outcomes under other decisions are not; under A3 it combines exposure and response ($R_{ij}=E_{ij}C_{ij}$) and, as in some A5 settings, can depend on the outcome itself (dashed arrow to $R$). The dotted arrow represents the feedback loop of A5, in which a model trained on these data becomes the next logging policy ($\pi_t$ to $\pi_{t+1}$)}
+\label{fig:framework}
+\end{figure}
+
+For \emph{one-sided censoring} (A1), a common special case is $R_i=\mathbf{1}\{D_i=1\}$: the outcome is recorded only when the positive decision (approve, release, hire, test) is made. This is the structure of reject inference and of the selective labels problem \citep{hand1993reject,lakkaraju2017selective}. For \emph{partial or bandit feedback} (A2), the realised reward for the selected action is observed, while the potential outcomes for unselected actions remain counterfactual \citep{li2011unbiased,swaminathan2015batch}; in this setting $R_i=1$ for the chosen action does not mean that all action-specific outcomes are observed. These are related but distinct observation structures.
+
+For \emph{exposure and self-selection} (A3), it is useful to distinguish exposure from response. Let $E_{ij}$ indicate whether item $j$ is exposed to unit $i$, and let $C_{ij}$ indicate whether an interaction or response is generated after exposure. The recorded feedback indicator can be written $R_{ij}=E_{ij}C_{ij}$. Exposure is governed by the logging policy and context, while response may depend on latent preference or the potential response itself. Consequently, the overall observation process can depend on variables associated with the outcome, which is the source of MNAR feedback in this setting \citep{marlin2009collaborative,steck2010training,liang2016modeling}.
+
+For \emph{treatment-masked outcomes} (A4), the treatment decision changes which potential outcome is realised. If $D_i\in\{0,1\}$, the observed outcome is $Y_i(D_i)$, whereas a prognostic target under no treatment concerns $Y_i(0)$, including for units with $D_i=1$ \citep{cheongsee2016prediction,vangeloven2020prediction,dickerman2020counterfactual}. The central issue is therefore not simply whether the realised outcome was recorded: it is that the counterfactual outcome under the alternative treatment is unavailable. The estimand must specify the treatment strategy or intervention being considered.
+
+For \emph{dynamic feedback} (A5), index decisions, policies and observation by time $t$. A generic representation is $D_{it}\sim\pi_t(d\mid X_{it},U_{it})$ and $R_{it}=r_t\big(D_{it},X_{it},U_{it},Y_{it}(D_{it})\big)$, with the deployed model or policy updated from data accumulated through time $t$ and potentially becoming $\pi_{t+1}$ \citep{ensign2018runaway}. In performative settings, the distribution of $X$ and/or the potential outcomes may also change in response to deployment \citep{perdomo2020performative}. Thus, the feedback process is sequential and may alter both the decision and the population distribution; a static, single-period missingness model is insufficient to describe it.
+
+These mechanisms can overlap in an application, but they are not mathematically interchangeable. The unified representation identifies the common feature, namely that decisions shape which outcome information becomes available, while the mechanism-specific definitions preserve the distinctions between (i) selection into observation, (ii) missing counterfactual outcomes for unchosen actions, (iii) exposure followed by self-selection, (iv) treatment-dependent potential outcomes, and (v) time-evolving policies and populations. Any transfer of an estimator or identification result across mechanisms therefore requires the assumptions appropriate to the receiving setting, rather than following from the common notation alone.
+
+\subsection{Estimation targets}
+
+Three targets recur in the literature. The first is the \emph{predictive risk} of a model $f$ on the full population, $\mathcal{R}(f)=\E[\ell(f(X),Y(d^\ast))]$, for a reference decision $d^\ast$ (for example, the repayment outcome had the loan been granted). The second is the \emph{value of a decision policy} $\pi$,
+\begin{equation}\label{eq:value}
+V(\pi)=\E_X\Big[\sum_{d\in\mathcal{D}}\pi(d\mid X)\,\E[Y(d)\mid X]\Big],
+\end{equation}
+which underlies off-policy evaluation and learning. The third is a \emph{comparative} target, such as whether an algorithm would outperform the historical human decision-makers \citep{lakkaraju2017selective,kleinberg2017human,benmichael2025ai}. All three require information about outcomes that, for some units, were never recorded.
+
+\subsection{Missingness mechanisms and identification}
+
+Four objects must be kept apart. The \emph{outcome} $Y$ is the quantity of interest. The \emph{observation indicator} $R$ records whether $Y$ is available. The \emph{recorded variables} $X$ are known for every unit, whereas \emph{unrecorded variables} $U$ are known at most to the historical decision-maker. The \emph{selection mechanism} $\Prob(R=1\mid X,U,Y)$ describes how decisions and responses generate $R$. The classical taxonomy of missing data \citep{rubin1976inference,little2019statistical} is a statement about this mechanism, not about the missing values themselves. For a single outcome with fully recorded $X$, data are missing completely at random (MCAR) if $R$ is independent of $(X,Y)$, missing at random (MAR) if $R\indep Y\mid X$, and missing not at random (MNAR) if $R$ still depends on $Y$ after conditioning on $X$. An outcome that is unobserved is therefore not automatically MNAR. If a lender decides only by a recorded score, the outcomes of rejected applicants are missing but MAR given that score; the obstacle is then the absence of support below the cut-off, not nonignorable selection. If the loan officer also uses an unrecorded interview impression that is associated with repayment, the same outcomes are MNAR. An unrecorded variable creates MNAR data only if it affects both the decision and the outcome.
+
+When the observation indicator is determined by the decision, as in one-sided censoring, the missingness mechanism is inherited from the logging policy. Consider a static setting in which the realised outcome of the chosen decision is observed. If decisions depend only on recorded covariates and the policy gives every relevant decision positive probability, then
+\begin{equation}\label{eq:ignorability}
+Y(d)\indep D \mid X \quad\text{and}\quad \pi_0(d\mid x)>0 \;\;\forall d,x \text{ with } \pi(d\mid x)>0,
+\end{equation}
+and, together with the consistency condition $Y_i=Y_i(D_i)$ stated above, the target quantities are identified. Condition~(\ref{eq:ignorability}) combines conditional ignorability (no unmeasured confounding) with positivity (overlap). For the predictive risk under one-sided censoring, positivity reduces to $\pi_0(1\mid x)>0$ for all $x$. The consistency condition also presupposes no interference between units, which can fail in recommendation and policing, where one unit's decision affects others' outcomes \citep{bai2024intope}. Under~(\ref{eq:ignorability}), three classical estimators of $V(\pi)$ apply \citep{dudik2014doubly}: the \emph{direct method} (DM), which plugs in an outcome model $\hat\mu(x,d)\approx\E[Y\mid X=x,D=d]$; \emph{inverse propensity scoring} (IPS), also called inverse probability weighting (IPW), which goes back to the estimator of \citet{horvitz1952generalization} for sampling with unequal probabilities,
+\begin{equation}\label{eq:ips}
+\hat V_{\mathrm{IPS}}(\pi)=\frac{1}{n}\sum_{i=1}^{n}\frac{\pi(D_i\mid X_i)}{\pi_0(D_i\mid X_i)}\,Y_i ;
+\end{equation}
+where $\pi_0$ is replaced by an estimate $\hat\pi_0$ when the logging propensities are not recorded; and the \emph{doubly robust} (DR) estimator, which corrects the direct method with an importance-weighted residual,
+\begin{equation}\label{eq:dr}
+\hat V_{\mathrm{DR}}(\pi)=\frac{1}{n}\sum_{i=1}^{n}\Big[\sum_{d}\pi(d\mid X_i)\hat\mu(X_i,d)+\frac{\pi(D_i\mid X_i)}{\hat\pi_0(D_i\mid X_i)}\big(Y_i-\hat\mu(X_i,D_i)\big)\Big],
+\end{equation}
+and is consistent if either $\hat\mu$ or $\hat\pi_0$ is correctly specified, provided that positivity holds \citep{robins1994estimation,dudik2014doubly}. The propensity score $\pi_0(d\mid x)$ plays the role assigned to it by \citet{rosenbaum1983central}. For the predictive risk in A1, learning from the selected units under~(\ref{eq:ignorability}) is a case of covariate shift, for which importance weighting is the classical correction \citep{shimodaira2000improving}. Methods that reweight or impute the outcomes of unlabelled units need the same assumption, or a stronger one, for their estimates to be valid for the full population.
+
+Two further qualifications apply to these estimators. First, IPS and DR estimators for partial feedback assume that the outcome of the logged action is always recorded ($R\equiv 1$). When even the chosen action's outcome can be missing, for example because conversions are delayed or a reward is only partially observed, a second observation mechanism $\Prob(R=1\mid X,D)$ must be modelled; under missingness at random given $(X,D)$ the weights become $\pi(D\mid X)/\{\pi_0(D\mid X)\Prob(R=1\mid X,D)\}$, and if this second mechanism is itself MNAR the policy value is not identified without further assumptions \citep{chapelle2014modeling,aminian2022semi,han2025off}. Second, each estimator fails in a characteristic way when its assumptions do not hold: under unmeasured confounding all three are biased, with a sign and magnitude that the data cannot reveal; under weak positivity IPS and DR have large or unbounded variance, and the direct method silently extrapolates; and DR is biased when both the outcome model and the propensity model are misspecified. Double robustness protects against misspecifying one of two models; it does not protect against a violated identifying assumption, so DR does not by itself handle MNAR outcomes or unmeasured confounding. Section~\ref{sec:families} compares these properties across the main estimator families.
+
+Two features distinguish the problems reviewed here from textbook missing-data problems. First, \emph{positivity frequently fails by design}: a deterministic credit policy never approves applicants below a cut-off, so no amount of data identifies their repayment probability without extrapolation \citep{banasik2003sample,ehrhardt2021reject}. Second, \emph{ignorability frequently fails by design}: human decision-makers act on information $U$ that is not recorded, such as an interview, a physical examination or a judge's impression \citep{lakkaraju2017selective,coston2020counterfactual,rambachan2026robust}. If $U$ is also associated with the outcome given $X$, the data are MNAR and point identification is lost. What remains, without further assumptions, is a set of values consistent with the data. Graphical conditions describe when a quantity can nevertheless be recovered from selected data, alone or combined with unbiased external data \citep{bareinboim2014recovering}. For a binary outcome under one-sided censoring with $R=D$, for example, the worst-case bounds of \citet{manski1989anatomy} give
+\begin{equation}\label{eq:manski}
+\Prob(Y=1\mid R=1)\Prob(R=1)\;\le\;\Prob\big(Y(1)=1\big)\;\le\;\Prob(Y=1\mid R=1)\Prob(R=1)+\Prob(R=0),
+\end{equation}
+whose width equals the rejection rate $\Prob(R=0)$, so that they are informative only when the selection rate is high. Much of the methodological variety documented below consists of different ways of replacing assumption~(\ref{eq:ignorability}) with something weaker, stronger or externally verifiable. Section~\ref{sec:framework} organises these alternatives into an explicit framework.
+
+The ignorability and positivity conditions in~(\ref{eq:ignorability}) are not universal descriptions of all five mechanisms. They are sufficient conditions for particular static decision and observation settings in which the realised outcome for the chosen decision is observed. For A3, a separate response or exposure process may require additional assumptions; for A4, the target must be defined in terms of potential outcomes under a specified treatment strategy; and for A5, sequential exchangeability, time-varying support and policy-induced distributional change may need to be considered. The estimators in this section are therefore presented as a shared baseline for the settings in which their conditions apply, not as a blanket identification result for every mechanism.
+
+\subsection{Terminology across communities}
+
+Table~\ref{tab:crosswalk} provides a crosswalk between the vocabularies of the communities covered by this review. It also serves as the vocabulary used to construct the search strategy (Section~\ref{sec:method}).
+
+\begin{table}[!tbp]
+\centering
+\caption{Terminology crosswalk: the same structure described by different research communities}
+\label{tab:crosswalk}
+\small
+\begin{tabularx}{\textwidth}{L{2.6cm} L{3.1cm} L{2.6cm} Y}
+\toprule
+Community & Name of the problem & Decision $D$ / observation $R$ & Typical estimand and representative references \\
+\midrule
+Credit risk & Reject inference; sample selection bias & Approve or reject; repayment observed iff approved & Default probability on all applicants \citep{hand1993reject,banasik2007reject,ehrhardt2021reject} \\
+Algorithmic decision-making & Selective labels; missing outcomes & Release or detain, screen in or out; outcome observed iff released or screened in & Predictive performance; comparison with human decisions \citep{lakkaraju2017selective,kleinberg2017human,coston2020counterfactual} \\
+Recommender systems, IR & MNAR feedback; selection, exposure and position bias & Item exposed; rating or click observed iff exposed and user acts & Unbiased ranking or rating metrics \citep{marlin2009collaborative,schnabel2016recommendations,joachims2017unbiased,chen2023bias} \\
+Interactive ML, advertising & Logged bandit feedback; off-policy evaluation and learning & Action chosen; reward of chosen action only & Policy value $V(\pi)$ \citep{li2011unbiased,dudik2014doubly,swaminathan2015batch} \\
+Clinical prediction & Treatment paradox; treatment-masked outcomes; counterfactual prediction & Treat or not; untreated outcome masked under treatment & Risk under a specified treatment strategy \citep{cheongsee2016prediction,vangeloven2020prediction,dickerman2020counterfactual} \\
+Econometrics & Sample selection; partial identification & Selection into the observed sample & Population parameters, bounds \citep{heckman1979sample,manski1989anatomy,boyes1989econometric} \\
+ML dynamics, fairness & Feedback loops; performative prediction & Deployed model sets the next policy & Stable or optimal deployed models; long-term fairness \citep{ensign2018runaway,perdomo2020performative,liu2018delayed} \\
+\bottomrule
+\end{tabularx}
+\end{table}

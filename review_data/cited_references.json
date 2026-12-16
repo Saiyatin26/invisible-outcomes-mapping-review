@@ -72,6 +72,18 @@
 "status": "verified v8"
 },
 {
+"key": "ai2018unbiasedb",
+"title": "Unbiased Learning to Rank: Theory and Practice",
+"year": 2018,
+"doi": "10.1145/3269206.3274274",
+"url": "",
+"venue": "Proceedings of the 27th ACM International Conference on Information and Knowledge Management",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "database",
+"status": "verified v10"
+},
+{
 "key": "akpinar2021effect",
 "title": "The effect of differential victim crime reporting on predictive policing systems",
 "year": 2021,
@@ -609,6 +621,18 @@
 "meta_source": "crossref",
 "preprint": false,
 "origin": "snowball",
+"status": ""
+},
+{
+"key": "chen2021bias",
+"title": "Bias Issues and Solutions in Recommender System",
+"year": 2021,
+"doi": "10.1145/3460231.3473321",
+"url": "",
+"venue": "Fifteenth ACM Conference on Recommender Systems",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "database",
 "status": ""
 },
 {
@@ -1176,6 +1200,18 @@
 "status": ""
 },
 {
+"key": "fybish2026predictions",
+"title": "When Predictions Shape Reality: A Socio-Technical Synthesis of Performative Predictions in Machine Learning",
+"year": 2026,
+"doi": "10.48550/arxiv.2601.04447",
+"url": "",
+"venue": "arXiv",
+"meta_source": "openalex",
+"preprint": true,
+"origin": "database",
+"status": ""
+},
+{
 "key": "gao2022kuairand",
 "title": "KuaiRand: An Unbiased Sequential Recommendation Dataset with Randomly Exposed Videos",
 "year": 2022,
@@ -1356,6 +1392,18 @@
 "status": ""
 },
 {
+"key": "gupta2024unbiased",
+"title": "Unbiased Learning to Rank: On Recent Advances and Practical Applications",
+"year": 2024,
+"doi": "10.1145/3616855.3636451",
+"url": "",
+"venue": "Proceedings of the 17th ACM International Conference on Web Search and Data Mining",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "database",
+"status": ""
+},
+{
 "key": "hager2024unbiased",
 "title": "Unbiased Learning to Rank Meets Reality: Lessons from Baidu's Large-Scale Search Dataset",
 "year": 2024,
@@ -1509,6 +1557,18 @@
 "meta_source": "crossref",
 "preprint": false,
 "origin": "database",
+"status": ""
+},
+{
+"key": "huang2026causal",
+"title": "Causal Recommendation under Confounder Observability: A Short Survey",
+"year": 2026,
+"doi": "10.66879/jacs.2026.19",
+"url": "",
+"venue": "Journal of Algorithms in Complex Systems",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "forward",
 "status": ""
 },
 {
@@ -1843,6 +1903,18 @@
 "url": "",
 "venue": "Science",
 "meta_source": "crossref",
+"preprint": false,
+"origin": "background",
+"status": ""
+},
+{
+"key": "karlan2016data",
+"title": "Microcredit in Theory and Practice: Using Randomized Credit Scoring for Impact Evaluation [Dataset]",
+"year": 2016,
+"doi": "10.7910/DVN/VOTBOK",
+"url": "",
+"venue": "Harvard Dataverse",
+"meta_source": "datacite",
 "preprint": false,
 "origin": "background",
 "status": ""
@@ -2397,6 +2469,18 @@
 "meta_source": "crossref",
 "preprint": false,
 "origin": "database",
+"status": ""
+},
+{
+"key": "li2025survey",
+"title": "A Survey on Causal Inference‐Driven Data Bias Optimization in Recommendation Systems: Principles, Opportunities and Challenges",
+"year": 2025,
+"doi": "10.1002/widm.70020",
+"url": "",
+"venue": "WIREs Data Mining and Knowledge Discovery",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "forward",
 "status": ""
 },
 {
@@ -3018,6 +3102,18 @@
 "doi": "10.1145/3397271.3401102",
 "url": "",
 "venue": "Proceedings of the 43rd International ACM SIGIR Conference on Research and Development in Information Retrieval",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "database",
+"status": "verified v10"
+},
+{
+"key": "oosterhuis2020unbiased",
+"title": "Unbiased Learning to Rank: Counterfactual and Online Approaches",
+"year": 2020,
+"doi": "10.1145/3366424.3383107",
+"url": "",
+"venue": "Companion Proceedings of the Web Conference 2020",
 "meta_source": "crossref",
 "preprint": false,
 "origin": "database",
@@ -4644,6 +4740,18 @@
 "status": ""
 },
 {
+"key": "xue2026conversion",
+"title": "Conversion rate prediction in online advertising: modeling techniques, performance evaluation and future directions",
+"year": 2026,
+"doi": "10.1016/j.ipm.2025.104450",
+"url": "",
+"venue": "Information Processing & Management",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "forward",
+"status": ""
+},
+{
 "key": "yan2022revisiting",
 "title": "Revisiting Two-tower Models for Unbiased Learning to Rank",
 "year": 2022,
@@ -4881,6 +4989,18 @@
 "meta_source": "openalex",
 "preprint": false,
 "origin": "database",
+"status": ""
+},
+{
+"key": "zhu2023causal",
+"title": "Causal Inference in Recommender Systems: A Survey of Strategies for Bias Mitigation, Explanation, and Generalization",
+"year": 2023,
+"doi": "10.48550/arxiv.2301.00910",
+"url": "",
+"venue": "arXiv",
+"meta_source": "openalex",
+"preprint": true,
+"origin": "forward",
 "status": ""
 },
 {
