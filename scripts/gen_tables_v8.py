@@ -156,7 +156,7 @@ for i, a in enumerate(Bz["rows"]):
     tot = [x + y for x, y in zip(tot, v)]; LL.append(NM[a] + " & " + " & ".join(map(str, v)) + r" \\")
 w("tab_basis.tex", r"""\begin{table}[!tbp]
 \centering
-\caption{How the identifying-assumption codes were obtained, by observation mechanism (all 571 coded studies). B1: ignorability given covariates; B2--B5: the other assumptions of Table~\ref{tab:assumptions}, named as a design or method in the title or abstract. Each row sums to $n$; the last two columns are excluded from the shares in Fig.~\ref{fig:assumptions}}
+\caption{How the identifying-assumption codes were obtained, by observation mechanism (all 681 coded studies). B1: ignorability given covariates; B2--B5: the other assumptions of Table~\ref{tab:assumptions}, named as a design or method in the title or abstract. Each row sums to $n$; the last two columns are excluded from the shares in Fig.~\ref{fig:assumptions}}
 \label{tab:basis}
 \footnotesize
 \begin{tabularx}{\textwidth}{Y r R{1.5cm} R{1.7cm} R{1.7cm} r R{1.7cm} R{1.8cm}}

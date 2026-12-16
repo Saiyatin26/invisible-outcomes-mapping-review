@@ -12,6 +12,42 @@
 "status": ""
 },
 {
+"key": "agarwal2019general",
+"title": "A General Framework for Counterfactual Learning-to-Rank",
+"year": 2019,
+"doi": "10.1145/3331184.3331202",
+"url": "",
+"venue": "Proceedings of the 42nd International ACM SIGIR Conference on Research and Development in Information Retrieval",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "database",
+"status": "verified v10"
+},
+{
+"key": "agarwal2019addressing",
+"title": "Addressing Trust Bias for Unbiased Learning-to-Rank",
+"year": 2019,
+"doi": "10.1145/3308558.3313697",
+"url": "",
+"venue": "The World Wide Web Conference",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "database",
+"status": "verified v10"
+},
+{
+"key": "agarwal2019estimating",
+"title": "Estimating Position Bias without Intrusive Interventions",
+"year": 2019,
+"doi": "10.1145/3289600.3291017",
+"url": "",
+"venue": "Proceedings of the Twelfth ACM International Conference on Web Search and Data Mining",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "database",
+"status": "verified v10"
+},
+{
 "key": "agarwal2023causal",
 "title": "Causal Matrix Completion",
 "year": 2023,
@@ -32,7 +68,7 @@
 "venue": "The 41st International ACM SIGIR Conference on Research & Development in Information Retrieval",
 "meta_source": "crossref",
 "preprint": false,
-"origin": "background",
+"origin": "database",
 "status": "verified v8"
 },
 {
@@ -512,7 +548,7 @@
 "venue": "Proceedings of the 20th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
 "meta_source": "crossref",
 "preprint": false,
-"origin": "snowball",
+"origin": "database",
 "status": ""
 },
 {
@@ -576,6 +612,18 @@
 "status": ""
 },
 {
+"key": "chen2022asymptotically",
+"title": "Asymptotically Unbiased Estimation for Delayed Feedback Modeling via Label Correction",
+"year": 2022,
+"doi": "10.1145/3485447.3511965",
+"url": "",
+"venue": "Proceedings of the ACM Web Conference 2022",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "database",
+"status": "verified v10"
+},
+{
 "key": "chen2023bias",
 "title": "Bias and Debias in Recommender System: A Survey and Future Directions",
 "year": 2023,
@@ -598,6 +646,18 @@
 "preprint": false,
 "origin": "database",
 "status": ""
+},
+{
+"key": "chen2024identifiability",
+"title": "Identifiability Matters: Revealing the Hidden Recoverable Condition in Unbiased Learning to Rank",
+"year": 2024,
+"doi": "10.48550/arxiv.2309.15560",
+"url": "",
+"venue": "arXiv",
+"meta_source": "datacite",
+"preprint": true,
+"origin": "database",
+"status": "verified v10"
 },
 {
 "key": "chen2024performative",
@@ -948,6 +1008,18 @@
 "status": ""
 },
 {
+"key": "dong2026early",
+"title": "When Early Offline Evaluation Rejects Better Conversion Models",
+"year": 2026,
+"doi": "10.48550/arxiv.2612.13650",
+"url": "",
+"venue": "arXiv",
+"meta_source": "datacite",
+"preprint": true,
+"origin": "database",
+"status": "verified v10"
+},
+{
 "key": "douglas2026logging",
 "title": "Logging Policy Design for Off-Policy Evaluation",
 "year": 2026,
@@ -1188,6 +1260,18 @@
 "status": ""
 },
 {
+"key": "gu2021real",
+"title": "Real Negatives Matter: Continuous Training with Real Negatives for Delayed Feedback Modeling",
+"year": 2021,
+"doi": "10.1145/3447548.3467086",
+"url": "",
+"venue": "Proceedings of the 27th ACM SIGKDD Conference on Knowledge Discovery & Data Mining",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "database",
+"status": "verified v10"
+},
+{
 "key": "guerdan2023counterfactual",
 "title": "Counterfactual Prediction Under Outcome Measurement Error",
 "year": 2023,
@@ -1270,6 +1354,30 @@
 "preprint": false,
 "origin": "database",
 "status": ""
+},
+{
+"key": "hager2024unbiased",
+"title": "Unbiased Learning to Rank Meets Reality: Lessons from Baidu's Large-Scale Search Dataset",
+"year": 2024,
+"doi": "10.1145/3626772.3657892",
+"url": "",
+"venue": "Proceedings of the 47th International ACM SIGIR Conference on Research and Development in Information Retrieval",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "database",
+"status": "verified v10"
+},
+{
+"key": "hager2025unidentified",
+"title": "Unidentified and Confounded? Understanding Two-Tower Models for Unbiased Learning to Rank",
+"year": 2025,
+"doi": "10.1145/3731120.3744604",
+"url": "",
+"venue": "Proceedings of the 2025 International ACM SIGIR Conference on Innovative Concepts and Theories in Information Retrieval (ICTIR)",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "database",
+"status": "verified v10"
 },
 {
 "key": "hand1993reject",
@@ -1366,6 +1474,18 @@
 "preprint": false,
 "origin": "database",
 "status": ""
+},
+{
+"key": "hu2019unbiased",
+"title": "Unbiased LambdaMART: An Unbiased Pairwise Learning-to-Rank Algorithm",
+"year": 2019,
+"doi": "10.1145/3308558.3313447",
+"url": "",
+"venue": "The World Wide Web Conference",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "database",
+"status": "verified v10"
 },
 {
 "key": "hu2023inclusive",
@@ -1640,7 +1760,7 @@
 "venue": "Proceedings of the Tenth ACM International Conference on Web Search and Data Mining",
 "meta_source": "crossref",
 "preprint": false,
-"origin": "snowball",
+"origin": "database",
 "status": ""
 },
 {
@@ -2484,6 +2604,18 @@
 "status": ""
 },
 {
+"key": "luo2024unbiased",
+"title": "Unbiased Learning-to-Rank Needs Unconfounded Propensity Estimation",
+"year": 2024,
+"doi": "10.1145/3626772.3657772",
+"url": "",
+"venue": "Proceedings of the 47th International ACM SIGIR Conference on Research and Development in Information Retrieval",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "database",
+"status": "verified v10"
+},
+{
 "key": "lyu2023entire",
 "title": "Entire Space Learning Framework: Unbias Conversion Rate Prediction in Full Stages of Recommender System",
 "year": 2023,
@@ -2868,6 +3000,30 @@
 "status": ""
 },
 {
+"key": "oosterhuis2023doubly",
+"title": "Doubly Robust Estimation for Correcting Position Bias in Click Feedback for Unbiased Learning to Rank",
+"year": 2023,
+"doi": "10.1145/3569453",
+"url": "",
+"venue": "ACM Transactions on Information Systems",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "database",
+"status": ""
+},
+{
+"key": "oosterhuis2020policy",
+"title": "Policy-Aware Unbiased Learning to Rank for Top-k Rankings",
+"year": 2020,
+"doi": "10.1145/3397271.3401102",
+"url": "",
+"venue": "Proceedings of the 43rd International ACM SIGIR Conference on Research and Development in Information Retrieval",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "database",
+"status": "verified v10"
+},
+{
 "key": "ovaisi2020correcting",
 "title": "Correcting for Selection Bias in Learning-to-rank Systems",
 "year": 2020,
@@ -3056,7 +3212,7 @@
 "venue": "arXiv",
 "meta_source": "arxiv",
 "preprint": true,
-"origin": "background",
+"origin": "database",
 "status": "verified v8"
 },
 {
@@ -3984,6 +4140,18 @@
 "status": ""
 },
 {
+"key": "vardasbi2020inverse",
+"title": "When Inverse Propensity Scoring does not Work: Affine Corrections for Unbiased Learning to Rank",
+"year": 2020,
+"doi": "10.1145/3340531.3412031",
+"url": "",
+"venue": "Proceedings of the 29th ACM International Conference on Information & Knowledge Management",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "database",
+"status": "verified v10"
+},
+{
 "key": "verstraeten2005impact",
 "title": "The impact of sample bias on consumer credit scoring performance and profitability",
 "year": 2005,
@@ -4076,7 +4244,7 @@
 "venue": "Proceedings of the Eleventh ACM International Conference on Web Search and Data Mining",
 "meta_source": "crossref",
 "preprint": false,
-"origin": "snowball",
+"origin": "database",
 "status": ""
 },
 {
@@ -4149,6 +4317,18 @@
 "meta_source": "crossref",
 "preprint": false,
 "origin": "snowball",
+"status": ""
+},
+{
+"key": "wang2023unbiased",
+"title": "Unbiased Delayed Feedback Label Correction for Conversion Rate Prediction",
+"year": 2023,
+"doi": "10.1145/3580305.3599536",
+"url": "",
+"venue": "Proceedings of the 29th ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "database",
 "status": ""
 },
 {
@@ -4464,6 +4644,18 @@
 "status": ""
 },
 {
+"key": "yan2022revisiting",
+"title": "Revisiting Two-tower Models for Unbiased Learning to Rank",
+"year": 2022,
+"doi": "10.1145/3477495.3531837",
+"url": "",
+"venue": "Proceedings of the 45th International ACM SIGIR Conference on Research and Development in Information Retrieval",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "database",
+"status": "verified v10"
+},
+{
 "key": "yang2018unbiased",
 "title": "Unbiased offline recommender evaluation for missing-not-at-random implicit feedback",
 "year": 2018,
@@ -4474,6 +4666,18 @@
 "preprint": false,
 "origin": "database",
 "status": ""
+},
+{
+"key": "yang2021capturing",
+"title": "Capturing Delayed Feedback in Conversion Rate Prediction via Elapsed-Time Sampling",
+"year": 2021,
+"doi": "10.1609/aaai.v35i5.16587",
+"url": "",
+"venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "database",
+"status": "verified v10"
 },
 {
 "key": "yang2022adaptive",
@@ -4522,6 +4726,18 @@
 "preprint": false,
 "origin": "database",
 "status": ""
+},
+{
+"key": "yasui2020feedback",
+"title": "A Feedback Shift Correction in Predicting Conversion Rates under Delayed Feedback",
+"year": 2020,
+"doi": "10.1145/3366423.3380032",
+"url": "",
+"venue": "Proceedings of the Web Conference 2020",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "database",
+"status": "verified v10"
 },
 {
 "key": "yi2025adaptive",
@@ -4678,5 +4894,17 @@
 "preprint": false,
 "origin": "database",
 "status": ""
+},
+{
+"key": "zou2022large",
+"title": "A Large Scale Search Dataset for Unbiased Learning to Rank",
+"year": 2022,
+"doi": "10.52202/068431-0083",
+"url": "",
+"venue": "Advances in Neural Information Processing Systems 35",
+"meta_source": "crossref",
+"preprint": false,
+"origin": "database",
+"status": "verified v10"
 }
 ]

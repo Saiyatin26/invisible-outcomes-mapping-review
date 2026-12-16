@@ -52964,5 +52964,2589 @@
 "language": "en",
 "new_in_v2": true,
 "has_abstract": true
+},
+{
+"sid": 2628,
+"id": "https://openalex.org/W2507134384",
+"doi": "https://doi.org/10.1145/3018661.3018699",
+"title": "Unbiased Learning-to-Rank with Biased Feedback",
+"year": 2017,
+"type": "conference-paper",
+"venue": "ACM International Conference on Web Search and Data Mining (WSDM)",
+"authors": "Thorsten Joachims; Adith Swaminathan; Tobias Schnabel",
+"cited_by": 746,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2629,
+"id": "https://openalex.org/W2769473018",
+"doi": "https://doi.org/10.1145/3159652.3159732",
+"title": "Position Bias Estimation for Unbiased Learning to Rank in Personal Search",
+"year": 2018,
+"type": "conference-paper",
+"venue": "ACM International Conference on Web Search and Data Mining (WSDM)",
+"authors": "Xuanhui Wang; Nadav Golbandi; Michael Bendersky; Donald Metzler; Marc Najork",
+"cited_by": 352,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2630,
+"id": "https://openalex.org/W2797400361",
+"doi": "https://doi.org/10.1145/3209978.3209986",
+"title": "Unbiased Learning to Rank with Unbiased Propensity Estimation",
+"year": 2018,
+"type": "conference-paper",
+"venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+"authors": "Qingyao Ai; Keping Bi; Cheng Luo; Jiafeng Guo; W. Bruce Croft",
+"cited_by": 290,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2631,
+"id": "https://openalex.org/W2021866613",
+"doi": "https://doi.org/10.1145/2623330.2623634",
+"title": "Modeling delayed feedback in display advertising",
+"year": 2014,
+"type": "conference-paper",
+"venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+"authors": "Olivier Chapelle",
+"cited_by": 254,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Delayed feedback"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2632,
+"id": "https://openalex.org/W2905569957",
+"doi": "https://doi.org/10.1145/3289600.3291017",
+"title": "Estimating Position Bias without Intrusive Interventions",
+"year": 2019,
+"type": "conference-paper",
+"venue": "ACM International Conference on Web Search and Data Mining (WSDM)",
+"authors": "Aman Agarwal; Ivan Zaitsev; Xuanhui Wang; Cheng Li; Marc Najork; Thorsten Joachims",
+"cited_by": 184,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:CLTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2633,
+"id": "https://openalex.org/W3187615801",
+"doi": "https://doi.org/10.1145/3447548.3467071",
+"title": "Modeling the Sequential Dependence among Audience Multi-step Conversions with Multi-task Learning in Targeted Display Advertising",
+"year": 2021,
+"type": "conference-paper",
+"venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+"authors": "Dongbo Xi; Zhen Chen; Peng Yan; Yinger Zhang; Yongchun Zhu; Fuzhen Zhuang; Yu Chen",
+"cited_by": 162,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Delayed feedback"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2634,
+"id": "https://openalex.org/W2955421345",
+"doi": "https://doi.org/10.1145/3331184.3331202",
+"title": "A General Framework for Counterfactual Learning-to-Rank",
+"year": 2019,
+"type": "conference-paper",
+"venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+"authors": "Aman Agarwal; Kenta Takatsu; Ivan Zaitsev; Thorsten Joachims",
+"cited_by": 152,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:CLTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2635,
+"id": "https://openalex.org/W2912255075",
+"doi": "https://doi.org/10.1145/3308558.3313447",
+"title": "Unbiased LambdaMART: An Unbiased Pairwise Learning-to-Rank Algorithm",
+"year": 2019,
+"type": "conference-paper",
+"venue": "International World Wide Web Conference (WWW)",
+"authors": "Ziniu Hu; Yang Wang; Qu Peng; Hang Li",
+"cited_by": 119,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2636,
+"id": "https://openalex.org/W2911802745",
+"doi": "https://doi.org/10.1145/3308558.3313697",
+"title": "Addressing Trust Bias for Unbiased Learning-to-Rank",
+"year": 2019,
+"type": "conference-paper",
+"venue": "International World Wide Web Conference (WWW)",
+"authors": "Aman Agarwal; Xuanhui Wang; Cheng Li; Michael Bendersky; Marc Najork",
+"cited_by": 116,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2637,
+"id": "https://openalex.org/W3028135017",
+"doi": "https://doi.org/10.1145/3397271.3401102",
+"title": "Policy-Aware Unbiased Learning to Rank for Top-k Rankings",
+"year": 2020,
+"type": "conference-paper",
+"venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+"authors": "Harrie Oosterhuis; Maarten de Rijke",
+"cited_by": 90,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR",
+"S:CLTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2638,
+"id": "https://openalex.org/W4288079518",
+"doi": "https://doi.org/10.1145/3340531.3412031",
+"title": "When Inverse Propensity Scoring does not Work: Affine Corrections for Unbiased Learning to Rank",
+"year": 2020,
+"type": "conference-paper",
+"venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+"authors": "Ali Vardasbi; Harrie Oosterhuis; Maarten de Rijke",
+"cited_by": 83,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR",
+"S:CLTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2639,
+"id": "https://openalex.org/W3112511105",
+"doi": "https://doi.org/10.1145/3437963.3441794",
+"title": "Unifying Online and Counterfactual Learning to Rank: A Novel Counterfactual Estimator that Effectively Utilizes Online Interventions",
+"year": 2021,
+"type": "conference-paper",
+"venue": "ACM International Conference on Web Search and Data Mining (WSDM)",
+"authors": "Harrie Oosterhuis; Maarten de Rijke",
+"cited_by": 81,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:CLTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2640,
+"id": "https://openalex.org/W3130740428",
+"doi": "https://doi.org/10.1145/3439861",
+"title": "Unbiased Learning to Rank: Online or Offline?",
+"year": 2021,
+"type": "article",
+"venue": "ACM Transactions on Information Systems",
+"authors": "Qingyao Ai; Tao Yang; Huazheng Wang; Jiaxin Mao",
+"cited_by": 78,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2641,
+"id": "https://openalex.org/W2899259597",
+"doi": "https://doi.org/10.1145/3331184.3331238",
+"title": "Intervention Harvesting for Context-Dependent Examination-Bias Estimation",
+"year": 2019,
+"type": "conference-paper",
+"venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+"authors": "Zhichong Fang; Aman Agarwal; Thorsten Joachims",
+"cited_by": 77,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2642,
+"id": "https://openalex.org/W2785978487",
+"doi": "https://doi.org/10.48550/arxiv.1802.00255",
+"title": "A Nonparametric Delayed Feedback Model for Conversion Rate Prediction",
+"year": 2018,
+"type": "preprint",
+"venue": "arXiv",
+"authors": "Yuya Yoshikawa; Yusaku Imai",
+"cited_by": 62,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Delayed feedback"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2643,
+"id": "https://openalex.org/W2947404296",
+"doi": "https://doi.org/10.1145/3292500.3330676",
+"title": "Combining Decision Trees and Neural Networks for Learning-to-Rank in Personal Search",
+"year": 2019,
+"type": "conference-paper",
+"venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+"authors": "Pan Li; Zhen Qin; Xuanhui Wang; Donald Metzler",
+"cited_by": 61,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2644,
+"id": "https://openalex.org/W2768307941",
+"doi": "https://doi.org/10.1145/3124749.3124750",
+"title": "A Practical Framework of Conversion Rate Prediction for Online Display Advertising",
+"year": 2017,
+"type": "conference-paper",
+"venue": "",
+"authors": "Quan Lu; Shengjun Pan; Liang “Lucas” Wang; Junwei Pan; Fengdan Wan; Hongxia Yang",
+"cited_by": 58,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Delayed feedback"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2645,
+"id": "https://openalex.org/W4307539157",
+"doi": "https://doi.org/10.1145/3569453",
+"title": "Doubly Robust Estimation for Correcting Position Bias in Click Feedback for Unbiased Learning to Rank",
+"year": 2023,
+"type": "article",
+"venue": "ACM Transactions on Information Systems",
+"authors": "Harrie Oosterhuis",
+"cited_by": 56,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2646,
+"id": "https://openalex.org/W3110889227",
+"doi": "https://doi.org/10.1609/aaai.v35i5.16587",
+"title": "Capturing Delayed Feedback in Conversion Rate Prediction via Elapsed-Time Sampling",
+"year": 2021,
+"type": "conference-paper",
+"venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+"authors": "Jia‐Qi Yang; Xiang Li; Shuguang Han; Tao Zhuang; De‐Chuan Zhan; Xiaoyi Zeng; Bin Tong",
+"cited_by": 56,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Delayed feedback"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2647,
+"id": "https://openalex.org/W3026200234",
+"doi": "https://doi.org/10.1145/3397271.3401299",
+"title": "Cascade Model-based Propensity Estimation for Counterfactual Learning to Rank",
+"year": 2020,
+"type": "conference-paper",
+"venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+"authors": "Ali Vardasbi; Maarten de Rijke; Ilya Markov",
+"cited_by": 50,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:CLTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2648,
+"id": "https://openalex.org/W3004726539",
+"doi": "https://doi.org/10.1145/3366423.3380032",
+"title": "A Feedback Shift Correction in Predicting Conversion Rates under Delayed Feedback",
+"year": 2020,
+"type": "conference-paper",
+"venue": "International World Wide Web Conference (WWW)",
+"authors": "Shota Yasui; Gota Morishita; Fujita Komei; Masashi Shibata",
+"cited_by": 50,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Delayed feedback"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2649,
+"id": "https://openalex.org/W3080913646",
+"doi": "https://doi.org/10.1145/3394486.3403336",
+"title": "Debiasing Grid-based Product Search in E-commerce",
+"year": 2020,
+"type": "conference-paper",
+"venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+"authors": "Ruocheng Guo; Xiaoting Zhao; Adam Henderson; Liangjie Hong; Huan Liu",
+"cited_by": 49,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2650,
+"id": "https://openalex.org/W3167758559",
+"doi": "https://doi.org/10.1145/3447548.3467086",
+"title": "Real Negatives Matter: Continuous Training with Real Negatives for Delayed Feedback Modeling",
+"year": 2021,
+"type": "conference-paper",
+"venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+"authors": "Siyu Gu; Xiang-Rong Sheng; Ying Fan; Guorui Zhou; Xiaoqiang Zhu",
+"cited_by": 48,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Delayed feedback"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2651,
+"id": "https://openalex.org/W3115487106",
+"doi": "https://doi.org/10.1145/3437963.3441751",
+"title": "Unbiased Learning to Rank in Feeds Recommendation",
+"year": 2021,
+"type": "conference-paper",
+"venue": "ACM International Conference on Web Search and Data Mining (WSDM)",
+"authors": "Xinwei Wu; Hechang Chen; Jiashu Zhao; Li He; Dawei Yin; Yi Chang",
+"cited_by": 45,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2652,
+"id": "https://openalex.org/W4224308256",
+"doi": "https://doi.org/10.1145/3485447.3511965",
+"title": "Asymptotically Unbiased Estimation for Delayed Feedback Modeling via Label Correction",
+"year": 2022,
+"type": "conference-paper",
+"venue": "International World Wide Web Conference (WWW)",
+"authors": "Yu Chen; Jiaqi Jin; Hui Zhao; Pengjie Wang; Guojun Liu; Jian Xu; Bo Zheng",
+"cited_by": 44,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Delayed feedback"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2653,
+"id": "https://openalex.org/W2897785891",
+"doi": "https://doi.org/10.1145/3269206.3274274",
+"title": "Unbiased Learning to Rank: Theory and Practice",
+"year": 2018,
+"type": "conference-paper",
+"venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+"authors": "Qingyao Ai; Jiaxin Mao; Yiqun Liu; W. Bruce Croft",
+"cited_by": 42,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2654,
+"id": "https://openalex.org/W7133209813",
+"doi": "https://doi.org/10.52202/068431-0083",
+"title": "A Large Scale Search Dataset for Unbiased Learning to Rank",
+"year": 2022,
+"type": "conference-paper",
+"venue": "neural information processing systems",
+"authors": "Lixin Zou; Haitao Mao; Xiaokai Chu; Jiliang Tang; Wenwen Ye; Shuaiqiang Wang; Dawei Yin",
+"cited_by": 42,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2655,
+"id": "https://openalex.org/W3034260007",
+"doi": "https://doi.org/10.24963/ijcai.2020/487",
+"title": "An Attention-based Model for Conversion Rate Prediction with Delayed Feedback via Post-click Calibration",
+"year": 2020,
+"type": "conference-paper",
+"venue": "International Joint Conference on Artificial Intelligence",
+"authors": "Yumin Su; Liang Zhang; Quanyu Dai; Bo Zhang; Jinyao Yan; Dan Wang; Yongjun Bao; Sulong Xu; Yang He; Weipeng Yan",
+"cited_by": 36,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Delayed feedback"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2656,
+"id": "https://openalex.org/W3115087172",
+"doi": "https://doi.org/10.1145/3437963.3441798",
+"title": "Non-Clicks Mean Irrelevant? Propensity Ratio Scoring As a Correction",
+"year": 2021,
+"type": "conference-paper",
+"venue": "ACM International Conference on Web Search and Data Mining (WSDM)",
+"authors": "Nan Wang; Zhen Qin; Xuanhui Wang; Hongning Wang",
+"cited_by": 35,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2657,
+"id": "https://openalex.org/W4284672561",
+"doi": "https://doi.org/10.1145/3477495.3531837",
+"title": "Revisiting Two-tower Models for Unbiased Learning to Rank",
+"year": 2022,
+"type": "conference-paper",
+"venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+"authors": "Le Wei Yan; Zhen Qin; Honglei Zhuang; Xuanhui Wang; Michael Bendersky; Marc Najork",
+"cited_by": 34,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2658,
+"id": "https://openalex.org/W4393968591",
+"doi": "https://doi.org/10.1145/3626772.3657892",
+"title": "Unbiased Learning to Rank Meets Reality: Lessons from Baidu's Large-Scale Search Dataset",
+"year": 2024,
+"type": "conference-paper",
+"venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+"authors": "Philipp Hager; Romain Deffayet; Jean-Michel Renders; Onno R. Zoeter; Maarten de Rijke",
+"cited_by": 33,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2659,
+"id": "https://openalex.org/W4385562516",
+"doi": "https://doi.org/10.1145/3580305.3599914",
+"title": "Towards Disentangling Relevance and Bias in Unbiased Learning to Rank",
+"year": 2023,
+"type": "conference-paper",
+"venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+"authors": "Yunan Zhang; Le Wei Yan; Zhen Qin; Honglei Zhuang; Jiaming Shen; Xuanhui Wang; Michael Bendersky; Marc Najork",
+"cited_by": 31,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2660,
+"id": "https://openalex.org/W3155345376",
+"doi": "https://doi.org/10.1145/3404835.3462901",
+"title": "Adapting Interactional Observation Embedding for Counterfactual Learning to Rank",
+"year": 2021,
+"type": "conference-paper",
+"venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+"authors": "Mouxiang Chen; Chenghao Liu; Jianling Sun; Steven C. H. Hoi",
+"cited_by": 30,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:CLTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2661,
+"id": "https://openalex.org/W3106911951",
+"doi": "https://doi.org/10.48550/arxiv.2011.11826",
+"title": "Delayed Feedback Modeling for the Entire Space Conversion Rate Prediction",
+"year": 2020,
+"type": "preprint",
+"venue": "arXiv",
+"authors": "Yanshi Wang; Jie Zhang; Qing Da; Anxiang Zeng",
+"cited_by": 30,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Delayed feedback"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2662,
+"id": "https://openalex.org/W4367860606",
+"doi": "https://doi.org/10.1145/3539618.3591760",
+"title": "Safe Deployment for Counterfactual Learning to Rank with Exposure-Based Risk Minimization",
+"year": 2023,
+"type": "conference-paper",
+"venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+"authors": "Shashank Gupta; Harrie Oosterhuis; Maarten de Rijke",
+"cited_by": 29,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:CLTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2663,
+"id": "https://openalex.org/W2985671795",
+"doi": "https://doi.org/10.1145/3357384.3358131",
+"title": "Correcting for Recency Bias in Job Recommendation",
+"year": 2019,
+"type": "conference-paper",
+"venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+"authors": "Ruey-Cheng Chen; Qingyao Ai; Gaya K. Jayasinghe; W. Bruce Croft",
+"cited_by": 28,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2664,
+"id": "https://openalex.org/W4392384534",
+"doi": "https://doi.org/10.1145/3616855.3636451",
+"title": "Unbiased Learning to Rank: On Recent Advances and Practical Applications",
+"year": 2024,
+"type": "conference-paper",
+"venue": "ACM International Conference on Web Search and Data Mining (WSDM)",
+"authors": "Shashank Gupta; Philipp Hager; Jin Huang; Ali Vardasbi; Harrie Oosterhuis",
+"cited_by": 27,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2665,
+"id": "https://openalex.org/W4385261955",
+"doi": "https://doi.org/10.1145/3580305.3599536",
+"title": "Unbiased Delayed Feedback Label Correction for Conversion Rate Prediction",
+"year": 2023,
+"type": "conference-paper",
+"venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+"authors": "Yifan Wang; Peijie Sun; Min Zhang; Qinglin Jia; Jingjie Li; Shaoping Ma",
+"cited_by": 26,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Delayed feedback"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2666,
+"id": "https://openalex.org/W2958135906",
+"doi": "https://doi.org/10.1145/3366424.3383107",
+"title": "Unbiased Learning to Rank: Counterfactual and Online Approaches",
+"year": 2020,
+"type": "conference-paper",
+"venue": "International World Wide Web Conference (WWW)",
+"authors": "Harrie Oosterhuis; Rolf Jagerman; Maarten de Rijke",
+"cited_by": 23,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR",
+"S:CLTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2667,
+"id": "https://openalex.org/W4321485563",
+"doi": "https://doi.org/10.1145/3539597.3570395",
+"title": "Model-based Unbiased Learning to Rank",
+"year": 2023,
+"type": "conference-paper",
+"venue": "ACM International Conference on Web Search and Data Mining (WSDM)",
+"authors": "Dan Luo; Lixin Zou; Qingyao Ai; Zhiyu Chen; Dawei Yin; Brian D. Davison",
+"cited_by": 22,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2668,
+"id": "https://openalex.org/W3126910119",
+"doi": "https://doi.org/10.1145/3442381.3450018",
+"title": "Robust Generalization and Safe Query-Specializationin Counterfactual Learning to Rank",
+"year": 2021,
+"type": "conference-paper",
+"venue": "International World Wide Web Conference (WWW)",
+"authors": "Harrie Oosterhuis; Maarten de Rijke",
+"cited_by": 22,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:CLTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2669,
+"id": "https://openalex.org/W3035466949",
+"doi": "https://doi.org/10.1145/3397271.3401282",
+"title": "Dual Learning Algorithm for Delayed Conversions",
+"year": 2020,
+"type": "conference-paper",
+"venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+"authors": "Yuta Saito; Gota Morisihta; Shota Yasui",
+"cited_by": 22,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Delayed feedback"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2670,
+"id": "https://openalex.org/W3210297745",
+"doi": "https://doi.org/10.1145/3459637.3482020",
+"title": "ULTRA: An Unbiased Learning To Rank Algorithm Toolbox",
+"year": 2021,
+"type": "conference-paper",
+"venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+"authors": "Anh Tu Tran; Tao Yang; Qingyao Ai",
+"cited_by": 20,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2671,
+"id": "https://openalex.org/W3153549356",
+"doi": "https://doi.org/10.1145/3404835.3463045",
+"title": "Follow the Prophet: Accurate Online Conversion Rate Prediction in the Face of Delayed Feedback",
+"year": 2021,
+"type": "conference-paper",
+"venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+"authors": "Haoming Li; Feiyang Pan; Xiang Ao; Yang Zhao; Min Lu; Junwei Pan; Dapeng Liu; Lei Xiao; Qing He",
+"cited_by": 20,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Delayed feedback"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2672,
+"id": "https://openalex.org/W7133199656",
+"doi": "https://doi.org/10.52202/068431-1899",
+"title": "Generalized Delayed Feedback Model with Post-Click Information in Recommender Systems",
+"year": 2022,
+"type": "conference-paper",
+"venue": "neural information processing systems",
+"authors": "Jiaqi Yang; De-Chuan Zhan",
+"cited_by": 20,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Delayed feedback"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2673,
+"id": "https://openalex.org/W3194610749",
+"doi": "https://doi.org/10.1145/3459637.3482275",
+"title": "Mixture-Based Correction for Position and Trust Bias in Counterfactual Learning to Rank",
+"year": 2021,
+"type": "conference-paper",
+"venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+"authors": "Ali Vardasbi; Maarten de Rijke; Ilya Markov",
+"cited_by": 19,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:CLTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2674,
+"id": "https://openalex.org/W2978789038",
+"doi": "https://doi.org/10.1007/978-3-030-32686-9_4",
+"title": "Position Bias Estimation for Unbiased Learning-to-Rank in eCommerce Search",
+"year": 2019,
+"type": "conference-paper",
+"venue": "Lecture notes in computer science",
+"authors": "Grigor Aslanyan; Utkarsh Porwal",
+"cited_by": 18,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": false
+},
+{
+"sid": 2675,
+"id": "https://openalex.org/W4367292839",
+"doi": "https://doi.org/10.48550/arxiv.2304.12650",
+"title": "THUIR at WSDM Cup 2023 Task 1: Unbiased Learning to Rank",
+"year": 2023,
+"type": "preprint",
+"venue": "arXiv",
+"authors": "Jia Chen; Haitao Li; Weihang Su; Qingyao Ai; Yiqun Liu",
+"cited_by": 18,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2676,
+"id": "https://openalex.org/W4387846179",
+"doi": "https://doi.org/10.1145/3583780.3614856",
+"title": "Dually Enhanced Delayed Feedback Modeling for Streaming Conversion Rate Prediction",
+"year": 2023,
+"type": "conference-paper",
+"venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+"authors": "Sunhao Dai; Yuqi Zhou; Jun Xu; Ji-Rong Wen",
+"cited_by": 18,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Delayed feedback"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2677,
+"id": "https://openalex.org/W4400524681",
+"doi": "https://doi.org/10.1145/3626772.3657772",
+"title": "Unbiased Learning-to-Rank Needs Unconfounded Propensity Estimation",
+"year": 2024,
+"type": "conference-paper",
+"venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+"authors": "Dan Luo; Lixin Zou; Qingyao Ai; Zhiyu Chen; Chenliang Li; Dawei Yin; Brian D. Davison",
+"cited_by": 14,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2678,
+"id": "https://openalex.org/W4367701268",
+"doi": "https://doi.org/10.1145/3539618.3591745",
+"title": "On the Impact of Outlier Bias on User Clicks",
+"year": 2023,
+"type": "conference-paper",
+"venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+"authors": "Fatemeh Sarvi; Ali Vardasbi; Mohammad Aliannejadi; Sebastian Schelter; Maarten de Rijke",
+"cited_by": 14,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR",
+"S:CLTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2679,
+"id": "https://openalex.org/W4401202336",
+"doi": "https://doi.org/10.1145/3627673.3679531",
+"title": "Practical and Robust Safety Guarantees for Advanced Counterfactual Learning to Rank",
+"year": 2024,
+"type": "conference-paper",
+"venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+"authors": "Shashank Gupta; Harrie Oosterhuis; Maarten de Rijke",
+"cited_by": 14,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:CLTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2680,
+"id": "https://openalex.org/W4306316890",
+"doi": "https://doi.org/10.1145/3511808.3557483",
+"title": "Unbiased Learning to Rank with Biased Continuous Feedback",
+"year": 2022,
+"type": "conference-paper",
+"venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+"authors": "Yi Ren; Hongyan Tang; Siwen Zhu",
+"cited_by": 13,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2681,
+"id": "https://openalex.org/W4372280083",
+"doi": "https://doi.org/10.1145/3539618.3594247",
+"title": "Recent Advances in the Foundations and Applications of Unbiased Learning to Rank",
+"year": 2023,
+"type": "conference-paper",
+"venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+"authors": "Shashank Gupta; Philipp Hager; Jin Huang; Ali Vardasbi; Harrie Oosterhuis",
+"cited_by": 13,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2682,
+"id": "https://openalex.org/W4394569847",
+"doi": "https://doi.org/10.1145/3656481",
+"title": "SARDINE: Simulator for Automated Recommendation in Dynamic and Interactive Environments",
+"year": 2024,
+"type": "article",
+"venue": "ACM Transactions on Recommender Systems",
+"authors": "Romain Deffayet; Thibaut Thonet; Dongyoon Hwang; Vassilissa Lehoux‐Lebacque; Jean-Michel Renders; Maarten de Rijke",
+"cited_by": 13,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:CLTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2683,
+"id": "https://openalex.org/W3028556448",
+"doi": "https://doi.org/10.1145/3397271.3401069",
+"title": "Accelerated Convergence for Counterfactual Learning to Rank",
+"year": 2020,
+"type": "conference-paper",
+"venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+"authors": "Rolf Jagerman; Maarten de Rijke",
+"cited_by": 12,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:CLTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2684,
+"id": "https://openalex.org/W4366559947",
+"doi": "https://doi.org/10.1145/3539618.3591639",
+"title": "An Offline Metric for the Debiasedness of Click Models",
+"year": 2023,
+"type": "conference-paper",
+"venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+"authors": "Romain Deffayet; Philipp Hager; Jean-Michel Renders; Maarten de Rijke",
+"cited_by": 12,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:CLTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2685,
+"id": "https://openalex.org/W4306317215",
+"doi": "https://doi.org/10.1145/3511808.3557557",
+"title": "Calibrated Conversion Rate Prediction via Knowledge Distillation under Delayed Feedback in Online Advertising",
+"year": 2022,
+"type": "conference-paper",
+"venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+"authors": "Yuyao Guo; Haoming Li; Xiang Ao; Min Lu; Dapeng Liu; Lei Xiao; Jie Jiang; Qing He",
+"cited_by": 12,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Delayed feedback"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2686,
+"id": "https://openalex.org/W4281879013",
+"doi": "https://doi.org/10.48550/arxiv.2205.12406",
+"title": "Multi-Head Online Learning for Delayed Feedback Modeling",
+"year": 2022,
+"type": "preprint",
+"venue": "arXiv",
+"authors": "Hui Gao; Yang Yihan",
+"cited_by": 12,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Delayed feedback"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2687,
+"id": "https://openalex.org/W4290878292",
+"doi": "https://doi.org/10.1145/3534678.3539468",
+"title": "Scalar is Not Enough: Vectorization-based Unbiased Learning to Rank",
+"year": 2022,
+"type": "conference-paper",
+"venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+"authors": "Mouxiang Chen; Chenghao Liu; Zemin Liu; Jianling Sun",
+"cited_by": 11,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2688,
+"id": "https://openalex.org/W4299296448",
+"doi": "https://doi.org/10.1145/3487553.3524217",
+"title": "A Multi-Task Learning Approach for Delayed Feedback Modeling",
+"year": 2022,
+"type": "conference-paper",
+"venue": "International World Wide Web Conference (WWW)",
+"authors": "Zhigang Huangfu; Gong-Duo Zhang; Zhengwei Wu; Qintong Wu; Zhiqiang Zhang; Lihong Gu; Jun Zhou; Jinjie Gu",
+"cited_by": 11,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Delayed feedback"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2689,
+"id": "https://openalex.org/W4396723302",
+"doi": "https://doi.org/10.1145/3589334.3645474",
+"title": "Whole Page Unbiased Learning to Rank",
+"year": 2024,
+"type": "conference-paper",
+"venue": "International World Wide Web Conference (WWW)",
+"authors": "Haitao Mao; Lixin Zou; Yujia Zheng; Jiliang Tang; Xiaokai Chu; Jiashu Zhao; Qian Wang; Dawei Yin",
+"cited_by": 10,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2690,
+"id": "https://openalex.org/W4224943401",
+"doi": "https://doi.org/10.1145/3477495.3531958",
+"title": "Counterfactual Learning To Rank for Utility-Maximizing Query Autocompletion",
+"year": 2022,
+"type": "conference-paper",
+"venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+"authors": "Adam Block; Rahul Kidambi; Daniel N. Hill; Thorsten Joachims; Inderjit S. Dhillon",
+"cited_by": 10,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:CLTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2691,
+"id": "https://openalex.org/W4384625621",
+"doi": "https://doi.org/10.1145/3539618.3591747",
+"title": "Online Conversion Rate Prediction via Neural Satellite Networks in Delayed Feedback Advertising",
+"year": 2023,
+"type": "conference-paper",
+"venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+"authors": "Qiming Liu; Haoming Li; Xiang Ao; Yuyao Guo; Zhihong Dong; Ruobing Zhang; Qiong Chen; Jianfeng Tong; Qing He",
+"cited_by": 10,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Delayed feedback"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2692,
+"id": "https://openalex.org/W3006786016",
+"doi": "https://doi.org/10.48550/arxiv.2002.12528",
+"title": "Handling Position Bias for Unbiased Learning to Rank in Hotels Search",
+"year": 2020,
+"type": "preprint",
+"venue": "arXiv",
+"authors": "Li, Yinxiao",
+"cited_by": 9,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2693,
+"id": "https://openalex.org/W2806205339",
+"doi": "https://doi.org/10.48550/arxiv.1806.03555",
+"title": "Consistent Position Bias Estimation without Online Interventions for Learning-to-Rank",
+"year": 2018,
+"type": "preprint",
+"venue": "arXiv",
+"authors": "Aman Agarwal; Ivan Zaitsev; Thorsten Joachims",
+"cited_by": 9,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:CLTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2694,
+"id": "https://openalex.org/W3156096500",
+"doi": "https://doi.org/10.1145/3404835.3462937",
+"title": "How do Online Learning to Rank Methods Adapt to Changes of Intent?",
+"year": 2021,
+"type": "conference-paper",
+"venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+"authors": "Shengyao Zhuang; Guido Zuccon",
+"cited_by": 9,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:CLTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2695,
+"id": "https://openalex.org/W4412673554",
+"doi": "https://doi.org/10.1145/3731120.3744604",
+"title": "Unidentified and Confounded? Understanding Two-Tower Models for Unbiased Learning to Rank",
+"year": 2025,
+"type": "conference-paper",
+"venue": "ACM SIGIR International Conference on Theory of Information Retrieval (ICTIR)",
+"authors": "Philipp Hager; Onno R. Zoeter; Maarten de Rijke",
+"cited_by": 8,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2696,
+"id": "https://openalex.org/W4393148161",
+"doi": "https://doi.org/10.1609/aaai.v38i8.28726",
+"title": "Online Conversion Rate Prediction via Multi-Interval Screening and Synthesizing under Delayed Feedback",
+"year": 2024,
+"type": "conference-paper",
+"venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+"authors": "Qiming Liu; Xiang Ao; Yuyao Guo; Qing He",
+"cited_by": 8,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Delayed feedback"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2697,
+"id": "https://openalex.org/W3072481648",
+"doi": "https://doi.org/10.1145/3340531.3412128",
+"title": "Analysis of Multivariate Scoring Functions for Automatic Unbiased Learning to Rank",
+"year": 2020,
+"type": "conference-paper",
+"venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+"authors": "Tao Yang; Shikai Fang; Shibo Li; Yulan Wang; Qingyao Ai",
+"cited_by": 7,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2698,
+"id": "https://openalex.org/W4412673518",
+"doi": "https://doi.org/10.1145/3731120.3744583",
+"title": "Towards Two-Stage Counterfactual Learning to Rank",
+"year": 2025,
+"type": "conference-paper",
+"venue": "ACM SIGIR International Conference on Theory of Information Retrieval (ICTIR)",
+"authors": "Shashank Gupta; Yiming Liao; Maarten de Rijke",
+"cited_by": 7,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:CLTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2699,
+"id": "https://openalex.org/W4387847064",
+"doi": "https://doi.org/10.1145/3583780.3615161",
+"title": "Leveraging Post-Click User Behaviors for Calibrated Conversion Rate Prediction Under Delayed Feedback in Online Advertising",
+"year": 2023,
+"type": "conference-paper",
+"venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+"authors": "Yuyao Guo; Xiang Ao; Qiming Liu; Qing He",
+"cited_by": 7,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Delayed feedback"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2700,
+"id": "https://openalex.org/W4388093165",
+"doi": "https://doi.org/10.48550/arxiv.2310.19064",
+"title": "Apple Tasting: Combinatorial Dimensions and Minimax Rates",
+"year": 2024,
+"type": "conference-paper",
+"venue": "Conference on Learning Theory",
+"authors": "Vinod Raman; Unique Subedi; Ananth Raman; Ambuj Tewari",
+"cited_by": 7,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Apple tasting"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2701,
+"id": "https://openalex.org/W3163042679",
+"doi": "https://doi.org/10.48550/arxiv.2105.04761",
+"title": "Federated Unbiased Learning to Rank",
+"year": 2021,
+"type": "preprint",
+"venue": "arXiv",
+"authors": "Chang Li; Hua Jiang Ouyang",
+"cited_by": 6,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2702,
+"id": "https://openalex.org/W4396735732",
+"doi": "https://doi.org/10.1145/3589334.3645356",
+"title": "InfoRank: Unbiased Learning-to-Rank via Conditional Mutual Information Minimization",
+"year": 2024,
+"type": "conference-paper",
+"venue": "International World Wide Web Conference (WWW)",
+"authors": "Jiarui Jin; Zexue He; Mengyue Yang; Weinan Zhang; Yong Hai Yu; Yi-Xiang Wang; Julian McAuley",
+"cited_by": 6,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2703,
+"id": "https://openalex.org/W7133202396",
+"doi": "https://doi.org/10.52202/068431-2420",
+"title": "LBD: Decouple Relevance and Observation for Individual-Level Unbiased Learning to Rank",
+"year": 2022,
+"type": "conference-paper",
+"venue": "neural information processing systems",
+"authors": "Mouxiang Chen; Chenghao Liu; Zemin Liu; Jianling Sun",
+"cited_by": 6,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2704,
+"id": "https://openalex.org/W4327644052",
+"doi": "https://doi.org/10.1007/978-3-031-28244-7_26",
+"title": "Contrasting Neural Click Models and Pointwise IPS Rankers",
+"year": 2023,
+"type": "conference-paper",
+"venue": "Lecture notes in computer science",
+"authors": "Philipp Hager; Maarten de Rijke; Onno R. Zoeter",
+"cited_by": 6,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": false
+},
+{
+"sid": 2705,
+"id": "https://openalex.org/W4388955642",
+"doi": "https://doi.org/10.1145/3624918.3625340",
+"title": "Unbiased Top-$k$ Learning to Rank with Causal Likelihood Decomposition",
+"year": 2023,
+"type": "conference-paper",
+"venue": "Annual International ACM SIGIR Conference on Research and Development in Information Retrieval in the Asia Pacific Region (SIGIR-AP)",
+"authors": "Haiyuan Zhao; Jun Xu; Xiao Zhang; Guohao Cai; Zhenhua Dong; Ji-Rong Wen",
+"cited_by": 6,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2706,
+"id": "https://openalex.org/W3118007541",
+"doi": "https://doi.org/10.48550/arxiv.2012.04426",
+"title": "Unifying Online and Counterfactual Learning to Rank",
+"year": 2020,
+"type": "preprint",
+"venue": "UvA-DARE (University of Amsterdam)",
+"authors": "Harrie Oosterhuis; Maarten de Rijke",
+"cited_by": 6,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:CLTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2707,
+"id": "https://openalex.org/W7152404613",
+"doi": "https://doi.org/10.1145/3774904.3792348",
+"title": "Delayed Feedback Modeling for Post-Click Gross Merchandise Volume Prediction: Benchmark, Insights and Approaches",
+"year": 2026,
+"type": "conference-paper",
+"venue": "International World Wide Web Conference (WWW)",
+"authors": "Xinyu Li; Sishuo Chen; Guipeng Xv; Li Zhang; Mingxuan Luo; Zhangming Chan; Xiang-Rong Sheng; Han Zhu; Jian Xu; Chen Lin",
+"cited_by": 6,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Delayed feedback"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2708,
+"id": "https://openalex.org/W7152700261",
+"doi": "https://doi.org/10.1145/3774904.3792327",
+"title": "Modeling Cascaded Delay Feedback for Online Net Conversion Rate Prediction: Benchmark, Insights and Solutions",
+"year": 2026,
+"type": "conference-paper",
+"venue": "International World Wide Web Conference (WWW)",
+"authors": "Mingxuan Luo; Guipeng Xv; Sishuo Chen; Xinyu Li; Li Zhang; Zhangming Chan; Xiang-Rong Sheng; Han Zhu; Jian Xu; Bo Zheng; Chen Lin",
+"cited_by": 6,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Delayed feedback"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2709,
+"id": "https://openalex.org/W7144063865",
+"doi": "https://doi.org/10.20736/0002002310",
+"title": "Overview of the NTCIR-16 Unbiased Learning to Rank Evaluation (ULTRE) Task",
+"year": 2022,
+"type": "conference-paper",
+"venue": "Institutional Repositories DataBase (IRDB)",
+"authors": "Yurou Zhao; Zechun Niu; Feng Wang; Jiaxin Mao; Qingyao Ai; Tao Yang; Junqi Zhang; Yiqun Liu",
+"cited_by": 5,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2710,
+"id": "https://openalex.org/W4321172858",
+"doi": "https://doi.org/10.48550/arxiv.2302.07530",
+"title": "Feature-Enhanced Network with Hybrid Debiasing Strategies for Unbiased Learning to Rank",
+"year": 2023,
+"type": "preprint",
+"venue": "arXiv",
+"authors": "Lulu Yu; Yiting Wang; Xiaojie Sun; Keping Bi; Jiafeng Guo",
+"cited_by": 5,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2711,
+"id": "https://openalex.org/W4387158362",
+"doi": "https://doi.org/10.48550/arxiv.2309.15560",
+"title": "Identifiability Matters: Revealing the Hidden Recoverable Condition in Unbiased Learning to Rank",
+"year": 2024,
+"type": "conference-paper",
+"venue": "International Conference on Machine Learning",
+"authors": "Mouxiang Chen; Chenghao Liu; Zemin Liu; Zhuo Li; Jianling Sun",
+"cited_by": 5,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2712,
+"id": "https://openalex.org/W7144350200",
+"doi": "https://doi.org/10.20736/0002001320",
+"title": "Overview of the NTCIR-17 Unbiased Learning to Rank Evaluation 2 (ULTRE-2) Task",
+"year": 2023,
+"type": "conference-paper",
+"venue": "Institutional Repositories DataBase (IRDB)",
+"authors": "Zechun Niu; Jiaxin Mao; Qingyao Ai; Lixin Zou; Shuaiqiang Wang; Dawei Yin",
+"cited_by": 5,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2713,
+"id": "https://openalex.org/W3095367057",
+"doi": "https://doi.org/10.1007/978-3-030-60290-1_4",
+"title": "Debiasing Learning to Rank Models with Generative Adversarial Networks",
+"year": 2020,
+"type": "conference-paper",
+"venue": "Lecture notes in computer science",
+"authors": "Hui Cai; Chengyu Wang; Xiaofeng He",
+"cited_by": 5,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": false
+},
+{
+"sid": 2714,
+"id": "https://openalex.org/W3043282743",
+"doi": "https://doi.org/10.48550/arxiv.2007.09798",
+"title": "Counterfactual Learning to Rank using Heterogeneous Treatment Effect Estimation",
+"year": 2020,
+"type": "preprint",
+"venue": "arXiv",
+"authors": "Mucun Tian; Chun Guo; Vito Claudio Ostuni; Zhen Hua Zhu",
+"cited_by": 5,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:CLTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2715,
+"id": "https://openalex.org/W4403570682",
+"doi": "https://doi.org/10.48550/arxiv.2410.10404",
+"title": "Deterministic Apple Tasting",
+"year": 2025,
+"type": "conference-paper",
+"venue": "Conference on Learning Theory",
+"authors": "Zachary Chase; Idan Mehalel",
+"cited_by": 5,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Apple tasting"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2716,
+"id": "https://openalex.org/W4412377267",
+"doi": "https://doi.org/10.1145/3726302.3729954",
+"title": "Distributionally Robust Optimization for Unbiased Learning to Rank",
+"year": 2025,
+"type": "conference-paper",
+"venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+"authors": "Zechun Niu; Lang Mei; Chong Chen; Jiaxin Mao",
+"cited_by": 4,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2717,
+"id": "https://openalex.org/W4414449967",
+"doi": "https://doi.org/10.1145/3746252.3761377",
+"title": "Addressing Personalized Bias for Unbiased Learning to Rank",
+"year": 2025,
+"type": "conference-paper",
+"venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+"authors": "Zechun Niu; Lang Mei; Liu Yang; Ziyuan Zhao; Qiang Yan; Jiaxin Mao; Ji-Rong Wen",
+"cited_by": 4,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2718,
+"id": "https://openalex.org/W4377157057",
+"doi": "https://doi.org/10.48550/arxiv.2305.09918",
+"title": "Unconfounded Propensity Estimation for Unbiased Ranking",
+"year": 2023,
+"type": "preprint",
+"venue": "arXiv",
+"authors": "Dan Luo; Lixin Zou; Qingyao Ai; Zhiyu Chen; Chenliang Li; Dawei Yin; Brian D. Davison",
+"cited_by": 4,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2719,
+"id": "https://openalex.org/W4407832232",
+"doi": "https://doi.org/10.1109/icdm59182.2024.00115",
+"title": "Addressing Delayed Feedback in Conversion Rate Prediction: A Domain Adaptation Approach",
+"year": 2024,
+"type": "conference-paper",
+"venue": "Proceedings",
+"authors": "Leisheng Yu; Yanxiao Cai; Lucas Chen; Minxing Zhang; Wei-Yen Day; Li Li; Rui Chen; Soo-Hyun Choi; Hu Xia",
+"cited_by": 4,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Delayed feedback"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2720,
+"id": "https://openalex.org/W7137868436",
+"doi": "https://doi.org/10.1609/aaai.v40i17.38483",
+"title": "Delayed Feedback Modeling with Influence Functions",
+"year": 2026,
+"type": "conference-paper",
+"venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+"authors": "Chenlu Ding; Jiancan Wu; Yancheng Yuan; Cunchun Li; Xiang Wang; Dingxian Wang; Frank Yang; Andrew Rabinovich",
+"cited_by": 4,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Delayed feedback"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2721,
+"id": "https://openalex.org/W3094590156",
+"doi": "https://doi.org/10.1145/3340531.3412144",
+"title": "Bridging the Gap between Click and Relevance for Learning-to-Rank with Minimal Supervision",
+"year": 2020,
+"type": "conference-paper",
+"venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+"authors": "Jae-woong Lee; Young-In Song; Deokmin Haam; Sang-Hoon Lee; Woo-sik Choi; Jongwuk Lee",
+"cited_by": 3,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2722,
+"id": "https://openalex.org/W4412378001",
+"doi": "https://doi.org/10.1145/3726302.3730310",
+"title": "Investigating the Robustness of Counterfactual Learning to Rank Models: A Reproducibility Study",
+"year": 2025,
+"type": "conference-paper",
+"venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+"authors": "Zechun Niu; Zhilin Zhang; Jiaxin Mao; Qingyao Ai; Ji-Rong Wen",
+"cited_by": 3,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:CLTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2723,
+"id": "https://openalex.org/W3188832012",
+"doi": "https://doi.org/10.24963/ijcai.2021/656",
+"title": "Unifying Online and Counterfactual Learning to Rank: A Novel Counterfactual Estimator that Effectively Utilizes Online Interventions (Extended Abstract)",
+"year": 2021,
+"type": "conference-paper",
+"venue": "International Joint Conference on Artificial Intelligence",
+"authors": "Harrie Oosterhuis; Maarten de Rijke",
+"cited_by": 3,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:CLTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2724,
+"id": "https://openalex.org/W4367318941",
+"doi": "https://doi.org/10.1145/3543873.3587610",
+"title": "Intent-Aware Propensity Estimation via Click Pattern Stratification",
+"year": 2023,
+"type": "conference-paper",
+"venue": "International World Wide Web Conference (WWW)",
+"authors": "Ehsan Ebrahimzadeh; Alex Cozzi; Abraham Bagherjeiran",
+"cited_by": 3,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:CLTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2725,
+"id": "https://openalex.org/W4412377065",
+"doi": "https://doi.org/10.1145/3726302.3730179",
+"title": "Document Similarity Enhanced IPS Estimation for Unbiased Learning to Rank",
+"year": 2025,
+"type": "conference-paper",
+"venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+"authors": "Zeming Liang; Graham McDonald; Iadh Ounis",
+"cited_by": 2,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2726,
+"id": "https://openalex.org/W4407699120",
+"doi": "https://doi.org/10.1145/3701716.3715458",
+"title": "Unbiased Learning to Rank with Query-Level Click Propensity Estimation: Beyond Pointwise Observation and Relevance",
+"year": 2025,
+"type": "conference-paper",
+"venue": "International World Wide Web Conference (WWW)",
+"authors": "Lulu Yu; Keping Bi; Jiafeng Guo; Shihao Liu; Dawei Yin; Xueqi Cheng",
+"cited_by": 2,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2727,
+"id": "https://openalex.org/W4321485279",
+"doi": "https://doi.org/10.1145/3539597.3570393",
+"title": "Separating Examination and Trust Bias from Click Predictions for Unbiased Relevance Ranking",
+"year": 2023,
+"type": "conference-paper",
+"venue": "ACM International Conference on Web Search and Data Mining (WSDM)",
+"authors": "Haiyuan Zhao; Jun Xu; Xiao Zhang; Guohao Cai; Zhenhua Dong; Ji-Rong Wen",
+"cited_by": 2,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2728,
+"id": "https://openalex.org/W4386858758",
+"doi": "https://doi.org/10.1109/icws60048.2023.00059",
+"title": "Freshness or Accuracy, Why Not Both? Addressing Delayed Feedback via Dynamic Graph Neural Networks",
+"year": 2023,
+"type": "conference-paper",
+"venue": "IEEE International Conference on Web Services (ICWS)",
+"authors": "Xiaolin Zheng; Zhongyu Wang; Chaochao Chen; Feng Zhu; Jiashu Qian",
+"cited_by": 2,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Delayed feedback"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2729,
+"id": "https://openalex.org/W4391760810",
+"doi": "https://doi.org/10.1145/3632754.3632942",
+"title": "Recent Advancements in Unbiased Learning to Rank",
+"year": 2023,
+"type": "conference-paper",
+"venue": "Annual Meeting of the Forum for Information Retrieval Evaluation (FIRE)",
+"authors": "Shashank Gupta; Philipp Hager; Harrie Oosterhuis",
+"cited_by": 1,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2730,
+"id": "https://openalex.org/W4413521374",
+"doi": "https://doi.org/10.1145/3745533.3745583",
+"title": "Unbiased learning to rank algorithm based on VS-GAN",
+"year": 2025,
+"type": "conference-paper",
+"venue": "International Conference on Applied Mathematics, Modelling and Intelligent Computing (CAMMIC)",
+"authors": "Wangcai Guan",
+"cited_by": 1,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2731,
+"id": "https://openalex.org/W4293248099",
+"doi": "https://doi.org/10.1145/3539813.3545119",
+"title": "A General Framework for Pairwise Unbiased Learning to Rank",
+"year": 2022,
+"type": "conference-paper",
+"venue": "ACM SIGIR International Conference on Theory of Information Retrieval (ICTIR)",
+"authors": "Alexey Kurennoy; John Coleman; Ian Andrew Harris; Alice Lynch; Oisín Mac Fhearaí; Daphne Tsatsoulis",
+"cited_by": 1,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2732,
+"id": "https://openalex.org/W4402502436",
+"doi": "https://doi.org/10.48550/arxiv.2408.09817",
+"title": "Contextual Dual Learning Algorithm with Listwise Distillation for Unbiased Learning to Rank",
+"year": 2024,
+"type": "preprint",
+"venue": "arXiv",
+"authors": "Lulu Yu; Keping Bi; Shiyu Ni; Jiafeng Guo",
+"cited_by": 1,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2733,
+"id": "https://openalex.org/W7207627020",
+"doi": "https://doi.org/10.20736/0002002312",
+"title": "UTIRL at the NTCIR-16 ULTRE Task",
+"year": 2022,
+"type": "conference-paper",
+"venue": "Institutional Repositories DataBase (IRDB)",
+"authors": "Anh Tran; Tao YANG; Qingyao Ai",
+"cited_by": 1,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2734,
+"id": "https://openalex.org/W4385014717",
+"doi": "https://doi.org/10.48550/arxiv.2307.10204",
+"title": "An IPW-based Unbiased Ranking Metric in Two-sided Markets",
+"year": 2023,
+"type": "preprint",
+"venue": "arXiv",
+"authors": "Keisho Oh; Naoki Nishimura; Minje Sung; Ken Kobayashi; Kazuhide Nakata",
+"cited_by": 1,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2735,
+"id": "https://openalex.org/W3216511821",
+"doi": "https://doi.org/10.48550/arxiv.2111.12929",
+"title": "Unbiased Pairwise Learning to Rank in Recommender Systems",
+"year": 2021,
+"type": "preprint",
+"venue": "arXiv",
+"authors": "Yi Ren; Hongyan Tang; Siwen Zhu",
+"cited_by": 1,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2736,
+"id": "https://openalex.org/W4403670677",
+"doi": "https://doi.org/10.48550/arxiv.2409.09881",
+"title": "Proximal Ranking Policy Optimization for Practical Safety in Counterfactual Learning to Rank",
+"year": 2024,
+"type": "preprint",
+"venue": "arXiv",
+"authors": "Shashank Gupta; Harrie Oosterhuis; Maarten de Rijke",
+"cited_by": 1,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:CLTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2737,
+"id": "https://openalex.org/W4406770584",
+"doi": "https://doi.org/10.1007/978-981-96-1024-2_14",
+"title": "Predicting Calibrated Conversion Rate of Online Advertising Using a Multi-task Mixture-of-Experts Calibration Model",
+"year": 2025,
+"type": "conference-paper",
+"venue": "Communications in computer and information science",
+"authors": "Xinyue Zhang; Yuyao Guo; Xiang Ao",
+"cited_by": 1,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Delayed feedback"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": false
+},
+{
+"sid": 2738,
+"id": "https://openalex.org/W7222976478",
+"doi": "https://doi.org/10.48550/arxiv.2610.23812",
+"title": "Learning Personalized Memory Gating from Delayed One-Sided Feedback",
+"year": 2026,
+"type": "preprint",
+"venue": "arXiv",
+"authors": "Kaixuan Ji; Zixiang Chen; Wenting Zhao; Cheng Qian; Heng Wang; Weizhi Zhang; Jielin Qiu; Liangwei Yang; Quanquan Gu; Silvio Savarese; Shelby Heinecke; Huan Wang",
+"cited_by": 1,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Apple tasting"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2739,
+"id": "https://openalex.org/W4414684757",
+"doi": "https://doi.org/10.48550/arxiv.2506.19810",
+"title": "Ambiguous Online Learning",
+"year": 2026,
+"type": "conference-paper",
+"venue": "Conference on Learning Theory",
+"authors": "Vanessa Kosoy",
+"cited_by": 1,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Apple tasting"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2740,
+"id": "https://openalex.org/W4365800483",
+"doi": "https://doi.org/10.1145/3582084.3582085",
+"title": "Propensity-Dependent Model for Unbiased Learning-to-Rank",
+"year": 2022,
+"type": "conference-paper",
+"venue": "International Conference on Software Engineering and Development (ICSED)",
+"authors": "Haochen Zhang; Ziqing Wu; Zhuoran Peng; Tiancheng Luo; Xianna Weng",
+"cited_by": 0,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2741,
+"id": "https://openalex.org/W7168370018",
+"doi": "https://doi.org/10.1145/3805712.3809640",
+"title": "Diagnosing Identifiability in Two-Tower Models for Unbiased Learning to Rank",
+"year": 2026,
+"type": "conference-paper",
+"venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+"authors": "Stan Fris; Philipp Hager",
+"cited_by": 0,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2742,
+"id": "https://openalex.org/W4415993202",
+"doi": "https://doi.org/10.48550/arxiv.2508.21698",
+"title": "Unidentified and Confounded? Understanding Two-Tower Models for Unbiased Learning to Rank (Extended Abstract)",
+"year": 2025,
+"type": "preprint",
+"venue": "arXiv",
+"authors": "Philipp Hager; Onno R. Zoeter; Maarten de Rijke",
+"cited_by": 0,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2743,
+"id": "https://openalex.org/W7143970004",
+"doi": "https://doi.org/10.20736/0002002311",
+"title": "RUCIR21 at the NTCIR-16 ULTRE Task",
+"year": 2022,
+"type": "conference-paper",
+"venue": "Institutional Repositories DataBase (IRDB)",
+"authors": "Zechun Niu; Yurou Zhao; Feng Wang; Jiaxin Mao",
+"cited_by": 0,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2744,
+"id": "https://openalex.org/W4403746599",
+"doi": "https://doi.org/10.48550/arxiv.2409.12043",
+"title": "Understanding the Effects of the Baidu-ULTR Logging Policy on Two-Tower Models",
+"year": 2024,
+"type": "preprint",
+"venue": "arXiv",
+"authors": "Morris de Haan; Philipp Hager",
+"cited_by": 0,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2745,
+"id": "https://openalex.org/W7237204194",
+"doi": "https://doi.org/10.1109/cloudcom71355.2026.00020",
+"title": "CausalRank: Counterfactual Learning to Rank for Zero-Shot Workflow Scheduling in Heterogeneous Edge–Cloud Systems",
+"year": 2026,
+"type": "conference-paper",
+"venue": "IEEE International Conference on Cloud Computing Technology and Science",
+"authors": "Navid Khaledian; Tegawendé François Bissyandé",
+"cited_by": 0,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:CLTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2746,
+"id": "https://openalex.org/W4385818208",
+"doi": "https://doi.org/10.4108/eai.2-6-2023.2334607",
+"title": "Understanding Elapsed-time Sampling Delayed Feedback",
+"year": 2023,
+"type": "conference-paper",
+"venue": "International Conference on Information Economy, Data Modeling and Cloud Computing (ICIDC)",
+"authors": "Hanlang Zhao; Yiyun Quan; Hao Yu; Yongqi Wu; Zhengyuan Liu",
+"cited_by": 0,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Delayed feedback"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2747,
+"id": "https://openalex.org/W7239358360",
+"doi": "https://doi.org/10.48550/arxiv.2611.30648",
+"title": "MTL-MHOL: Predicting Online Conversions under Delayed Feedback and Data Sparsity",
+"year": 2026,
+"type": "preprint",
+"venue": "EUR Research Repository (Erasmus University Rotterdam)",
+"authors": "Mario Tejera Vicente; Eva Hagen; Emma van Breukelen; Quinten van de Vijver; Kathrin Gruber",
+"cited_by": 0,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Delayed feedback"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2748,
+"id": "https://openalex.org/W7167912077",
+"doi": "https://doi.org/10.1145/3805712.3809862",
+"title": "Follow the TRACE: Exploiting Post-Click Trajectories for Online Delayed Conversion Rate Prediction",
+"year": 2026,
+"type": "conference-paper",
+"venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+"authors": "Xinyue Zhang; Yuanhao Ding; Xiang Ao",
+"cited_by": 0,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Delayed feedback"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2749,
+"id": "https://openalex.org/W7249631565",
+"doi": "https://doi.org/10.48550/arxiv.2612.13650",
+"title": "When Early Offline Evaluation Rejects Better Conversion Models",
+"year": 2026,
+"type": "preprint",
+"venue": "arXiv",
+"authors": "Zhe Dong",
+"cited_by": 0,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Delayed feedback"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2750,
+"id": "https://openalex.org/W4412544616",
+"doi": "https://doi.org/10.1177/14727978251361523",
+"title": "Using multimodal features and user classification to evaluate the design effectiveness of online advertising",
+"year": 2025,
+"type": "article",
+"venue": "Journal of Computational Methods in Sciences and Engineering",
+"authors": "Liuying Yu; Fang Wang",
+"cited_by": 0,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Delayed feedback"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2751,
+"id": "https://openalex.org/W7171703319",
+"doi": "https://doi.org/10.48550/arxiv.2607.25404",
+"title": "TWICE: Two-Clock, Two-Window Learning for Long-Horizon Conversion Prediction in Online Advertising",
+"year": 2026,
+"type": "preprint",
+"venue": "arXiv",
+"authors": "Kaiyuan Li; Kun Wang; Zhongbo Wang; Teng Sha; Ming Yan; Cheng, Yanhua; Xialong Liu",
+"cited_by": 0,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Delayed feedback"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2752,
+"id": "https://openalex.org/W7242316198",
+"doi": "https://doi.org/10.1109/access.2026.3758523",
+"title": "CenCaM-Net: Cascaded State-Space Learning for Net Conversion Prediction with Delayed Purchase–Refund Feedback and Temporal Drift",
+"year": 2026,
+"type": "article",
+"venue": "IEEE Access",
+"authors": "Min Qu; 王春雁; Tianpei Xu",
+"cited_by": 0,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Delayed feedback"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2753,
+"id": "https://openalex.org/W7225344655",
+"doi": "https://doi.org/10.48550/arxiv.2611.06677",
+"title": "Self-Directed Apple Tasting",
+"year": 2026,
+"type": "preprint",
+"venue": "arXiv",
+"authors": "Tanmay Devale; Reed Phillips; Arvind Ramaswami",
+"cited_by": 0,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Apple tasting"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2754,
+"id": "https://openalex.org/W7204949749",
+"doi": "https://doi.org/10.5281/zenodo.22218930",
+"title": "The Complete Phase Diagram of Deterministic Apple Tasting with Expert Advice",
+"year": 2026,
+"type": "preprint",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"authors": "Guangjian Zhang",
+"cited_by": 0,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:Apple tasting"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2755,
+"id": "https://openalex.org/W7239570112",
+"doi": "",
+"title": "Counterfactual Learning to Rank via Knowledge Distillation",
+"year": 2024,
+"type": "conference-paper",
+"venue": "CEUR Workshop Proceedings",
+"authors": "Ehsan Ebrahimzadeh; Alex Cozzi; Abraham Bagherjeiran",
+"cited_by": 1,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:CLTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
+},
+{
+"sid": 2756,
+"id": "https://openalex.org/W7239515417",
+"doi": "",
+"title": "ULTRE Framework: a Framework for Unbiased Learning to Rank Evaluation based on Simulation of User Behavior",
+"year": 2021,
+"type": "conference-paper",
+"venue": "CEUR Workshop Proceedings",
+"authors": "Yurou Zhao; Jiaxin Mao; Qingyao Ai",
+"cited_by": 0,
+"groups": [
+"G8_supplementary"
+],
+"queries": [
+"S:ULTR"
+],
+"language": "en",
+"new_in_v2": false,
+"has_abstract": true
 }
 ]

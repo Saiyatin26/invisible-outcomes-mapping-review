@@ -1,0 +1,132 @@
+# Supplementary search of 16 December 2026 (four vocabularies): title-and-abstract screening and coding by the AI assistant alone; not yet checked by a person.
+# sid | INCLUDE / EXCLUDE code / DUPLICATE of sid | mechanism,method,assumption,contribution type,LLM | reason
+# UN = not reported/unclear; NA = not determinable. Delayed-feedback rule: eligible if the study corrects conversion labels of clicked items that are missing or falsely negative when the model is trained; excluded if delay is only mentioned.
+2628 | INCLUDE | A3,M1,B1,Meth,no | Position bias in clicks; propensity-weighted ranking
+2629 | INCLUDE | A3,M4,B3,Meth,no | Position bias estimated with a click model fitted by EM
+2630 | INCLUDE | A3,M1,B1,Meth,no | Joint learning of ranker and examination propensity
+2631 | INCLUDE | A3,M4,B3,Meth,no | Unobserved conversions of clicked ads; joint conversion and delay model
+2632 | INCLUDE | A3,M1,B5,Meth,no | Propensities from natural variation between logged rankers
+2633 | EXCLUDE E1 | - | Multi-step conversion model for class imbalance; missing outcomes are not addressed
+2634 | INCLUDE | A3,M1,B1,Meth,no | Propensity-weighted ranking metrics
+2635 | INCLUDE | A3,M1,B1,Meth,no | Pairwise debiasing with estimated position bias
+2636 | INCLUDE | A3,M4,B3,Meth,no | Trust bias in a noise-aware position model fitted by EM
+2637 | INCLUDE | A3,M1,B2,Meth,no | Item-selection bias in top-k rankings; uses the stochastic logging policy
+2638 | INCLUDE | A3,M1,B1,Meth,no | Affine correction for trust bias
+2639 | INCLUDE | A3,M1,B2,Meth,no | Intervention-aware estimator using the logging policies
+2640 | INCLUDE | A3,M9,NA,Eval,no | Comparison of eight debiasing algorithms, offline and online
+2641 | INCLUDE | A3,M1,B5,Meth,no | Context-dependent examination bias from intervention harvesting
+2642 | INCLUDE | A3,M4,B3,Meth,no | Unobserved conversions; nonparametric delay model
+2643 | EXCLUDE E1 | - | Combines trees and neural networks; debiased training is only the setting
+2644 | EXCLUDE E1 | - | Over-prediction in bidding; delay only mentioned as a challenge
+2645 | INCLUDE | A3,M3,B1,Meth,no | Doubly robust estimator for position bias
+2646 | INCLUDE | A3,M1,B1,Meth,no | Importance weights for falsely negative conversions
+2647 | INCLUDE | A3,M1,B1,Meth,no | Propensities from a cascade click model
+2648 | INCLUDE | A3,M1,B1,Meth,no | Importance weighting for feedback shift from delayed conversions
+2649 | INCLUDE | A3,M1,B1,Meth,no | Click debiasing for grid layouts
+2650 | INCLUDE | A3,M1,B1,Meth,no | Importance weighting with real negatives for delayed conversions
+2651 | INCLUDE | A3,M1,B1,Meth,no | Combined position and context bias propensities
+2652 | INCLUDE | A3,M1,B1,Meth,no | Corrected importance weights for falsely negative conversions
+2653 | INCLUDE | A3,R,NA,Rev,no | Technical tutorial; kept as a review, as for the other technical tutorials
+2654 | INCLUDE | A3,M9,NA,Eval,no | Click log with expert labels for testing click debiasing
+2655 | INCLUDE | A3,M4,B3,Meth,no | Conversion delay calibrated with a hazard function
+2656 | INCLUDE | A3,M1,B1,Meth,no | Propensity ratio scoring for clicks and non-clicks
+2657 | INCLUDE | A3,M4,B3,Meth,no | Two-tower click model with weaker factorisation
+2658 | INCLUDE | A3,M9,NA,Eval,no | Re-evaluation of click debiasing on real search logs
+2659 | INCLUDE | A3,M4,B3,Meth,no | Confounding between relevance and bias towers
+2660 | INCLUDE | A3,M1,B1,Meth,no | Observation propensity from interaction embeddings as proxy confounder
+2661 | INCLUDE | A3,M4,UN,Meth,no | Entire-space conversion model with delay
+2662 | INCLUDE | A3,M10,B1,Meth,no | Exposure-based risk regularisation for safe learning
+2663 | INCLUDE | A3,M1,B1,Meth,no | Recency bias in exposure corrected with debiased ranking
+2664 | INCLUDE | A3,R,NA,Rev,no | Technical tutorial on click debiasing; kept as a review
+2665 | INCLUDE | A3,M2,B1,Meth,no | Auxiliary model corrects falsely negative conversions
+2666 | INCLUDE | A3,R,NA,Rev,no | Technical tutorial on counterfactual and online ranking; kept as a review
+2667 | INCLUDE | A3,M3,B1,Meth,no | Simulated clicks combined with propensity weights
+2668 | INCLUDE | A3,M10,B1,Meth,no | Confidence bounds choose between models learned from biased clicks
+2669 | INCLUDE | A3,M1,B1,Meth,no | Dual estimators for conversion rate and delay bias
+2670 | INCLUDE | A3,M9,NA,Eval,no | Toolbox for comparing click-debiasing algorithms
+2671 | INCLUDE | A3,M2,UN,Meth,no | Aggregates window-specific predictions to imitate complete feedback
+2672 | INCLUDE | A3,M1,UN,Meth,no | Re-weighted training with post-click signals before conversion
+2673 | INCLUDE | A3,M4,B3,Meth,no | Mixture model of click rates for position and trust bias
+2674 | INCLUDE | A3,M1,UN,Meth,no | No abstract; title names position-bias estimation for debiased ranking
+2675 | EXCLUDE E1 | - | Competition entry; the abstract describes ranking features only
+2676 | INCLUDE | A3,M1,B1,Meth,no | Two weighted estimators for fresh and duplicated conversion data
+2677 | INCLUDE | A3,M1,B1,Meth,no | Propensity overestimation when the logging ranker is strong
+2678 | INCLUDE | A3,M0,NA,Eval,no | User study and logs showing outlier bias in clicks
+2679 | INCLUDE | A3,M10,B1,Meth,no | Safe doubly robust learning and proximal ranking optimisation
+2680 | INCLUDE | A3,M1,B1,Meth,no | Pairwise debiasing for continuous feedback
+2681 | DUPLICATE 2664 | - | Same tutorial at another venue (near-identical abstract)
+2682 | INCLUDE | A5,M9,NA,Eval,no | Simulator for the effect of biased data on later recommender iterations
+2683 | INCLUDE | A3,M1,B1,Meth,no | Faster convergence of propensity-weighted ranking
+2684 | INCLUDE | A3,M9,NA,Eval,no | Metric for the debiasedness of click models
+2685 | INCLUDE | A3,M2,UN,Meth,no | Teacher trained on complete feedback corrects recent labels
+2686 | INCLUDE | A3,M2,UN,Meth,no | Window-specific models for partly observed conversions
+2687 | INCLUDE | A3,M4,B3,Meth,no | Vector-valued examination hypothesis
+2688 | INCLUDE | A3,M4,UN,Meth,no | Joint model of conversion and non-delayed rate
+2689 | INCLUDE | A3,M4,UN,Meth,no | Whole-page click biases found with causal discovery
+2690 | INCLUDE | A2,M1,B2,Meth,no | Counterfactual estimator for logged query suggestions
+2691 | INCLUDE | A3,M2,UN,Meth,no | Long waiting window plus models on fresh conversion data
+2692 | INCLUDE | A3,M1,B1,Meth,no | Position-bias propensities in hotel search
+2693 | DUPLICATE 2632 | - | Earlier preprint of the same work
+2694 | EXCLUDE E1 | - | Adaptation of online rankers to intent change
+2695 | INCLUDE | A3,M4,B3,Theo,no | Identifiability of two-tower click models
+2696 | INCLUDE | A3,M2,UN,Meth,no | Several observation windows for delayed conversions
+2697 | INCLUDE | A3,M1,B1,Meth,no | Multivariate scoring in automatic click debiasing
+2698 | INCLUDE | A3,M1,B2,Meth,no | Two-stage counterfactual ranking estimator
+2699 | INCLUDE | A3,M4,UN,Meth,no | Post-click behaviour to calibrate delayed conversion rates
+2700 | INCLUDE | A1,M7,B5,Theo,no | Label observed only after a positive prediction
+2701 | INCLUDE | A3,M1,B1,Meth,no | Federated propensity-weighted ranking
+2702 | INCLUDE | A3,M4,UN,Meth,no | Separates observation and relevance by conditional mutual information
+2703 | INCLUDE | A3,M4,B3,Meth,no | Individual-level observation model
+2704 | INCLUDE | A3,M9,NA,Eval,no | No abstract; title names a comparison of click models and IPS rankers
+2705 | INCLUDE | A3,M4,B3,Meth,no | Likelihood decomposition for position and selection bias
+2706 | DUPLICATE 2639 | - | Earlier preprint of the same work
+2707 | INCLUDE | A3,M4,UN,Meth,no | Benchmark and model for incomplete post-click purchase value
+2708 | INCLUDE | A3,M4,UN,Meth,no | Dataset and model for delayed conversions and refunds
+2709 | INCLUDE | A3,M9,NA,Eval,no | Shared task for evaluating click debiasing
+2710 | INCLUDE | A3,M1,B1,Meth,no | Calibrated propensities in a competition entry
+2711 | INCLUDE | A3,M4,B3,Theo,no | Conditions under which relevance is recoverable from clicks
+2712 | INCLUDE | A3,M9,NA,Eval,no | Shared task on real search logs
+2713 | EXCLUDE E4 | - | No abstract; the title does not say which bias is removed
+2714 | INCLUDE | A3,M1,B5,Meth,no | Position bias from limited intervention data
+2715 | INCLUDE | A1,M7,B5,Theo,no | Deterministic learning with labels only after positive predictions
+2716 | INCLUDE | A3,M10,UN,Meth,no | Distributionally robust click debiasing
+2717 | INCLUDE | A3,M1,B1,Meth,no | User-aware propensities
+2718 | DUPLICATE 2677 | - | Earlier preprint of the same work under another title
+2719 | INCLUDE | A3,M6,UN,Meth,no | Delayed conversions treated as domain adaptation
+2720 | INCLUDE | A3,M2,UN,Meth,no | Influence functions update the model when delayed labels arrive
+2721 | INCLUDE | A3,M8,B5,Meth,no | A few relevance labels estimate click confidence
+2722 | INCLUDE | A3,M9,NA,Eval,no | Robustness study of counterfactual ranking models
+2723 | DUPLICATE 2639 | - | Extended abstract of the same work
+2724 | INCLUDE | A3,M1,B1,Meth,no | Intent-dependent click propensities
+2725 | INCLUDE | A3,M1,B1,Meth,no | Document similarity in propensity estimation
+2726 | INCLUDE | A3,M1,B1,Meth,no | Query-level and position-level propensities
+2727 | INCLUDE | A3,M4,B3,Meth,no | Decomposes clicks into relevance and bias terms
+2728 | INCLUDE | A3,M2,UN,Meth,no | Graph model for falsely negative conversions
+2729 | DUPLICATE 2664 | - | Same tutorial at another venue (near-identical abstract)
+2730 | INCLUDE | A3,M2,UN,Meth,no | Semi-supervised labels for uncertain clicks
+2731 | INCLUDE | A3,M1,B1,Meth,no | Pairwise debiasing under weaker assumptions
+2732 | INCLUDE | A3,M1,B1,Meth,no | Dual learning for position and contextual bias
+2733 | INCLUDE | A3,M9,NA,Eval,no | Debiasing algorithms compared in a shared task
+2734 | INCLUDE | A3,M1,B1,Meth,no | Two-sided propensity weighting
+2735 | DUPLICATE 2680 | - | Earlier preprint by the same authors with the same method
+2736 | DUPLICATE 2679 | - | Shorter version of the same work
+2737 | EXCLUDE E4 | - | No abstract; the title does not mention incomplete conversion labels
+2738 | INCLUDE | A1,M7,B5,Meth,yes | One-sided feedback on which facts a language-model agent stores
+2739 | EXCLUDE E1 | - | Ambiguous labels; apple tasting only mentioned as related
+2740 | INCLUDE | A3,M3,B1,Meth,no | Dependent propensities across positions
+2741 | INCLUDE | A3,M9,B3,Meth,no | Diagnostic for identifiability of two-tower click models
+2742 | DUPLICATE 2695 | - | Extended abstract of the same work
+2743 | INCLUDE | A3,M9,NA,Eval,no | Debiasing algorithms compared in a shared task
+2744 | INCLUDE | A3,M9,NA,Eval,no | Logging-policy confounding tested on real search logs
+2745 | EXCLUDE E1 | - | Workflow scheduling with simulated comparisons
+2746 | INCLUDE | A3,M1,B1,Eval,no | Replication of delayed-conversion weighting methods
+2747 | INCLUDE | A3,M4,UN,Meth,no | Time buckets and an auxiliary task for delayed conversions
+2748 | INCLUDE | A3,M2,UN,Meth,no | Posterior labels for conversions not yet revealed
+2749 | INCLUDE | A3,M1,B1,Eval,no | Offline comparison biased by pending conversions
+2750 | EXCLUDE E1 | - | Advertising design evaluation; delay only mentioned
+2751 | INCLUDE | A3,M4,B3,Meth,no | Conversion and delay modelled on two clocks
+2752 | INCLUDE | A3,M4,B3,Meth,no | Hazard model for delayed purchases and refunds
+2753 | INCLUDE | A1,M7,B5,Theo,no | Self-directed learning with one-sided labels
+2754 | INCLUDE | A1,M7,B5,Theo,no | Mistake bounds with one-sided labels
+2755 | INCLUDE | A3,M3,B1,Meth,no | Propensity weighting combined with teacher labels
+2756 | INCLUDE | A3,M9,NA,Eval,no | Simulation framework for evaluating click debiasing

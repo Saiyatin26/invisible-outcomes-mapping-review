@@ -1,6 +1,7 @@
 # Usage: python vocab_check_v9.py <data_dir>
 # Diagnostic (16 Dec 2026): runs the four vocabularies missing from the search on OpenAlex with the
-# filter of the final search and counts how many records the review already holds. No study is added.
+# filter of the main search and reports how many records the review already held at that time.
+# Became the supplementary search: the new records were screened in supp_screen_v10.txt.
 import sys, os, csv, json, re, datetime, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from net import get_json
@@ -13,7 +14,7 @@ nt = lambda t: re.sub(r"[^a-z0-9]+", "", (t or "").lower())
 nd = lambda d: (d or "").lower().replace("https://doi.org/", "").strip()
 ret = json.load(open(os.path.join(D, "deduplicated_v2.json"), encoding="utf-8"))
 inc = list(csv.DictReader(open(os.path.join(D, "included_studies.csv"), encoding="utf-8-sig")))
-def keys(rows): return {nt(r["title"]) for r in rows} | {nd(r.get("doi")) for r in rows} - {""}
+def keys(rows): return ({nt(r["title"]) for r in rows} | {nd(r.get("doi")) for r in rows}) - {""}
 RK, IK = keys(ret), keys(inc)
 rows, log = {}, []
 for name, q in V:

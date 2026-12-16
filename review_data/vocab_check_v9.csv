@@ -126,7 +126,7 @@ ULTR,https://openalex.org/W4365800483,https://doi.org/10.1145/3582084.3582085,20
 ULTR,https://openalex.org/W7163064742,https://doi.org/10.1109/cai68641.2026.11536539,2026,conference-paper,A Causal Information-Flow Framework for Unbiased Learning-to-Rank,0,yes,included
 ULTR,https://openalex.org/W7168370018,https://doi.org/10.1145/3805712.3809640,2026,conference-paper,Diagnosing Identifiability in Two-Tower Models for Unbiased Learning to Rank,0,yes,not retrieved
 ULTR,https://openalex.org/W4415993202,https://doi.org/10.48550/arxiv.2508.21698,2025,preprint,Unidentified and Confounded? Understanding Two-Tower Models for Unbiased Learning to Rank (Extended Abstract),0,yes,not retrieved
-ULTR,https://openalex.org/W7239515417,,2021,conference-paper,ULTRE Framework: a Framework for Unbiased Learning to Rank Evaluation based on Simulation of User Behavior,0,yes,"retrieved, not included"
+ULTR,https://openalex.org/W7239515417,,2021,conference-paper,ULTRE Framework: a Framework for Unbiased Learning to Rank Evaluation based on Simulation of User Behavior,0,yes,not retrieved
 ULTR,https://openalex.org/W7143970004,https://doi.org/10.20736/0002002311,2022,conference-paper,RUCIR21 at the NTCIR-16 ULTRE Task,0,yes,not retrieved
 ULTR,https://openalex.org/W4403746599,https://doi.org/10.48550/arxiv.2409.12043,2024,preprint,Understanding the Effects of the Baidu-ULTR Logging Policy on Two-Tower Models,0,yes,not retrieved
 CLTR,https://openalex.org/W7237204194,https://doi.org/10.1109/cloudcom71355.2026.00020,2026,conference-paper,CausalRank: Counterfactual Learning to Rank for Zero-Shot Workflow Scheduling in Heterogeneous Edge–Cloud Systems,0,yes,not retrieved

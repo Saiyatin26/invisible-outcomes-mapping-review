@@ -99,6 +99,7 @@ subsets = {
     "Excluding preprints": [r for r in rows if r["type"] != "preprint"],
     "Excluding studies coded from titles only": [r for r in rows if r["extraction_source"] != "title only"],
     "Excluding the 74 studies added by the three re-screening rounds": [r for r in rows if "rescreen" not in r["source_search"]],
+    "Excluding the 110 studies of the supplementary search": [r for r in rows if r["source_search"] != "v10-supplementary"],
     "Excluding reviews and position papers": [r for r in rows if r["contribution_type"] not in ("Rev", "Pos")],
     "Codes before adjudication (broad rule)": alt_codes,
     "Broad rule: B1 also assigned by default (earlier rule)": [dict(r, assumption=r["assumption_v7_rule"]) for r in rows],
