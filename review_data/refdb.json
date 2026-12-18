@@ -6157,7 +6157,7 @@
 "key": "narita2018efficient",
 "origin": "database",
 "sid": 1332,
-"doi": "10.48550/arxiv.1809.03084",
+"doi": "10.1609/aaai.v33i01.33014634",
 "authors": [
 [
 "Narita",
@@ -6172,15 +6172,15 @@
 "Kohei"
 ]
 ],
-"year": 2018,
+"year": 2019,
 "title": "Efficient Counterfactual Learning from Bandit Feedback",
-"venue": "arXiv",
-"volume": "",
-"issue": "",
-"page": "",
-"type": "preprint",
+"venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+"volume": "33",
+"issue": "01",
+"page": "4634-4641",
+"type": "journal-article",
 "meta_source": "openalex",
-"preprint": true,
+"preprint": false,
 "codes": {
 "mechanism": "A2 partial (bandit) feedback",
 "method_primary": "M1 reweighting (IPS/IPW)",
@@ -36896,5 +36896,444 @@
 "meta_source": "datacite",
 "preprint": false,
 "note": "dataset reference; not an eligible study of the review"
+},
+{
+"key": "hernan2016using",
+"origin": "v11",
+"sid": null,
+"doi": "10.1093/aje/kwv254",
+"authors": [
+[
+"Hernán",
+"Miguel A."
+],
+[
+"Robins",
+"James M."
+]
+],
+"year": 2016,
+"title": "Using Big Data to Emulate a Target Trial When a Randomized Trial Is Not Available",
+"venue": "American Journal of Epidemiology",
+"volume": "183",
+"issue": "8",
+"page": "758-764",
+"type": "journal-article",
+"meta_source": "crossref",
+"preprint": false
+},
+{
+"key": "petersen2014causal",
+"origin": "v11",
+"sid": null,
+"doi": "10.1097/ede.0000000000000078",
+"authors": [
+[
+"Petersen",
+"Maya L."
+],
+[
+"van der Laan",
+"Mark J."
+]
+],
+"year": 2014,
+"title": "Causal Models and Learning from Data",
+"venue": "Epidemiology",
+"volume": "25",
+"issue": "3",
+"page": "418-426",
+"type": "journal-article",
+"meta_source": "crossref",
+"preprint": false
+},
+{
+"key": "lundberg2021what",
+"origin": "v11",
+"sid": null,
+"doi": "10.1177/00031224211004187",
+"authors": [
+[
+"Lundberg",
+"Ian"
+],
+[
+"Johnson",
+"Rebecca"
+],
+[
+"Stewart",
+"Brandon M."
+]
+],
+"year": 2021,
+"title": "What Is Your Estimand? Defining the Target Quantity Connects Statistical Evidence to Theory",
+"venue": "American Sociological Review",
+"volume": "86",
+"issue": "3",
+"page": "532-565",
+"type": "journal-article",
+"meta_source": "crossref",
+"preprint": false
+},
+{
+"key": "lee2021framework",
+"origin": "v11",
+"sid": null,
+"doi": "10.1016/j.jclinepi.2021.01.008",
+"authors": [
+[
+"Lee",
+"Katherine J."
+],
+[
+"Tilling",
+"Kate M."
+],
+[
+"Cornish",
+"Rosie P."
+],
+[
+"Little",
+"Roderick J.A."
+],
+[
+"Bell",
+"Melanie L."
+],
+[
+"Goetghebeur",
+"Els"
+],
+[
+"Hogan",
+"Joseph W."
+],
+[
+"Carpenter",
+"James R."
+]
+],
+"year": 2021,
+"title": "Framework for the treatment and reporting of missing data in observational studies: The Treatment And Reporting of Missing data in Observational Studies framework",
+"venue": "Journal of Clinical Epidemiology",
+"volume": "134",
+"issue": "",
+"page": "79-88",
+"type": "journal-article",
+"meta_source": "crossref",
+"preprint": false
+},
+{
+"key": "hand2014selection",
+"origin": "v11",
+"sid": null,
+"doi": "10.1057/jors.2013.55",
+"authors": [
+[
+"Hand",
+"David J"
+],
+[
+"Adams",
+"Niall M"
+]
+],
+"year": 2014,
+"title": "Selection bias in credit scorecard evaluation",
+"venue": "Journal of the Operational Research Society",
+"volume": "65",
+"issue": "3",
+"page": "408-415",
+"type": "journal-article",
+"meta_source": "crossref",
+"preprint": false
+},
+{
+"key": "vangeloven2025risks",
+"origin": "v11",
+"sid": null,
+"doi": "10.7326/annals-24-00279",
+"authors": [
+[
+"van Geloven",
+"Nan"
+],
+[
+"Keogh",
+"Ruth H."
+],
+[
+"van Amsterdam",
+"Wouter"
+],
+[
+"Cinà",
+"Giovanni"
+],
+[
+"Krijthe",
+"Jesse H."
+],
+[
+"Peek",
+"Niels"
+],
+[
+"Luijken",
+"Kim"
+],
+[
+"Magliacane",
+"Sara"
+],
+[
+"Morzywołek",
+"Paweł"
+],
+[
+"van Ommen",
+"Thijs"
+],
+[
+"Putter",
+"Hein"
+],
+[
+"Sperrin",
+"Matthew"
+],
+[
+"Wang",
+"Junfeng"
+],
+[
+"Weir",
+"Daniala L."
+],
+[
+"Didelez",
+"Vanessa"
+]
+],
+"year": 2025,
+"title": "The Risks of Risk Assessment: Causal Blind Spots When Using Prediction Models for Treatment Decisions",
+"venue": "Annals of Internal Medicine",
+"volume": "178",
+"issue": "9",
+"page": "1326-1333",
+"type": "journal-article",
+"meta_source": "crossref",
+"preprint": false
+},
+{
+"key": "luijken2024risk",
+"origin": "v11",
+"sid": null,
+"doi": "10.1002/bimj.70011",
+"authors": [
+[
+"Luijken",
+"Kim"
+],
+[
+"Morzywołek",
+"Paweł"
+],
+[
+"van Amsterdam",
+"Wouter"
+],
+[
+"Cinà",
+"Giovanni"
+],
+[
+"Hoogland",
+"Jeroen"
+],
+[
+"Keogh",
+"Ruth"
+],
+[
+"Krijthe",
+"Jesse H."
+],
+[
+"Magliacane",
+"Sara"
+],
+[
+"van Ommen",
+"Thijs"
+],
+[
+"Peek",
+"Niels"
+],
+[
+"Putter",
+"Hein"
+],
+[
+"van Smeden",
+"Maarten"
+],
+[
+"Sperrin",
+"Matthew"
+],
+[
+"Wang",
+"Junfeng"
+],
+[
+"Weir",
+"Daniala L."
+],
+[
+"Didelez",
+"Vanessa"
+],
+[
+"van Geloven",
+"Nan"
+]
+],
+"year": 2024,
+"title": "Risk-Based Decision Making: Estimands for Sequential Prediction Under Interventions",
+"venue": "Biometrical Journal",
+"volume": "66",
+"issue": "8",
+"page": "e70011",
+"type": "journal-article",
+"meta_source": "crossref",
+"preprint": false
+},
+{
+"key": "devericourt2026your",
+"origin": "v11",
+"sid": null,
+"doi": "10.1287/mnsc.2023.4791",
+"authors": [
+[
+"de Véricourt",
+"Francis"
+],
+[
+"Gurkan",
+"Huseyin"
+]
+],
+"year": 2026,
+"title": "Is Your Machine Better Than You? You May Never Know",
+"venue": "Management Science",
+"volume": "72",
+"issue": "1",
+"page": "558-574",
+"type": "journal-article",
+"meta_source": "crossref",
+"preprint": false
+},
+{
+"key": "gao2024selbald",
+"origin": "v11",
+"sid": null,
+"doi": "10.52202/079017-1295",
+"authors": [
+[
+"Gao",
+"Ruijiang"
+],
+[
+"Yin",
+"Mingzhang"
+],
+[
+"Saar-Tsechansky",
+"Maytal"
+]
+],
+"year": 2024,
+"title": "SEL-BALD: Deep Bayesian Active Learning with Selective Labels",
+"venue": "Advances in Neural Information Processing Systems",
+"volume": "37",
+"issue": "",
+"page": "40952-40975",
+"type": "journal-article",
+"meta_source": "crossref",
+"preprint": false
+},
+{
+"key": "prado2026jubilee",
+"origin": "v11",
+"sid": null,
+"doi": "10.48550/arXiv.2611.10972",
+"authors": [
+[
+"Prado",
+"Diego Silva"
+],
+[
+"de Jesus",
+"Tiago Amaral Penteado"
+],
+[
+"de Souza",
+"Bruno Caldas"
+],
+[
+"De Oliveira",
+"Cristiano Bevitori Maffia"
+]
+],
+"year": 2026,
+"title": "JUBILEE: A Benchmark Environment for Off-Policy Evaluation in Debt Collections",
+"venue": "arXiv",
+"volume": "",
+"issue": "",
+"page": "",
+"type": "posted-content",
+"meta_source": "arxiv",
+"preprint": true
+},
+{
+"key": "das2025cost",
+"origin": "v11",
+"sid": null,
+"doi": "10.48550/arXiv.2510.03734",
+"authors": [
+[
+"Das",
+"Nirjhar"
+],
+[
+"Sharma",
+"Mohit"
+],
+[
+"Nanavati",
+"Praharsh"
+],
+[
+"Shiragur",
+"Kirankumar"
+],
+[
+"Deshpande",
+"Amit"
+]
+],
+"year": 2025,
+"title": "Cost Efficient Fairness Audit Under Partial Feedback",
+"venue": "arXiv",
+"volume": "",
+"issue": "",
+"page": "",
+"type": "posted-content",
+"meta_source": "arxiv",
+"preprint": true
 }
 ]

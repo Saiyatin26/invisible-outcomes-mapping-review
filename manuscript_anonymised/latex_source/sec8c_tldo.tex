@@ -1,6 +1,30 @@
-\section{A proposed framework: TLDO}\label{sec:tldo}
+\section{TLDO: an ordered checklist}\label{sec:tldo}
 
-The methods reviewed here are well developed, but the questions that decide whether a method can be used at all, namely what is estimated, whether it is identified and whether the data support it, come before the choice of estimator. TLDO (trustworthy learning under decision-dependent observation; Fig.~\ref{fig:decision}) puts these questions in order. Its purpose is to prevent an estimate from being reported before it is known what is estimated, why it can be recovered and for whom. It is a conceptual proposal derived from the two taxonomy axes and the failure modes of Section~\ref{sec:failure}: step 2 guards against F4 and F5, steps 3 and 4 against F1 to F3, step 5 against F7 and step 7 against F6 (Table~\ref{tab:failure}). \emph{It has not been implemented, tested with users or validated experimentally, and we do not claim that following it improves performance.}
+The methods reviewed here are well developed, but the questions that decide whether a method can be used at all come before the choice of estimator: what is estimated, whether it can be recovered, and whether the data support it. TLDO (target, logging, data support, outcome evidence; Fig.~\ref{fig:decision}) puts these questions in order. Its purpose is to prevent an estimate from being reported before they are answered. Each step guards against failure modes of Section~\ref{sec:failure}: step 2 against F4 and F5, steps 3 and 4 against F1 to F3, step 5 against F7 and step 7 against F6. \emph{TLDO has not been tested with users. We do not claim that following it improves decisions or models.}
+
+\subsection{Relation to existing workflows}
+
+Starting from the estimand, checking identification and then estimating is not new. Table~\ref{tab:workflows} compares TLDO with the workflows on which it builds. All of them could be used for the problems of this review, and an analyst who applies the causal roadmap with care will ask most of the same questions. What TLDO adds is narrow: it starts from the decision that hid the outcome, it names the mechanism (axis A) that determines which later questions are critical, it treats the origin of the test outcomes as a separate step, and it returns to the first step after deployment because the new model changes the observation rule. It is best seen as an adaptation of estimand-first reasoning to decision-filtered data.
+
+\begin{table}[!tbp]
+\centering
+\caption{TLDO compared with established workflows. Entries describe the main emphasis of the cited source, not everything that the approach permits; author assessment}
+\label{tab:workflows}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{L{2.5cm} Y Y Y Y}
+\toprule
+Workflow & Starting point and estimand & Treatment of unobserved outcomes & Assumptions and sensitivity & Evaluating a model; after deployment \\
+\midrule
+Target trial emulation \citep{hernan2016using} & A hypothetical randomised trial; its protocol fixes the causal contrast & Through eligibility, time zero and follow-up & Exchangeability made explicit by comparison with the trial & Designed for effects of interventions, not for auditing a predictor; deployment not covered \\
+Causal roadmap \citep{petersen2014causal} & Scientific question, causal model and target quantity & Part of the causal model and the link to observed data & Identification is a separate step; interpretation depends on how credible the assumptions are & General; origin of test outcomes and redeployment are not separate steps \\
+Estimand-first analysis \citep{lundberg2021what} & Theoretical estimand, linked to an empirical estimand & Enters when the two estimands are linked & Assumptions of the link are stated and argued & General; not specific to prediction or deployment \\
+TARMOS for missing data \citep{lee2021framework} & A planned analysis and its estimand & Central: reasons for missing data are examined & Plausibility of missing-data assumptions; sensitivity analysis is planned & For observational studies; decisions as the cause of missingness are not singled out \\
+Off-policy evaluation \citep{dudik2014doubly,saito2021open} & Value of a target policy & Central: only the chosen action has an outcome & Propensities and overlap; estimators compared on randomised logs & Central for policies; mostly for logged propensities (A2) \\
+TLDO (this review) & The decision that hid the outcome; then the estimand & Central: mechanism A1--A5 is named first & Axis B; if none is credible, bounds, new data or a narrower claim & Origin of test outcomes is a separate step; loop back after deployment \\
+\bottomrule
+\end{tabularx}
+\end{table}
 
 \begin{figure}[!tbp]
 \centering
@@ -23,13 +47,13 @@ The methods reviewed here are well developed, but the questions that decide whet
 \draw[arr] ([yshift=-0.22cm]q.west |- s4.east) -- ++(-0.35,0) |- node[pos=0.8, above, font=\scriptsize]{yes} (s5.east);
 \draw[arr] (q)--node[right, font=\scriptsize]{no} (o); \draw[arr] (o.west) -- (s6.east);
 \end{tikzpicture}
-\caption{The TLDO framework (trustworthy learning under decision-dependent observation), a conceptual synthesis of this review's findings built on the two taxonomy axes. It is proposed by the review and has not been implemented or validated experimentally}
+\caption{The TLDO checklist (target, logging, data support, outcome evidence), built on the two taxonomy axes. It has not been tested with users}
 \label{fig:decision}
 \end{figure}
 
 \begin{table}[!tbp]
 \centering
-\caption{The seven steps of TLDO: question, required output and link to the taxonomy. Axis A is the observation mechanism and axis B the identifying assumption. Proposed by this review and not validated}
+\caption{The seven steps of TLDO: question, required output and link to the taxonomy. Axis A is the observation mechanism and axis B the identifying assumption. Proposed by this review and not tested with users}
 \label{tab:tldo}
 \footnotesize
 \begin{tabularx}{\textwidth}{L{2.5cm} Y Y L{3.0cm}}
@@ -47,16 +71,31 @@ Step & Question to answer & Output & Link to the taxonomy \\
 \end{tabularx}
 \end{table}
 
-Steps 1 and 2 describe the problem, steps 3 to 5 decide what can be claimed, and steps 6 and 7 produce and maintain the claim. Table~\ref{tab:tldo} gives the output of each step. The branch in Fig.~\ref{fig:decision} matters most: if no credible assumption or no support is available, the framework does not select a better estimator. It offers three alternatives, namely bounds, new data or a claim restricted to the observed population.
+Steps 1 and 2 describe the problem, steps 3 to 5 decide what can be claimed, and steps 6 and 7 produce and maintain the claim. Table~\ref{tab:tldo} gives the output of each step. The branch in Fig.~\ref{fig:decision} matters most: if no credible assumption or no support is available, the checklist does not select a better estimator. It offers three alternatives, namely bounds, new data or a claim restricted to the observed population.
 
-\paragraph{Worked example: credit approval.} The following numbers are invented to illustrate the steps; they are not results. A lender received 10\,000 applications, approved the 6000 with a score above a cut-off and observed 300 defaults among them (5\%). It wants to know how a new model would perform if the cut-off were lowered.
+\subsection{Constructed example: credit approval}
+
+The following numbers are invented to illustrate the steps; they are not results. A lender received 10\,000 applications, approved the 6000 with a score above a cut-off and observed 300 defaults among them (5\%). It wants to know how a new model would perform if the cut-off were lowered.
 \begin{description}
 \item[Step 1 (axis A).] Repayment is recorded only for approved applicants, so $R=\mathbf{1}\{D=1\}$. This is one-sided censoring (A1). If loan officers could override the score, the decision also depends on information that was not recorded.
 \item[Step 2 (estimand).] ``Accuracy on accepted applicants'' is not the target. The lender needs $\Prob(Y(1)=1)$, the probability of default if a loan were granted, first for all applicants and then for those who would be newly approved.
 \item[Step 3 (axis B).] B1 would require that approval depended only on recorded features. With officer overrides this is doubtful. B2 does not hold, because no approval probabilities were logged. B3 would need a variable that affects approval but not repayment. B4 and B5 remain available.
 \item[Step 4 (support).] Below the cut-off nobody was approved, so the propensity is zero there. Reweighting and doubly robust estimation cannot help in this region, and an outcome model would extrapolate.
 \item[Step 5 (evidence).] A test set of accepted applicants is ``selected sample only''. It supports claims about applicants above the cut-off and no others.
-\item[Step 6 (estimate).] Without further data, the bounds in~(\ref{eq:manski}) apply. The default rate for all applicants lies between $0.05\times0.60=3\%$ and $3\%+40\%=43\%$. The interval is as wide as the rejection rate and too wide for a decision. The lender therefore collects data (B5): among the 1000 applicants just below the cut-off it approves 50 at random, after ethical and regulatory review, and observes 6 defaults. The estimated default rate in this band is 12\% (exact 95\% confidence interval 5--24\%). Lowering the cut-off to include the band would give about $(300+120)/7000=6.0\%$ defaults among approved applicants, or 4.9--7.8\% over that interval. For the 3000 applicants further below, nothing has been learned: with 12\% in the band, the rate for all applicants is still only known to lie between 4.2\% and 34.2\%.
+\item[Step 6 (estimate).] Without further data, the bounds in~(\ref{eq:manski}) apply. The default rate for all applicants lies between $0.05\times0.60=3\%$ and $3\%+40\%=43\%$. The interval is as wide as the rejection rate and too wide for a decision. The lender therefore collects data (B5): among the 1000 applicants just below the cut-off it approves 50 at random, after ethical and regulatory review, and observes 6 defaults. The estimated default rate in this band is 12\% (exact 95\% confidence interval 5--24\%). Lowering the cut-off to include the band would give about $(300+120)/7000=6.0\%$ defaults among approved applicants, or 4.9--7.8\% over that interval. For the 3000 applicants further below, nothing has been learned: with 12\% in the band, the rate for all applicants is only known to lie between 4.2\% and 34.2\%, and between 3.5\% and 35.4\% when the sampling interval of the band is included.
 \item[Step 7 (audit and monitoring).] Error rates by group can be reported above the cut-off and, with wide intervals, in the band, but not below it. After deployment the new cut-off determines which repayments are seen next, so the lender keeps a small random share of approvals in the new boundary region and repeats the steps for the next model.
 \end{description}
 The claim that the evidence supports is therefore narrow: the cut-off can be lowered by one band with an estimated default rate of about 6\%. A statement about all applicants, or a comparison of models on accepted applicants alone, would not be justified. The example also shows why the order matters, since choosing a reject-inference algorithm first would have hidden the missing support behind a point estimate.
+
+\subsection{Illustration on public data}\label{sec:demo}
+
+The constructed example cannot show whether the steps expose an error in real data. We therefore applied them to the Coat dataset \citep{schnabel2016recommendations}, which has what most applications lack: besides 6960 ratings of coats that 290 users chose themselves, it contains 4640 ratings of coats drawn at random for the same users. The random ratings were read only after all other estimates had been computed. The script is in Online Resource~1.
+\begin{description}
+\item[Steps 1 and 2.] A rating is seen only if the user chose to give it (A3). The estimand is the share of all 87\,000 user--coat pairs that the user would rate 4 or 5.
+\item[Steps 3 and 4.] B1 would require that the choice depended only on the recorded user and coat features, which is doubtful, because people tend to rate what they like. The estimated propensities go down to 0.009, and weighting leaves an effective sample of 37\% of the ratings.
+\item[Step 5.] Without the random ratings, the evidence would be ``selected sample only''.
+\item[Step 6.] The self-selected ratings give 27.4\% (95\% confidence interval 25.4--29.2\%). Weighting lowers this to 21.7\% (19.1--24.3\%) and the doubly robust estimate is 22.1\% (19.4--24.4\%). Without any assumption, only 2.2--94.2\% can be stated. If the odds of liking an unrated coat were 1.25, 1.5 or 2 times lower than the weighted estimate implies, the share would be 18.9\%, 16.5\% or 13.4\%.
+\end{description}
+The random ratings give 18.5\% (16.4--20.5\%). Correction under B1 thus removed 60--65\% of the error of the naive estimate, but not all of it: both corrected estimates remain above the random-sample value. A moderate departure from B1 (a factor of 1.28) would explain the rest. A second estimand showed less: the mean absolute error of a simple rating model was 0.93 on the self-selected ratings, 0.96 after either correction and 0.97 on the random ratings, with overlapping intervals.
+
+The example supports one modest statement: in these data, step 6 without a sensitivity analysis would have reported a corrected value with unwarranted confidence. It is one small dataset, chosen because the truth is approximately known, and it concerns coats and not credit or care. It tests the reasoning behind steps 3 to 6 and not whether analysts who use TLDO do better than those who do not. A comparison of that kind, and a replication on the lending experiment described in Section~\ref{sec:evidence}, would be the next step.

@@ -9,3 +9,11 @@
 7. **Foundational works.** 55 well-known works were checked against Crossref and arXiv (`seed_verification*.csv`); 28 were eligible and 18 of these had not been retrieved by the database search.
 8. **Coverage diagnostics (12 December 2026).** `QA/search_diagnostics_v8.txt` shows how the foundational works are indexed in OpenAlex and how many arXiv hits for 14 phrases were already among the records. Its "by citation only" counts also include background references added later. No study was added from this check.
 9. **Supplementary search (16 December 2026).** Four vocabularies missing from the main search (`vocab_check_v9.py`): 150 hits, 141 distinct titles, 12 of them already retrieved. The 129 others were merged (9 further versions) or screened on title and abstract (110 included, 10 excluded). Sixteen of the 110 had entered through citation searching (14) or as background (2) and were moved to the database set. Totals: 3,204 retrieved, 2,745 unique, 681 coded, 904 included.
+
+## Second search (18 December 2026, version 11)
+
+- The queries in `scripts_v11/strategy.py` were run in OpenAlex (expansion terms) and Semantic Scholar (all terms); each run is in `data_v11/search_logs/`. Scopus was exported once (16 December 2026) for the reject-inference query only. The remaining Scopus queries are written out but have not been run.
+- 10,868 records became 5,757 works; `data_v11/dedup_crosswalk.csv` maps each record to its work. Scopus rows hold identifiers only.
+- `screening_v11.csv` gives the decision for each of the 3,016 works of the second round. The decisions were made by a classifier and an AI assistant; no person has checked them.
+- Five exclusions of the first round were reversed, one study counted twice was merged, and eleven works were merged as further versions of included studies. An earlier statement about recall of foundational works (10 of 28) could not be reproduced and was replaced by a check against 40 listed works.
+- The analysis files were not registered in advance; terms were added after the first results were known.

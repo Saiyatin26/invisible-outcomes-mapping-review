@@ -1,0 +1,31 @@
+Human check of the second search round: 200 papers
+
+Two people fill in one file each. Best: people who are not authors, or at least one who is not an author.
+
+HOW TO DO IT
+1. Work alone. Do not compare answers until both files are finished.
+2. Do not use an AI tool. Do not open the key file, the repository or the paper's data.
+3. Read the title and abstract. If there is no abstract, use the link or judge from the title.
+4. Fill in the yellow cells. Write the reason in your own words. 'unsure' is a valid answer.
+5. Expect about six hours. You can stop and continue on another day.
+
+INCLUDE: YES, IF ALL ARE TRUE
+- It is about learning, evaluation, auditing or decision-making where WHICH OUTCOMES ARE SEEN depends on a decision or policy.
+- It makes a technical, methodological, theoretical or empirical contribution. Datasets, benchmarks, reviews and tutorials count.
+- It is peer-reviewed, or a public preprint with an abstract.
+
+INCLUDE: NO. CHOOSE THE REASON
+E1  Outcomes are missing for a reason that is not a decision, or the paper is about another problem. Also: only optimising decision-dependent distributions; popularity bias alone; demand censored by stock; online regret without an observation problem.
+E2  Non-technical commentary.
+E3  Thesis, or not peer-reviewed and without an abstract.
+E4  No abstract and the title is too unclear, or not in English.
+E5  Off-policy evaluation for sequential reinforcement learning.
+
+MECHANISM (ONLY IF YES). TAKE THE FIRST THAT FITS
+A5  Repeated deployment is central: the model's decisions change its own future data.
+A4  The decision (for example a treatment) changes the outcome, and the goal is to predict the outcome under a chosen treatment.
+A3  What is seen depends on exposure or users' own choices (clicks, ratings, conversions, position).
+A1  Yes/no decision, and the outcome is seen for one side only (repayment only for approved loans).
+A2  One of several actions was chosen and only its result is seen (logged bandit feedback, policy learning), including the value of a ranking policy from logged probabilities.
+
+The files contain abstracts. Keep them inside the team.

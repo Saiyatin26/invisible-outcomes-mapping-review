@@ -30,7 +30,7 @@ C = [  # (description, recomputed, recorded value)
  ("records retrieved", raw, 3204), ("unique records", uniq, 2745), ("duplicates", raw - uniq, 459), ("title-stage exclusions", uniq - len(ab), 1995),
  ("abstracts screened", len(ab), 750), ("abstract-stage exclusions", len(ex), 69), ("E1-E5", [ec[f"E{i}"] for i in range(1, 6)], [26, 6, 19, 4, 14]),
  ("coded studies", len(rows), 681), ("backward / forward / foundational", [org["snowball"], org["forward"], org["seed"] + org["seed-arxiv"]], [64, 141, 18]),
- ("included studies", sum(v for o, v in org.items() if o not in ("excluded-v3", "background", "duplicate-v8", "duplicate-v10")), 904),
+ ("included studies", sum(v for o, v in org.items() if o not in ("v11", "excluded-v3", "background", "duplicate-v8", "duplicate-v10")), 904),
  ("mechanisms A1-A5", [A[f"A{i}"] for i in range(1, 6)], [113, 220, 295, 23, 30]), ("studies with stated or implied assumption", len(det), 489),
  ("assumption shares B1-B5 (%)", [pct(B[f"B{i}"], len(det)) for i in range(1, 6)], [36, 34, 10, 4, 16]),
  ("A1 on B1", share("A1", "B1"), (70, 39)), ("A2 on B2", share("A2", "B2"), (206, 77)), ("A3 on B1", share("A3", "B1"), (192, 65)),

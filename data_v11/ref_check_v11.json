@@ -1,0 +1,1222 @@
+{
+ "preprints": [
+  [
+   "agarwal2023causal",
+   [],
+   null
+  ],
+  [
+   "aminian2022semi",
+   [],
+   null
+  ],
+  [
+   "amrani2026hard",
+   [],
+   null
+  ],
+  [
+   "amrani2026reject",
+   [],
+   null
+  ],
+  [
+   "aouali2023exponential",
+   [],
+   null
+  ],
+  [
+   "bai2024intope",
+   [],
+   null
+  ],
+  [
+   "bakker2024simpler",
+   [],
+   null
+  ],
+  [
+   "barnatchez2026debiased",
+   [],
+   null
+  ],
+  [
+   "bechavod2023individually",
+   [],
+   null
+  ],
+  [
+   "bechavod2019equal",
+   [],
+   null
+  ],
+  [
+   "biswas2026adaptive",
+   [],
+   null
+  ],
+  [
+   "bottou2013counterfactual",
+   [],
+   null
+  ],
+  [
+   "buchholz2022off",
+   [],
+   null
+  ],
+  [
+   "chandak2025context",
+   [],
+   null
+  ],
+  [
+   "chang2024biased",
+   [],
+   null
+  ],
+  [
+   "chen2024identifiability",
+   [],
+   null
+  ],
+  [
+   "chen2024performative",
+   [],
+   null
+  ],
+  [
+   "chen2025learning",
+   [],
+   null
+  ],
+  [
+   "chen2026generated",
+   [],
+   null
+  ],
+  [
+   "choi2026amortized",
+   [],
+   null
+  ],
+  [
+   "coston2020runtime",
+   [],
+   null
+  ],
+  [
+   "coston2021characterizing",
+   [],
+   null
+  ],
+  [
+   "dearteaga2018learning",
+   [],
+   null
+  ],
+  [
+   "dong2026early",
+   [],
+   null
+  ],
+  [
+   "douglas2026logging",
+   [],
+   null
+  ],
+  [
+   "ensign2018runaway",
+   [],
+   null
+  ],
+  [
+   "farina2026stability",
+   [],
+   null
+  ],
+  [
+   "felicioni2024automated",
+   [],
+   null
+  ],
+  [
+   "felicioni2026variance",
+   [],
+   null
+  ],
+  [
+   "fybish2026predictions",
+   [],
+   null
+  ],
+  [
+   "gohar2025long",
+   [],
+   null
+  ],
+  [
+   "guerdan2024predictive",
+   [],
+   null
+  ],
+  [
+   "guha2025off",
+   [],
+   null
+  ],
+  [
+   "hu2023inclusive",
+   [],
+   null
+  ],
+  [
+   "huang2026debiasing",
+   [],
+   null
+  ],
+  [
+   "huh2026variational",
+   [],
+   null
+  ],
+  [
+   "iguchi2026adaptive",
+   [],
+   null
+  ],
+  [
+   "jain2026high",
+   [],
+   null
+  ],
+  [
+   "jakimov2023unbiased",
+   [],
+   null
+  ],
+  [
+   "jeong2026label",
+   [],
+   null
+  ],
+  [
+   "jeunen2023offline",
+   [],
+   null
+  ],
+  [
+   "jeunen2019overview",
+   [],
+   null
+  ],
+  [
+   "jia2024cramming",
+   [],
+   null
+  ],
+  [
+   "jiang2021learning",
+   [],
+   null
+  ],
+  [
+   "jiang2023esmc",
+   [],
+   null
+  ],
+  [
+   "kallus2018balanced",
+   [],
+   null
+  ],
+  [
+   "kallus2018confounding",
+   [],
+   null
+  ],
+  [
+   "kallus2018residual",
+   [],
+   null
+  ],
+  [
+   "kato2020off",
+   [],
+   null
+  ],
+  [
+   "kato2023automatic",
+   [],
+   null
+  ],
+  [
+   "keswani2024fair",
+   [],
+   null
+  ],
+  [
+   "khan2024inference",
+   [],
+   null
+  ],
+  [
+   "khan2024off",
+   [],
+   null
+  ],
+  [
+   "yao2026ss",
+   [],
+   null
+  ],
+  [
+   "kilbertus2020fair",
+   [],
+   null
+  ],
+  [
+   "kim2026don",
+   [],
+   null
+  ],
+  [
+   "kishimoto2026offline",
+   [],
+   null
+  ],
+  [
+   "kiyohara2024assessing",
+   [],
+   null
+  ],
+  [
+   "kiyohara2025prompt",
+   [],
+   null
+  ],
+  [
+   "krause2024relevance",
+   [],
+   null
+  ],
+  [
+   "lee2022off",
+   [],
+   null
+  ],
+  [
+   "lee2026offline",
+   [],
+   null
+  ],
+  [
+   "lefortier2016large",
+   [],
+   null
+  ],
+  [
+   "li2026puid",
+   [],
+   null
+  ],
+  [
+   "li2026you",
+   [],
+   null
+  ],
+  [
+   "li2014minimax",
+   [],
+   null
+  ],
+  [
+   "li2023stabledr",
+   [],
+   null
+  ],
+  [
+   "liu2018delayed",
+   [
+    [
+     "10.24963/ijcai.2019/862",
+     "Delayed Impact of Fair Machine Learning",
+     [
+      "Liu",
+      "Dean"
+     ],
+     2019,
+     "Proceedings of the Twenty-Eighth International Joint Conference on Artificial Intelligence",
+     null,
+     "6196-6200",
+     "proceedings-article"
+    ]
+   ],
+   null
+  ],
+  [
+   "liu2019triply",
+   [],
+   null
+  ],
+  [
+   "liu2026identification",
+   [],
+   null
+  ],
+  [
+   "lyu2023entire",
+   [],
+   null
+  ],
+  [
+   "malmir2026ips",
+   [],
+   null
+  ],
+  [
+   "mandyam2026april",
+   [],
+   null
+  ],
+  [
+   "mandyam2026candor",
+   [],
+   null
+  ],
+  [
+   "mansouri2026hidden",
+   [],
+   null
+  ],
+  [
+   "mansoury2021unbiased",
+   [],
+   null
+  ],
+  [
+   "mansoury2022exposure",
+   [],
+   null
+  ],
+  [
+   "mendlerdunner2020stochastic",
+   [],
+   null
+  ],
+  [
+   "miller2021outside",
+   [],
+   null
+  ],
+  [
+   "mishler2022fair",
+   [],
+   null
+  ],
+  [
+   "montanari2026learning",
+   [],
+   null
+  ],
+  [
+   "mykhaylov2019three",
+   [],
+   null
+  ],
+  [
+   "naradowsky2020machine",
+   [],
+   null
+  ],
+  [
+   "narita2018efficient",
+   [
+    [
+     "10.1609/aaai.v33i01.33014634",
+     "Efficient Counterfactual Learning from Bandit Feedback",
+     [
+      "Narita",
+      "Yasui"
+     ],
+     2019,
+     "Proceedings of the AAAI Conference on Artificial Intelligence",
+     "33",
+     "4634-4641",
+     "journal-article"
+    ]
+   ],
+   null
+  ],
+  [
+   "narita2022off",
+   [],
+   null
+  ],
+  [
+   "oganisian2024bayesian",
+   [],
+   null
+  ],
+  [
+   "okamura2026recommendation",
+   [],
+   null
+  ],
+  [
+   "pan2021correcting",
+   [],
+   null
+  ],
+  [
+   "perdomo2020performative",
+   [],
+   null
+  ],
+  [
+   "pombal2022prisoners",
+   [],
+   null
+  ],
+  [
+   "radwan2024counterfactual",
+   [],
+   null
+  ],
+  [
+   "raman2023apple",
+   [],
+   null
+  ],
+  [
+   "rateike2026algorithmic",
+   [],
+   null
+  ],
+  [
+   "ribeiro2025balancing",
+   [],
+   null
+  ],
+  [
+   "saito2022off",
+   [],
+   null
+  ],
+  [
+   "saito2021open",
+   [],
+   null
+  ],
+  [
+   "saito2023off",
+   [],
+   null
+  ],
+  [
+   "sakhi2020improving",
+   [],
+   null
+  ],
+  [
+   "schnabel2016recommendations",
+   [],
+   null
+  ],
+  [
+   "schubert2026target",
+   [],
+   null
+  ],
+  [
+   "schweisthal2026efficient",
+   [],
+   null
+  ],
+  [
+   "shen2024wasserstein",
+   [],
+   null
+  ],
+  [
+   "shen2026learning",
+   [],
+   null
+  ],
+  [
+   "song2022towards",
+   [],
+   null
+  ],
+  [
+   "spear2026kernel",
+   [],
+   null
+  ],
+  [
+   "steging2026confronting",
+   [],
+   null
+  ],
+  [
+   "stoecker2025bias",
+   [],
+   null
+  ],
+  [
+   "su2018cab",
+   [],
+   null
+  ],
+  [
+   "su2019doubly",
+   [],
+   null
+  ],
+  [
+   "sun2023off",
+   [],
+   null
+  ],
+  [
+   "swaminathan2015crm",
+   [],
+   null
+  ],
+  [
+   "swaminathan2017slate",
+   [],
+   null
+  ],
+  [
+   "takahashi2025off",
+   [],
+   null
+  ],
+  [
+   "tamano2025dolce",
+   [],
+   null
+  ],
+  [
+   "tanaka2026off",
+   [],
+   null
+  ],
+  [
+   "upadhyay2020online",
+   [],
+   null
+  ],
+  [
+   "valdrighi2026long",
+   [],
+   null
+  ],
+  [
+   "valdrighi2026performative",
+   [],
+   null
+  ],
+  [
+   "vangara2024contextual",
+   [],
+   null
+  ],
+  [
+   "vlassis2021off",
+   [],
+   null
+  ],
+  [
+   "vollenweider2025learning",
+   [],
+   null
+  ],
+  [
+   "wan2025pac",
+   [],
+   null
+  ],
+  [
+   "wang2017optimal",
+   [],
+   null
+  ],
+  [
+   "wang2019equal",
+   [],
+   null
+  ],
+  [
+   "han2025off",
+   [],
+   null
+  ],
+  [
+   "wang2026causalrm",
+   [],
+   null
+  ],
+  [
+   "wang2026unbiased",
+   [],
+   null
+  ],
+  [
+   "wei2020optimal",
+   [],
+   null
+  ],
+  [
+   "wei2025learning",
+   [],
+   null
+  ],
+  [
+   "xiang2026budgeted",
+   [],
+   null
+  ],
+  [
+   "xiang2026offline",
+   [],
+   null
+  ],
+  [
+   "xie2018off",
+   [],
+   null
+  ],
+  [
+   "xu2023dpr",
+   [],
+   null
+  ],
+  [
+   "yang2024generalization",
+   [],
+   null
+  ],
+  [
+   "yuan2026learning",
+   [],
+   null
+  ],
+  [
+   "zenati2025counterfactual",
+   [],
+   null
+  ],
+  [
+   "zhu2026weighting",
+   [],
+   null
+  ],
+  [
+   "zhu2023causal",
+   [],
+   null
+  ]
+ ],
+ "new": {
+  "10.1093/aje/kwv254": {
+   "title": [
+    "Using Big Data to Emulate a Target Trial When a Randomized Trial Is Not Available: Table 1."
+   ],
+   "container-title": [
+    "American Journal of Epidemiology"
+   ],
+   "volume": "183",
+   "issue": "8",
+   "page": "758-764",
+   "article-number": null,
+   "issued": {
+    "date-parts": [
+     [
+      2016,
+      3,
+      18
+     ]
+    ]
+   },
+   "type": "journal-article",
+   "author": [
+    [
+     "Hernán",
+     "Miguel A."
+    ],
+    [
+     "Robins",
+     "James M."
+    ]
+   ]
+  },
+  "10.1097/ede.0000000000000078": {
+   "title": [
+    "Causal Models and Learning from Data"
+   ],
+   "container-title": [
+    "Epidemiology"
+   ],
+   "volume": "25",
+   "issue": "3",
+   "page": "418-426",
+   "article-number": null,
+   "issued": {
+    "date-parts": [
+     [
+      2014,
+      5
+     ]
+    ]
+   },
+   "type": "journal-article",
+   "author": [
+    [
+     "Petersen",
+     "Maya L."
+    ],
+    [
+     "van der Laan",
+     "Mark J."
+    ]
+   ]
+  },
+  "10.1177/00031224211004187": {
+   "title": [
+    "What Is Your Estimand? Defining the Target Quantity Connects Statistical Evidence to Theory"
+   ],
+   "container-title": [
+    "American Sociological Review"
+   ],
+   "volume": "86",
+   "issue": "3",
+   "page": "532-565",
+   "article-number": null,
+   "issued": {
+    "date-parts": [
+     [
+      2021,
+      6
+     ]
+    ]
+   },
+   "type": "journal-article",
+   "author": [
+    [
+     "Lundberg",
+     "Ian"
+    ],
+    [
+     "Johnson",
+     "Rebecca"
+    ],
+    [
+     "Stewart",
+     "Brandon M."
+    ]
+   ]
+  },
+  "10.1057/jors.2013.55": {
+   "title": [
+    "Selection bias in credit scorecard evaluation"
+   ],
+   "container-title": [
+    "Journal of the Operational Research Society"
+   ],
+   "volume": "65",
+   "issue": "3",
+   "page": "408-415",
+   "article-number": null,
+   "issued": {
+    "date-parts": [
+     [
+      2014,
+      3
+     ]
+    ]
+   },
+   "type": "journal-article",
+   "author": [
+    [
+     "Hand",
+     "David J"
+    ],
+    [
+     "Adams",
+     "Niall M"
+    ]
+   ]
+  },
+  "10.7326/annals-24-00279": {
+   "title": [
+    "The Risks of Risk Assessment: Causal Blind Spots When Using Prediction Models for Treatment Decisions"
+   ],
+   "container-title": [
+    "Annals of Internal Medicine"
+   ],
+   "volume": "178",
+   "issue": "9",
+   "page": "1326-1333",
+   "article-number": null,
+   "issued": {
+    "date-parts": [
+     [
+      2025,
+      9
+     ]
+    ]
+   },
+   "type": "journal-article",
+   "author": [
+    [
+     "van Geloven",
+     "Nan"
+    ],
+    [
+     "Keogh",
+     "Ruth H."
+    ],
+    [
+     "van Amsterdam",
+     "Wouter"
+    ],
+    [
+     "Cinà",
+     "Giovanni"
+    ],
+    [
+     "Krijthe",
+     "Jesse H."
+    ],
+    [
+     "Peek",
+     "Niels"
+    ],
+    [
+     "Luijken",
+     "Kim"
+    ],
+    [
+     "Magliacane",
+     "Sara"
+    ],
+    [
+     "Morzywołek",
+     "Paweł"
+    ],
+    [
+     "van Ommen",
+     "Thijs"
+    ],
+    [
+     "Putter",
+     "Hein"
+    ],
+    [
+     "Sperrin",
+     "Matthew"
+    ],
+    [
+     "Wang",
+     "Junfeng"
+    ],
+    [
+     "Weir",
+     "Daniala L."
+    ],
+    [
+     "Didelez",
+     "Vanessa"
+    ]
+   ]
+  },
+  "10.52202/079017-1295": {
+   "title": [
+    "SEL-BALD: Deep Bayesian Active Learning with Selective Labels"
+   ],
+   "container-title": [
+    "Advances in Neural Information Processing Systems 37"
+   ],
+   "volume": null,
+   "issue": null,
+   "page": "40952-40975",
+   "article-number": null,
+   "issued": {
+    "date-parts": [
+     [
+      2024
+     ]
+    ]
+   },
+   "type": "proceedings-article",
+   "author": [
+    [
+     "Gao",
+     "Ruijiang"
+    ],
+    [
+     "Yin",
+     "Mingzhang"
+    ],
+    [
+     "Saar-Tsechansky",
+     "Maytal"
+    ]
+   ]
+  },
+  "10.1287/mnsc.2023.4791": {
+   "title": [
+    "Is Your Machine Better Than You? You May Never Know"
+   ],
+   "container-title": [
+    "Management Science"
+   ],
+   "volume": "72",
+   "issue": "1",
+   "page": "558-574",
+   "article-number": null,
+   "issued": {
+    "date-parts": [
+     [
+      2026,
+      1
+     ]
+    ]
+   },
+   "type": "journal-article",
+   "author": [
+    [
+     "de Véricourt",
+     "Francis"
+    ],
+    [
+     "Gurkan",
+     "Huseyin"
+    ]
+   ]
+  },
+  "10.1002/bimj.70011": {
+   "title": [
+    "Risk‐Based Decision Making: Estimands for Sequential Prediction Under Interventions"
+   ],
+   "container-title": [
+    "Biometrical Journal"
+   ],
+   "volume": "66",
+   "issue": "8",
+   "page": null,
+   "article-number": "e70011",
+   "issued": {
+    "date-parts": [
+     [
+      2024,
+      11,
+      28
+     ]
+    ]
+   },
+   "type": "journal-article",
+   "author": [
+    [
+     "Luijken",
+     "Kim"
+    ],
+    [
+     "Morzywołek",
+     "Paweł"
+    ],
+    [
+     "van Amsterdam",
+     "Wouter"
+    ],
+    [
+     "Cinà",
+     "Giovanni"
+    ],
+    [
+     "Hoogland",
+     "Jeroen"
+    ],
+    [
+     "Keogh",
+     "Ruth"
+    ],
+    [
+     "Krijthe",
+     "Jesse H."
+    ],
+    [
+     "Magliacane",
+     "Sara"
+    ],
+    [
+     "van Ommen",
+     "Thijs"
+    ],
+    [
+     "Peek",
+     "Niels"
+    ],
+    [
+     "Putter",
+     "Hein"
+    ],
+    [
+     "van Smeden",
+     "Maarten"
+    ],
+    [
+     "Sperrin",
+     "Matthew"
+    ],
+    [
+     "Wang",
+     "Junfeng"
+    ],
+    [
+     "Weir",
+     "Daniala L."
+    ],
+    [
+     "Didelez",
+     "Vanessa"
+    ],
+    [
+     "van Geloven",
+     "Nan"
+    ]
+   ]
+  },
+  "10.3389/fepid.2024.1326306": {
+   "title": [
+    "Making predictions under interventions: a case study from the PREDICT-CVD cohort in New Zealand primary care"
+   ],
+   "container-title": [
+    "Frontiers in Epidemiology"
+   ],
+   "volume": "4",
+   "issue": null,
+   "page": null,
+   "article-number": "1326306",
+   "issued": {
+    "date-parts": [
+     [
+      2024,
+      4,
+      3
+     ]
+    ]
+   },
+   "type": "journal-article",
+   "author": [
+    [
+     "Lin",
+     "Lijing"
+    ],
+    [
+     "Poppe",
+     "Katrina"
+    ],
+    [
+     "Wood",
+     "Angela"
+    ],
+    [
+     "Martin",
+     "Glen P."
+    ],
+    [
+     "Peek",
+     "Niels"
+    ],
+    [
+     "Sperrin",
+     "Matthew"
+    ]
+   ]
+  },
+  "10.1016/j.jclinepi.2021.01.008": {
+   "title": [
+    "Framework for the treatment and reporting of missing data in observational studies: The Treatment And Reporting of Missing data in Observational Studies framework"
+   ],
+   "container-title": [
+    "Journal of Clinical Epidemiology"
+   ],
+   "volume": "134",
+   "issue": null,
+   "page": "79-88",
+   "article-number": null,
+   "issued": {
+    "date-parts": [
+     [
+      2021,
+      6
+     ]
+    ]
+   },
+   "type": "journal-article",
+   "author": [
+    [
+     "Lee",
+     "Katherine J."
+    ],
+    [
+     "Tilling",
+     "Kate M."
+    ],
+    [
+     "Cornish",
+     "Rosie P."
+    ],
+    [
+     "Little",
+     "Roderick J.A."
+    ],
+    [
+     "Bell",
+     "Melanie L."
+    ],
+    [
+     "Goetghebeur",
+     "Els"
+    ],
+    [
+     "Hogan",
+     "Joseph W."
+    ],
+    [
+     "Carpenter",
+     "James R."
+    ]
+   ]
+  },
+  "10.32604/cmc.2026.084278": {
+   "title": [
+    "A Comprehensive Review of Rating Imputation in Recommender Systems: From Data Completion to Inference-Oriented Missing-Data Estimation"
+   ],
+   "container-title": [
+    "Computers, Materials &amp; Continua"
+   ],
+   "volume": "89",
+   "issue": "2",
+   "page": "1-10",
+   "article-number": null,
+   "issued": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   },
+   "type": "journal-article",
+   "author": [
+    [
+     "Zheng",
+     "Yong"
+    ]
+   ]
+  }
+ }
+}

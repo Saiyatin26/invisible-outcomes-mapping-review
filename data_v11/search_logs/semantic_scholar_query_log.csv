@@ -1,0 +1,31 @@
+id,group,layer,query,years,started,finished,status,total_reported,records_retrieved,difference,duplicate_ids,pages,attempts,removed_not_literal,kept,no_abstract
+G1c,G1,core,"(""selective labels"" | ""selectively labeled"" | ""selective feedback"" | ""missing outcomes"" | ""unobserved outcomes"" | ""one-sided feedback"" | ""censored feedback"") + (""machine learning"" | algorithm | classifier | decision)",2010-2026,2026-12-18T16:18:51,2026-12-18T16:19:03,OK,372,372,0,0,1,3,0,372,100
+G2c,G2,core,"(""reject inference"" | ""rejected applicants"" | ""selection bias"") + (""credit scoring"" | lending | loan | ""credit risk"")",2010-2026,2026-12-18T16:19:03,2026-12-18T16:19:08,OK,409,409,0,0,1,1,0,409,230
+G3c,G3,core,"(""missing not at random"" | ""exposure bias"") + (recommender | recommendation | ""implicit feedback"" | ratings)",2010-2026,2026-12-18T16:19:08,2026-12-18T16:19:11,OK,371,371,0,0,1,1,0,371,82
+G3d,G3,core,"(""selection bias"") + (recommender | recommendation | ""collaborative filtering"" | ""implicit feedback"")",2010-2026,2026-12-18T16:19:11,2026-12-18T16:20:40,OK,2762,2762,0,0,3,9,1888,874,6
+G4c,G4,core,"(""off-policy evaluation"" | ""counterfactual evaluation"" | ""off-policy learning"" | ""bandit feedback"") + (""contextual bandit"" | ""logged data"" | ""logging policy"" | recommendation | ranking)",2010-2026,2026-12-18T16:20:40,2026-12-18T16:20:46,OK,373,373,0,0,1,2,0,373,51
+G4d,G4,core,"(""counterfactual risk minimization"" | ""logged bandit feedback"")",2010-2026,2026-12-18T16:20:46,2026-12-18T16:20:50,OK,47,47,0,0,1,2,0,47,12
+G5c,G5,core,"(""treatment paradox"" | ""treatment-masked"" | ""label indeterminacy"" | ""confounding by indication"" | ""counterfactual prediction"") + (""machine learning"" | ""prediction model"" | ""risk prediction"")",2010-2026,2026-12-18T16:20:50,2026-12-18T16:21:00,OK,152,152,0,0,1,3,0,152,27
+G6c,G6,core,"(""performative prediction"")",2010-2026,2026-12-18T16:21:00,2026-12-18T16:21:11,OK,1690,1690,0,0,2,3,1591,99,7
+G6d,G6,core,"(""runaway feedback"")",2010-2026,2026-12-18T16:21:11,2026-12-18T16:21:13,OK,23,23,0,0,1,1,0,23,9
+G6e,G6,core,"(""feedback loop"") + (""selective labels"" | ""predictive policing"" | ""label bias"" | lending)",2010-2026,2026-12-18T16:21:13,2026-12-18T16:21:15,OK,180,180,0,0,1,1,0,180,84
+G7c,G7,core,"(""selective labels"" | ""missing outcomes"" | ""unobserved outcomes"" | ""counterfactual risk assessment"") + (fairness)",2010-2026,2026-12-18T16:21:15,2026-12-18T16:22:29,OK,27,27,0,0,1,7,0,27,4
+G8a,G8,supplementary,"(""unbiased learning to rank"" | ""counterfactual learning to rank"")",2010-2026,2026-12-18T16:22:29,2026-12-18T16:22:32,OK,99,99,0,0,1,1,5,94,8
+G8b,G8,supplementary,"(""delayed feedback"") + (""conversion rate"")",2010-2026,2026-12-18T16:22:32,2026-12-18T16:22:34,OK,38,38,0,0,1,1,3,35,0
+G8c,G8,supplementary,"(""apple tasting"") + (learning | feedback)",2010-2026,2026-12-18T16:22:34,2026-12-18T16:22:36,OK,11,11,0,0,1,1,5,6,0
+G1x,G1,expansion,"(""verification bias"") + (""machine learning"" | algorithm | classifier | prediction)",2010-2026,2026-12-18T16:22:36,2026-12-18T16:22:39,OK,68,68,0,0,1,1,31,37,0
+G1y,G1,expansion,"(""partial feedback"") + (classification | learning)",2010-2026,2026-12-18T16:22:39,2026-12-18T16:22:41,OK,158,158,0,0,1,1,36,122,15
+G2x,G2,expansion,"(""sample selection"" | ""rejected applications"" | ""rejected loans"") + (""credit scoring"" | ""credit risk"")",2010-2026,2026-12-18T16:22:41,2026-12-18T16:22:43,OK,114,114,0,0,1,1,63,51,8
+G3x,G3,expansion,"(""unbiased recommendation"" | ""debiased recommendation"" | ""inverse propensity"" | debiasing) + (recommender | recommendation)",2010-2026,2026-12-18T16:22:43,2026-12-18T16:22:50,OK,823,823,0,0,1,2,266,557,40
+G3y,G3,expansion,"(""missing not at random"") + (""matrix completion"")",2010-2026,2026-12-18T16:22:50,2026-12-18T16:22:52,OK,25,25,0,0,1,1,11,14,0
+G3z,G3,expansion,"(""selection bias"") + (""conversion rate"" | ""click-through rate"")",2010-2026,2026-12-18T16:22:52,2026-12-18T16:23:09,OK,127,127,0,0,1,4,37,90,0
+G3w,G3,expansion,"(""position bias"") + (click | ""implicit feedback"")",2010-2026,2026-12-18T16:23:09,2026-12-18T16:23:12,OK,140,140,0,0,1,1,33,107,5
+G4x,G4,expansion,"(""off-policy evaluation"" | ""off-policy estimation"" | ""offline policy evaluation"" | ""off-policy learning"") + (bandit | ""inverse propensity"" | ""importance weighting"" | ""doubly robust"")",2010-2026,2026-12-18T16:23:12,2026-12-18T16:23:15,OK,285,285,0,0,1,1,38,247,10
+G4y,G4,expansion,"(""counterfactual learning"" | ""offline evaluation"") + (bandit | logged | ranking)",2010-2026,2026-12-18T16:23:15,2026-12-18T16:23:18,OK,359,359,0,0,1,1,97,262,6
+G4z,G4,expansion,"(""offline contextual bandit"" | ""offline contextual bandits"" | ""empirical welfare maximization"")",2010-2026,2026-12-18T16:23:18,2026-12-18T16:23:19,OK,55,55,0,0,1,1,8,47,8
+G4w,G4,expansion,"(""policy learning"") + (""observational data"")",2010-2026,2026-12-18T16:23:19,2026-12-18T16:23:22,OK,63,63,0,0,1,1,13,50,1
+G5x,G5,expansion,"(""prediction under intervention"" | ""prediction under interventions"" | ""predictions under interventions"" | ""predictions under intervention"" | ""treatment drop-in"")",2010-2026,2026-12-18T16:23:22,2026-12-18T16:23:29,OK,461,461,0,0,1,2,438,23,2
+G6x,G6,expansion,"(""feedback loop"" | ""feedback loops"") + (""recommender systems"" | ""recommender system"")",2010-2026,2026-12-18T16:23:29,2026-12-18T16:23:32,OK,189,189,0,0,1,1,20,169,4
+G6y,G6,expansion,"(""outcome performativity"" | ""algorithmic confounding"")",2010-2026,2026-12-18T16:23:32,2026-12-18T16:23:50,OK,349,349,0,0,1,4,342,7,1
+G7x,G7,expansion,"(""label bias"" | ""sample selection bias"" | ""risk assessment instruments"") + (fairness)",2010-2026,2026-12-18T16:23:50,2026-12-18T16:23:52,OK,118,118,0,0,1,1,54,64,3
+P2,G2,probe,"(""reject inference"" | ""rejected applicants"")",2010-2026,2026-12-18T16:23:52,2026-12-18T16:23:55,OK,276,276,0,0,1,1,0,276,140

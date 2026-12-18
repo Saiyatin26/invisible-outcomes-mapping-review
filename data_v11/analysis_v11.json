@@ -1,0 +1,2005 @@
+{
+ "overlap_all": {
+  "OpenAlex + Semantic Scholar": 2862,
+  "OpenAlex": 1407,
+  "OpenAlex + Scopus": 19,
+  "OpenAlex + Semantic Scholar + Scopus": 111,
+  "Semantic Scholar": 1348,
+  "Semantic Scholar + Scopus": 3,
+  "Scopus": 7
+ },
+ "overlap_eligible": {
+  "OpenAlex + Semantic Scholar": 927,
+  "OpenAlex": 89,
+  "OpenAlex + Scopus": 3,
+  "OpenAlex + Semantic Scholar + Scopus": 44,
+  "Semantic Scholar": 63,
+  "Scopus": 2
+ },
+ "db_OpenAlex": {
+  "works": 4399,
+  "eligible": 1063,
+  "exclusive": 1407,
+  "exclusive_eligible": 89,
+  "doi": [
+   93.7,
+   93.0,
+   94.4
+  ],
+  "abstract": [
+   89.1,
+   88.2,
+   90.0
+  ],
+  "years": {
+   "2021": 272,
+   "2018": 161,
+   "2022": 313,
+   "2014": 83,
+   "2010": 70,
+   "2020": 249,
+   "2012": 83,
+   "2019": 180,
+   "2015": 89,
+   "2013": 76,
+   "2016": 94,
+   "2024": 438,
+   "2011": 55,
+   "2023": 390,
+   "2025": 556,
+   "2017": 125,
+   "2026": 1163,
+   "2027": 2
+  },
+  "types": {
+   "review": 181,
+   "not stated": 68,
+   "journal article": 2057,
+   "conference paper": 1374,
+   "preprint": 622,
+   "book chapter": 97
+  }
+ },
+ "db_Semantic Scholar": {
+  "works": 4324,
+  "eligible": 1034,
+  "exclusive": 1348,
+  "exclusive_eligible": 63,
+  "doi": [
+   92.0,
+   91.2,
+   92.8
+  ],
+  "abstract": [
+   90.1,
+   89.1,
+   90.9
+  ],
+  "years": {
+   "2021": 300,
+   "2018": 179,
+   "2014": 88,
+   "2010": 75,
+   "2022": 352,
+   "2020": 307,
+   "2012": 66,
+   "2013": 72,
+   "2016": 111,
+   "2024": 417,
+   "2011": 50,
+   "2023": 396,
+   "2025": 561,
+   "2017": 116,
+   "2019": 212,
+   "2026": 919,
+   "2015": 103
+  },
+  "types": {
+   "review": 618,
+   "not stated": 397,
+   "journal article": 1587,
+   "conference paper": 1247,
+   "preprint": 455,
+   "book chapter": 19,
+   "book": 1
+  }
+ },
+ "db_Scopus": {
+  "works": 140,
+  "eligible": 49,
+  "exclusive": 7,
+  "exclusive_eligible": 2,
+  "doi": [
+   97.9,
+   93.9,
+   99.3
+  ],
+  "abstract": [
+   99.3,
+   96.1,
+   99.9
+  ],
+  "years": {
+   "2017": 7,
+   "2020": 15,
+   "2018": 6,
+   "2019": 6,
+   "2013": 6,
+   "2021": 5,
+   "2022": 14,
+   "2025": 19,
+   "2014": 7,
+   "2023": 3,
+   "2024": 15,
+   "2026": 11,
+   "2010": 3,
+   "2011": 4,
+   "2012": 9,
+   "2015": 7,
+   "2016": 3
+  },
+  "types": {
+   "journal article": 115,
+   "review": 2,
+   "conference paper": 15,
+   "not stated": 1,
+   "book chapter": 4,
+   "book": 2,
+   "conference review": 1
+  }
+ },
+ "P2": {
+  "overlap": {
+   "OpenAlex + Semantic Scholar": 77,
+   "OpenAlex": 58,
+   "OpenAlex + Scopus": 19,
+   "OpenAlex + Semantic Scholar + Scopus": 111,
+   "Semantic Scholar": 46,
+   "Semantic Scholar + Scopus": 3,
+   "Scopus": 7
+  },
+  "eligible": {
+   "OpenAlex + Semantic Scholar": 17,
+   "OpenAlex": 5,
+   "OpenAlex + Scopus": 3,
+   "OpenAlex + Semantic Scholar + Scopus": 44,
+   "Scopus": 2
+  },
+  "n": 321,
+  "el": 71
+ },
+ "P2_venn": {
+  "OpenAlex+Semantic Scholar+Scopus": 108,
+  "OpenAlex+Semantic Scholar": 77,
+  "OpenAlex+Scopus": 20,
+  "OpenAlex": 58,
+  "Semantic Scholar+Scopus": 3,
+  "Semantic Scholar": 46,
+  "Scopus": 9
+ },
+ "P2_venn_eligible": {
+  "OpenAlex+Semantic Scholar+Scopus": 41,
+  "OpenAlex+Semantic Scholar": 17,
+  "OpenAlex+Scopus": 4,
+  "OpenAlex": 5,
+  "Semantic Scholar+Scopus": 0,
+  "Semantic Scholar": 0,
+  "Scopus": 4
+ },
+ "P2_totals": {
+  "OpenAlex": [
+   263,
+   67
+  ],
+  "Semantic Scholar": [
+   234,
+   58
+  ],
+  "Scopus": [
+   140,
+   49
+  ]
+ },
+ "P2_union": [
+  321,
+  71
+ ],
+ "seeds": [
+  {
+   "title": "The Selective Labels Problem: Evaluating Algorithmic Predictions in the Presence of Unobservables",
+   "key": "lakkaraju2017selective",
+   "origin": "database",
+   "year": 2017,
+   "works": [
+    1918
+   ],
+   "OpenAlex": true,
+   "Semantic Scholar": true,
+   "Scopus": false,
+   "layers": [
+    "OpenAlex/core",
+    "Semantic Scholar/core"
+   ],
+   "v10": true
+  },
+  {
+   "title": "Human Decisions and Machine Predictions",
+   "key": "kleinberg2017human",
+   "origin": "seed",
+   "year": 2018,
+   "works": [],
+   "OpenAlex": false,
+   "Semantic Scholar": false,
+   "Scopus": false,
+   "layers": [],
+   "v10": false
+  },
+  {
+   "title": "Recommendations as Treatments: Debiasing Learning and Evaluation",
+   "key": "schnabel2016recommendations",
+   "origin": "seed-arxiv",
+   "year": 2016,
+   "works": [
+    3360
+   ],
+   "OpenAlex": true,
+   "Semantic Scholar": true,
+   "Scopus": false,
+   "layers": [
+    "OpenAlex/expansion",
+    "Semantic Scholar/core",
+    "Semantic Scholar/expansion"
+   ],
+   "v10": false
+  },
+  {
+   "title": "Batch learning from logged bandit feedback through counterfactual risk minimization",
+   "key": "swaminathan2015batch",
+   "origin": "database",
+   "year": 2015,
+   "works": [
+    1279
+   ],
+   "OpenAlex": true,
+   "Semantic Scholar": true,
+   "Scopus": false,
+   "layers": [
+    "OpenAlex/core",
+    "Semantic Scholar/core"
+   ],
+   "v10": true
+  },
+  {
+   "title": "The self-normalized estimator for counterfactual learning",
+   "key": "swaminathan2015self",
+   "origin": "database",
+   "year": 2015,
+   "works": [
+    2332
+   ],
+   "OpenAlex": true,
+   "Semantic Scholar": true,
+   "Scopus": false,
+   "layers": [
+    "OpenAlex/core",
+    "OpenAlex/expansion",
+    "Semantic Scholar/core"
+   ],
+   "v10": true
+  },
+  {
+   "title": "Doubly robust policy evaluation and optimization",
+   "key": "dudik2014doubly",
+   "origin": "snowball",
+   "year": 2014,
+   "works": [],
+   "OpenAlex": false,
+   "Semantic Scholar": false,
+   "Scopus": false,
+   "layers": [],
+   "v10": false
+  },
+  {
+   "title": "Unbiased offline evaluation of contextual-bandit-based news article recommendation algorithms",
+   "key": "li2011unbiased",
+   "origin": "snowball",
+   "year": 2011,
+   "works": [
+    3967
+   ],
+   "OpenAlex": true,
+   "Semantic Scholar": true,
+   "Scopus": false,
+   "layers": [
+    "OpenAlex/expansion",
+    "Semantic Scholar/expansion"
+   ],
+   "v10": false
+  },
+  {
+   "title": "Counterfactual reasoning and learning systems: the example of computational advertising",
+   "key": "bottou2013counterfactual",
+   "origin": "background",
+   "year": 2013,
+   "works": [],
+   "OpenAlex": false,
+   "Semantic Scholar": false,
+   "Scopus": false,
+   "layers": [],
+   "v10": false
+  },
+  {
+   "title": "Counterfactual risk assessments, evaluation, and fairness",
+   "key": "coston2020counterfactual",
+   "origin": "database",
+   "year": 2020,
+   "works": [
+    2407
+   ],
+   "OpenAlex": true,
+   "Semantic Scholar": true,
+   "Scopus": false,
+   "layers": [
+    "OpenAlex/core",
+    "Semantic Scholar/core"
+   ],
+   "v10": true
+  },
+  {
+   "title": "Fair decisions despite imperfect predictions",
+   "key": "kilbertus2020fair",
+   "origin": "database",
+   "year": 2020,
+   "works": [
+    1934
+   ],
+   "OpenAlex": true,
+   "Semantic Scholar": true,
+   "Scopus": false,
+   "layers": [
+    "OpenAlex/core",
+    "Semantic Scholar/core"
+   ],
+   "v10": true
+  },
+  {
+   "title": "Learning under selective labels in the presence of expert consistency",
+   "key": "dearteaga2018learning",
+   "origin": "database",
+   "year": 2018,
+   "works": [
+    24
+   ],
+   "OpenAlex": true,
+   "Semantic Scholar": true,
+   "Scopus": false,
+   "layers": [
+    "OpenAlex/core",
+    "Semantic Scholar/core"
+   ],
+   "v10": true
+  },
+  {
+   "title": "Counterfactual Predictions under Runtime Confounding",
+   "key": "coston2020runtime",
+   "origin": "database",
+   "year": 2020,
+   "works": [
+    2353
+   ],
+   "OpenAlex": true,
+   "Semantic Scholar": true,
+   "Scopus": false,
+   "layers": [
+    "OpenAlex/core",
+    "Semantic Scholar/core"
+   ],
+   "v10": true
+  },
+  {
+   "title": "Characterizing fairness over the set of good models under selective labels",
+   "key": "coston2021characterizing",
+   "origin": "database",
+   "year": 2021,
+   "works": [
+    1924
+   ],
+   "OpenAlex": true,
+   "Semantic Scholar": true,
+   "Scopus": false,
+   "layers": [
+    "OpenAlex/core",
+    "Semantic Scholar/core"
+   ],
+   "v10": true
+  },
+  {
+   "title": "Runaway feedback loops in predictive policing",
+   "key": "ensign2018runaway",
+   "origin": "database",
+   "year": 2018,
+   "works": [
+    1589
+   ],
+   "OpenAlex": true,
+   "Semantic Scholar": true,
+   "Scopus": false,
+   "layers": [
+    "OpenAlex/core",
+    "Semantic Scholar/core"
+   ],
+   "v10": true
+  },
+  {
+   "title": "Performative prediction",
+   "key": "valdrighi2026performative",
+   "origin": "database",
+   "year": 2026,
+   "works": [
+    2523
+   ],
+   "OpenAlex": true,
+   "Semantic Scholar": true,
+   "Scopus": false,
+   "layers": [
+    "OpenAlex/core",
+    "Semantic Scholar/core"
+   ],
+   "v10": true
+  },
+  {
+   "title": "Collaborative prediction and ranking with non-random missing data",
+   "key": "marlin2009collaborative",
+   "origin": "snowball",
+   "year": 2009,
+   "works": [],
+   "OpenAlex": false,
+   "Semantic Scholar": false,
+   "Scopus": false,
+   "layers": [],
+   "v10": false
+  },
+  {
+   "title": "Training and testing of recommender systems on data missing not at random",
+   "key": "steck2010training",
+   "origin": "database",
+   "year": 2010,
+   "works": [
+    2024
+   ],
+   "OpenAlex": true,
+   "Semantic Scholar": true,
+   "Scopus": false,
+   "layers": [
+    "OpenAlex/core",
+    "Semantic Scholar/core"
+   ],
+   "v10": true
+  },
+  {
+   "title": "Doubly robust joint learning for recommendation on data missing not at random",
+   "key": "wang2019doubly",
+   "origin": "database",
+   "year": 2019,
+   "works": [
+    2026
+   ],
+   "OpenAlex": true,
+   "Semantic Scholar": true,
+   "Scopus": false,
+   "layers": [
+    "OpenAlex/core",
+    "Semantic Scholar/core"
+   ],
+   "v10": true
+  },
+  {
+   "title": "Entire space multi-task model: an effective approach for estimating post-click conversion rate",
+   "key": "ma2018entire",
+   "origin": "database",
+   "year": 2018,
+   "works": [
+    2474
+   ],
+   "OpenAlex": true,
+   "Semantic Scholar": true,
+   "Scopus": false,
+   "layers": [
+    "OpenAlex/core",
+    "OpenAlex/expansion",
+    "Semantic Scholar/core",
+    "Semantic Scholar/expansion"
+   ],
+   "v10": true
+  },
+  {
+   "title": "Unbiased learning-to-rank with biased feedback",
+   "key": "joachims2017unbiased",
+   "origin": "database",
+   "year": 2017,
+   "works": [
+    2628
+   ],
+   "OpenAlex": true,
+   "Semantic Scholar": true,
+   "Scopus": false,
+   "layers": [
+    "OpenAlex/expansion",
+    "OpenAlex/supplementary",
+    "Semantic Scholar/expansion",
+    "Semantic Scholar/supplementary"
+   ],
+   "v10": true
+  },
+  {
+   "title": "Unbiased recommender learning from missing-not-at-random implicit feedback",
+   "key": "saito2020unbiased",
+   "origin": "database",
+   "year": 2020,
+   "works": [
+    2022
+   ],
+   "OpenAlex": true,
+   "Semantic Scholar": true,
+   "Scopus": false,
+   "layers": [
+    "OpenAlex/core",
+    "Semantic Scholar/core"
+   ],
+   "v10": true
+  },
+  {
+   "title": "How algorithmic confounding in recommendation systems increases homogeneity and decreases utility",
+   "key": "chaney2018algorithmic",
+   "origin": "snowball",
+   "year": 2018,
+   "works": [
+    4389
+   ],
+   "OpenAlex": true,
+   "Semantic Scholar": true,
+   "Scopus": false,
+   "layers": [
+    "OpenAlex/expansion",
+    "Semantic Scholar/expansion"
+   ],
+   "v10": false
+  },
+  {
+   "title": "Sample selection bias as a specification error",
+   "key": "heckman1979sample",
+   "origin": "snowball",
+   "year": 1979,
+   "works": [],
+   "OpenAlex": false,
+   "Semantic Scholar": false,
+   "Scopus": false,
+   "layers": [],
+   "v10": false
+  },
+  {
+   "title": "Can reject inference ever work?",
+   "key": "hand1993reject",
+   "origin": "snowball",
+   "year": 1993,
+   "works": [],
+   "OpenAlex": false,
+   "Semantic Scholar": false,
+   "Scopus": false,
+   "layers": [],
+   "v10": false
+  },
+  {
+   "title": "Reject inference, augmentation, and sample selection",
+   "key": "banasik2007reject",
+   "origin": "snowball",
+   "year": 2007,
+   "works": [],
+   "OpenAlex": false,
+   "Semantic Scholar": false,
+   "Scopus": false,
+   "layers": [],
+   "v10": false
+  },
+  {
+   "title": "Fighting sampling bias: A framework for training and evaluating credit scoring models",
+   "key": "kozodoi2025fighting",
+   "origin": "database",
+   "year": 2025,
+   "works": [
+    403
+   ],
+   "OpenAlex": true,
+   "Semantic Scholar": true,
+   "Scopus": true,
+   "layers": [
+    "OpenAlex/core",
+    "OpenAlex/probe",
+    "Scopus/probe",
+    "Semantic Scholar/core",
+    "Semantic Scholar/expansion",
+    "Semantic Scholar/probe"
+   ],
+   "v10": true
+  },
+  {
+   "title": "Prediction meets causal inference: the role of treatment in clinical prediction models",
+   "key": "vangeloven2020prediction",
+   "origin": "snowball",
+   "year": 2020,
+   "works": [],
+   "OpenAlex": false,
+   "Semantic Scholar": false,
+   "Scopus": false,
+   "layers": [],
+   "v10": false
+  },
+  {
+   "title": "Equal opportunity in online classification with partial feedback",
+   "key": "bechavod2019equal",
+   "origin": "seed-arxiv",
+   "year": 2019,
+   "works": [
+    3060
+   ],
+   "OpenAlex": true,
+   "Semantic Scholar": true,
+   "Scopus": false,
+   "layers": [
+    "OpenAlex/expansion",
+    "Semantic Scholar/expansion"
+   ],
+   "v10": false
+  },
+  {
+   "title": "Residual unfairness in fair machine learning from prejudiced data",
+   "key": "kallus2018residual",
+   "origin": "seed-arxiv",
+   "year": 2018,
+   "works": [],
+   "OpenAlex": false,
+   "Semantic Scholar": false,
+   "Scopus": false,
+   "layers": [],
+   "v10": false
+  },
+  {
+   "title": "To predict and serve?",
+   "key": "lum2016predict",
+   "origin": "seed",
+   "year": 2016,
+   "works": [],
+   "OpenAlex": false,
+   "Semantic Scholar": false,
+   "Scopus": false,
+   "layers": [],
+   "v10": false
+  },
+  {
+   "title": "Decision-making under selective labels: Optimal finite-domain policies and beyond",
+   "key": "wei2021selective",
+   "origin": "database",
+   "year": 2021,
+   "works": [
+    1920
+   ],
+   "OpenAlex": true,
+   "Semantic Scholar": true,
+   "Scopus": false,
+   "layers": [
+    "OpenAlex/core",
+    "Semantic Scholar/core"
+   ],
+   "v10": true
+  },
+  {
+   "title": "Bias and debias in recommender system: A survey and future directions",
+   "key": "chen2023bias",
+   "origin": "database",
+   "year": 2023,
+   "works": [
+    731
+   ],
+   "OpenAlex": true,
+   "Semantic Scholar": true,
+   "Scopus": false,
+   "layers": [
+    "OpenAlex/core",
+    "OpenAlex/expansion",
+    "Semantic Scholar/core",
+    "Semantic Scholar/expansion"
+   ],
+   "v10": true
+  },
+  {
+   "title": "Causal inference in recommender systems: A survey and future directions",
+   "key": "gao2024causal",
+   "origin": "snowball",
+   "year": 2024,
+   "works": [],
+   "OpenAlex": false,
+   "Semantic Scholar": false,
+   "Scopus": false,
+   "layers": [],
+   "v10": false
+  },
+  {
+   "title": "A case study of algorithm-assisted decision making in child maltreatment hotline screening decisions",
+   "key": null,
+   "origin": null,
+   "year": null,
+   "works": [],
+   "OpenAlex": false,
+   "Semantic Scholar": false,
+   "Scopus": false,
+   "layers": [],
+   "v10": false
+  },
+  {
+   "title": "Reject inference methods in credit scoring",
+   "key": "ehrhardt2021reject",
+   "origin": "database",
+   "year": 2021,
+   "works": [
+    390
+   ],
+   "OpenAlex": true,
+   "Semantic Scholar": true,
+   "Scopus": true,
+   "layers": [
+    "OpenAlex/core",
+    "OpenAlex/probe",
+    "Scopus/probe",
+    "Semantic Scholar/core",
+    "Semantic Scholar/probe"
+   ],
+   "v10": true
+  },
+  {
+   "title": "Deep generative models for reject inference in credit scoring",
+   "key": "mancisidor2020deep",
+   "origin": "database",
+   "year": 2020,
+   "works": [
+    357
+   ],
+   "OpenAlex": true,
+   "Semantic Scholar": true,
+   "Scopus": true,
+   "layers": [
+    "OpenAlex/core",
+    "OpenAlex/expansion",
+    "OpenAlex/probe",
+    "Scopus/probe",
+    "Semantic Scholar/core",
+    "Semantic Scholar/expansion",
+    "Semantic Scholar/probe"
+   ],
+   "v10": true
+  },
+  {
+   "title": "Asymmetric tri-training for debiasing missing-not-at-random explicit feedback",
+   "key": "saito2020asymmetric",
+   "origin": "database",
+   "year": 2020,
+   "works": [
+    2029
+   ],
+   "OpenAlex": true,
+   "Semantic Scholar": true,
+   "Scopus": false,
+   "layers": [
+    "OpenAlex/core",
+    "OpenAlex/expansion",
+    "Semantic Scholar/core",
+    "Semantic Scholar/expansion"
+   ],
+   "v10": true
+  },
+  {
+   "title": "Unbiased offline recommender evaluation for missing-not-at-random implicit feedback",
+   "key": "yang2018unbiased",
+   "origin": "database",
+   "year": 2018,
+   "works": [
+    2023
+   ],
+   "OpenAlex": true,
+   "Semantic Scholar": true,
+   "Scopus": false,
+   "layers": [
+    "OpenAlex/core",
+    "OpenAlex/expansion",
+    "Semantic Scholar/core",
+    "Semantic Scholar/expansion"
+   ],
+   "v10": true
+  },
+  {
+   "title": "Balanced policy evaluation and learning",
+   "key": "kallus2018balanced",
+   "origin": "seed-arxiv",
+   "year": 2018,
+   "works": [],
+   "OpenAlex": false,
+   "Semantic Scholar": false,
+   "Scopus": false,
+   "layers": [],
+   "v10": false
+  },
+  {
+   "title": "Policy learning with observational data",
+   "key": null,
+   "origin": null,
+   "year": null,
+   "works": [
+    3808,
+    3818
+   ],
+   "OpenAlex": true,
+   "Semantic Scholar": true,
+   "Scopus": false,
+   "layers": [
+    "OpenAlex/expansion",
+    "Semantic Scholar/expansion"
+   ],
+   "v10": false
+  },
+  {
+   "title": "Who should be treated? Empirical welfare maximization methods for treatment choice",
+   "key": "kitagawa2018who",
+   "origin": "seed",
+   "year": 2018,
+   "works": [
+    4146
+   ],
+   "OpenAlex": true,
+   "Semantic Scholar": true,
+   "Scopus": false,
+   "layers": [
+    "OpenAlex/expansion",
+    "Semantic Scholar/expansion"
+   ],
+   "v10": false
+  },
+  {
+   "title": "Anatomy of the selection problem",
+   "key": "manski1989anatomy",
+   "origin": "seed",
+   "year": 1989,
+   "works": [],
+   "OpenAlex": false,
+   "Semantic Scholar": false,
+   "Scopus": false,
+   "layers": [],
+   "v10": false
+  },
+  {
+   "title": "Open Bandit Dataset and Pipeline: Towards Realistic and Reproducible Off-Policy Evaluation",
+   "key": "saito2021open",
+   "origin": "seed-arxiv",
+   "year": 2021,
+   "works": [
+    3870
+   ],
+   "OpenAlex": true,
+   "Semantic Scholar": true,
+   "Scopus": false,
+   "layers": [
+    "OpenAlex/expansion",
+    "Semantic Scholar/core",
+    "Semantic Scholar/expansion"
+   ],
+   "v10": false
+  },
+  {
+   "title": "Off-policy evaluation for slate recommendation",
+   "key": "swaminathan2017slate",
+   "origin": "database",
+   "year": 2017,
+   "works": [
+    2144
+   ],
+   "OpenAlex": true,
+   "Semantic Scholar": true,
+   "Scopus": false,
+   "layers": [
+    "OpenAlex/core",
+    "Semantic Scholar/core",
+    "Semantic Scholar/expansion"
+   ],
+   "v10": true
+  },
+  {
+   "title": "Counterfactual learning-to-rank for additive metrics and deep models",
+   "key": null,
+   "origin": null,
+   "year": null,
+   "works": [],
+   "OpenAlex": false,
+   "Semantic Scholar": false,
+   "Scopus": false,
+   "layers": [],
+   "v10": false
+  },
+  {
+   "title": "Performative prediction: past and future",
+   "key": "hardt2025performative",
+   "origin": "database",
+   "year": 2025,
+   "works": [
+    2523,
+    2525
+   ],
+   "OpenAlex": true,
+   "Semantic Scholar": true,
+   "Scopus": false,
+   "layers": [
+    "OpenAlex/core",
+    "Semantic Scholar/core"
+   ],
+   "v10": true
+  },
+  {
+   "title": "Feedback loops in machine learning: a study of their taxonomy",
+   "key": null,
+   "origin": null,
+   "year": null,
+   "works": [],
+   "OpenAlex": false,
+   "Semantic Scholar": false,
+   "Scopus": false,
+   "layers": [],
+   "v10": false
+  },
+  {
+   "title": "Delayed impact of fair machine learning",
+   "key": "liu2018delayed",
+   "origin": "seed-arxiv",
+   "year": 2018,
+   "works": [],
+   "OpenAlex": false,
+   "Semantic Scholar": false,
+   "Scopus": false,
+   "layers": [],
+   "v10": false
+  },
+  {
+   "title": "Fairness in learning-based sequential decision algorithms: a survey",
+   "key": "zhang2021fairness",
+   "origin": "seed",
+   "year": 2021,
+   "works": [],
+   "OpenAlex": false,
+   "Semantic Scholar": false,
+   "Scopus": false,
+   "layers": [],
+   "v10": false
+  },
+  {
+   "title": "The Dynamics of selective labels",
+   "key": null,
+   "origin": null,
+   "year": null,
+   "works": [],
+   "OpenAlex": false,
+   "Semantic Scholar": false,
+   "Scopus": false,
+   "layers": [],
+   "v10": false
+  },
+  {
+   "title": "Learning from biased decisions EM pseudo-labels selective labels",
+   "key": null,
+   "origin": null,
+   "year": null,
+   "works": [],
+   "OpenAlex": false,
+   "Semantic Scholar": false,
+   "Scopus": false,
+   "layers": [],
+   "v10": false
+  },
+  {
+   "title": "Does AI help humans make better decisions? A statistical evaluation framework",
+   "key": "benmichael2025ai",
+   "origin": "seed",
+   "year": 2025,
+   "works": [],
+   "OpenAlex": false,
+   "Semantic Scholar": false,
+   "Scopus": false,
+   "layers": [],
+   "v10": false
+  },
+  {
+   "title": "Prediction models with the treatment paradox",
+   "key": null,
+   "origin": null,
+   "year": null,
+   "works": [],
+   "OpenAlex": false,
+   "Semantic Scholar": false,
+   "Scopus": false,
+   "layers": [],
+   "v10": false
+  },
+  {
+   "title": "Algorithmic decision making with conditional fairness",
+   "key": null,
+   "origin": null,
+   "year": null,
+   "works": [],
+   "OpenAlex": false,
+   "Semantic Scholar": false,
+   "Scopus": false,
+   "layers": [],
+   "v10": false
+  },
+  {
+   "title": "Counterfactual evaluation of treatment assignment functions with networked observational data",
+   "key": null,
+   "origin": null,
+   "year": null,
+   "works": [],
+   "OpenAlex": false,
+   "Semantic Scholar": false,
+   "Scopus": false,
+   "layers": [],
+   "v10": false
+  }
+ ],
+ "sensitivity": {
+  "All databases": {
+   "n": 1128,
+   "A1": [
+    144,
+    12.8,
+    10.9,
+    14.8
+   ],
+   "A2": [
+    379,
+    33.6,
+    30.9,
+    36.4
+   ],
+   "A3": [
+    496,
+    44.0,
+    41.1,
+    46.9
+   ],
+   "A4": [
+    32,
+    2.8,
+    2.0,
+    4.0
+   ],
+   "A5": [
+    77,
+    6.8,
+    5.5,
+    8.4
+   ]
+  },
+  "v10.1 studies only": {
+   "n": 680,
+   "A1": [
+    113,
+    16.6,
+    14.0,
+    19.6
+   ],
+   "A2": [
+    219,
+    32.2,
+    28.8,
+    35.8
+   ],
+   "A3": [
+    295,
+    43.4,
+    39.7,
+    47.1
+   ],
+   "A4": [
+    23,
+    3.4,
+    2.3,
+    5.0
+   ],
+   "A5": [
+    30,
+    4.4,
+    3.1,
+    6.2
+   ]
+  },
+  "New studies only": {
+   "n": 448,
+   "A1": [
+    31,
+    6.9,
+    4.9,
+    9.7
+   ],
+   "A2": [
+    160,
+    35.7,
+    31.4,
+    40.3
+   ],
+   "A3": [
+    201,
+    44.9,
+    40.3,
+    49.5
+   ],
+   "A4": [
+    9,
+    2.0,
+    1.1,
+    3.8
+   ],
+   "A5": [
+    47,
+    10.5,
+    8.0,
+    13.7
+   ]
+  },
+  "OpenAlex": {
+   "n": 1063,
+   "A1": [
+    138,
+    13.0,
+    11.1,
+    15.1
+   ],
+   "A2": [
+    360,
+    33.9,
+    31.1,
+    36.8
+   ],
+   "A3": [
+    466,
+    43.8,
+    40.9,
+    46.8
+   ],
+   "A4": [
+    31,
+    2.9,
+    2.1,
+    4.1
+   ],
+   "A5": [
+    68,
+    6.4,
+    5.1,
+    8.0
+   ]
+  },
+  "Semantic Scholar": {
+   "n": 1034,
+   "A1": [
+    124,
+    12.0,
+    10.2,
+    14.1
+   ],
+   "A2": [
+    356,
+    34.4,
+    31.6,
+    37.4
+   ],
+   "A3": [
+    454,
+    43.9,
+    40.9,
+    46.9
+   ],
+   "A4": [
+    30,
+    2.9,
+    2.0,
+    4.1
+   ],
+   "A5": [
+    70,
+    6.8,
+    5.4,
+    8.5
+   ]
+  },
+  "In both OpenAlex and Semantic Scholar": {
+   "n": 971,
+   "A1": [
+    120,
+    12.4,
+    10.4,
+    14.6
+   ],
+   "A2": [
+    337,
+    34.7,
+    31.8,
+    37.8
+   ],
+   "A3": [
+    424,
+    43.7,
+    40.6,
+    46.8
+   ],
+   "A4": [
+    29,
+    3.0,
+    2.1,
+    4.3
+   ],
+   "A5": [
+    61,
+    6.3,
+    4.9,
+    8.0
+   ]
+  },
+  "Original seven-group queries": {
+   "n": 620,
+   "A1": [
+    113,
+    18.2,
+    15.4,
+    21.5
+   ],
+   "A2": [
+    227,
+    36.6,
+    32.9,
+    40.5
+   ],
+   "A3": [
+    223,
+    36.0,
+    32.3,
+    39.8
+   ],
+   "A4": [
+    24,
+    3.9,
+    2.6,
+    5.7
+   ],
+   "A5": [
+    33,
+    5.3,
+    3.8,
+    7.4
+   ]
+  },
+  "Expansion queries only": {
+   "n": 398,
+   "A1": [
+    26,
+    6.5,
+    4.5,
+    9.4
+   ],
+   "A2": [
+    151,
+    37.9,
+    33.3,
+    42.8
+   ],
+   "A3": [
+    170,
+    42.7,
+    37.9,
+    47.6
+   ],
+   "A4": [
+    8,
+    2.0,
+    1.0,
+    3.9
+   ],
+   "A5": [
+    43,
+    10.8,
+    8.1,
+    14.2
+   ]
+  },
+  "Without preprints": {
+   "n": 933,
+   "A1": [
+    114,
+    12.2,
+    10.3,
+    14.5
+   ],
+   "A2": [
+    285,
+    30.5,
+    27.7,
+    33.6
+   ],
+   "A3": [
+    441,
+    47.3,
+    44.1,
+    50.5
+   ],
+   "A4": [
+    29,
+    3.1,
+    2.2,
+    4.4
+   ],
+   "A5": [
+    64,
+    6.9,
+    5.4,
+    8.7
+   ]
+  },
+  "Journal articles": {
+   "n": 275,
+   "A1": [
+    66,
+    24.0,
+    19.3,
+    29.4
+   ],
+   "A2": [
+    66,
+    24.0,
+    19.3,
+    29.4
+   ],
+   "A3": [
+    104,
+    37.8,
+    32.3,
+    43.7
+   ],
+   "A4": [
+    17,
+    6.2,
+    3.9,
+    9.7
+   ],
+   "A5": [
+    22,
+    8.0,
+    5.3,
+    11.8
+   ]
+  },
+  "2010-2017": {
+   "n": 86,
+   "A1": [
+    21,
+    24.4,
+    16.6,
+    34.5
+   ],
+   "A2": [
+    32,
+    37.2,
+    27.7,
+    47.8
+   ],
+   "A3": [
+    30,
+    34.9,
+    25.7,
+    45.4
+   ],
+   "A4": [
+    1,
+    1.2,
+    0.2,
+    6.3
+   ],
+   "A5": [
+    2,
+    2.3,
+    0.6,
+    8.1
+   ]
+  },
+  "2018-2021": {
+   "n": 276,
+   "A1": [
+    34,
+    12.3,
+    9.0,
+    16.7
+   ],
+   "A2": [
+    95,
+    34.4,
+    29.1,
+    40.2
+   ],
+   "A3": [
+    118,
+    42.8,
+    37.1,
+    48.7
+   ],
+   "A4": [
+    8,
+    2.9,
+    1.5,
+    5.6
+   ],
+   "A5": [
+    21,
+    7.6,
+    5.0,
+    11.4
+   ]
+  },
+  "2022-2024": {
+   "n": 389,
+   "A1": [
+    29,
+    7.5,
+    5.2,
+    10.5
+   ],
+   "A2": [
+    112,
+    28.8,
+    24.5,
+    33.5
+   ],
+   "A3": [
+    212,
+    54.5,
+    49.5,
+    59.4
+   ],
+   "A4": [
+    9,
+    2.3,
+    1.2,
+    4.3
+   ],
+   "A5": [
+    27,
+    6.9,
+    4.8,
+    9.9
+   ]
+  },
+  "2025-2026": {
+   "n": 377,
+   "A1": [
+    60,
+    15.9,
+    12.6,
+    19.9
+   ],
+   "A2": [
+    140,
+    37.1,
+    32.4,
+    42.1
+   ],
+   "A3": [
+    136,
+    36.1,
+    31.4,
+    41.0
+   ],
+   "A4": [
+    14,
+    3.7,
+    2.2,
+    6.1
+   ],
+   "A5": [
+    27,
+    7.2,
+    5.0,
+    10.2
+   ]
+  },
+  "Without G1": {
+   "n": 1062,
+   "A1": [
+    93,
+    8.8,
+    7.2,
+    10.6
+   ],
+   "A2": [
+    364,
+    34.3,
+    31.5,
+    37.2
+   ],
+   "A3": [
+    496,
+    46.7,
+    43.7,
+    49.7
+   ],
+   "A4": [
+    32,
+    3.0,
+    2.1,
+    4.2
+   ],
+   "A5": [
+    77,
+    7.3,
+    5.8,
+    9.0
+   ]
+  },
+  "Without G2": {
+   "n": 1054,
+   "A1": [
+    71,
+    6.7,
+    5.4,
+    8.4
+   ],
+   "A2": [
+    378,
+    35.9,
+    33.0,
+    38.8
+   ],
+   "A3": [
+    496,
+    47.1,
+    44.1,
+    50.1
+   ],
+   "A4": [
+    32,
+    3.0,
+    2.2,
+    4.3
+   ],
+   "A5": [
+    77,
+    7.3,
+    5.9,
+    9.0
+   ]
+  },
+  "Without G3": {
+   "n": 757,
+   "A1": [
+    132,
+    17.4,
+    14.9,
+    20.3
+   ],
+   "A2": [
+    374,
+    49.4,
+    45.9,
+    53.0
+   ],
+   "A3": [
+    146,
+    19.3,
+    16.6,
+    22.2
+   ],
+   "A4": [
+    32,
+    4.2,
+    3.0,
+    5.9
+   ],
+   "A5": [
+    73,
+    9.6,
+    7.7,
+    12.0
+   ]
+  },
+  "Without G4": {
+   "n": 792,
+   "A1": [
+    131,
+    16.5,
+    14.1,
+    19.3
+   ],
+   "A2": [
+    63,
+    8.0,
+    6.3,
+    10.0
+   ],
+   "A3": [
+    489,
+    61.7,
+    58.3,
+    65.1
+   ],
+   "A4": [
+    32,
+    4.0,
+    2.9,
+    5.6
+   ],
+   "A5": [
+    77,
+    9.7,
+    7.8,
+    12.0
+   ]
+  },
+  "Without G5": {
+   "n": 1084,
+   "A1": [
+    131,
+    12.1,
+    10.3,
+    14.2
+   ],
+   "A2": [
+    379,
+    35.0,
+    32.2,
+    37.9
+   ],
+   "A3": [
+    496,
+    45.8,
+    42.8,
+    48.7
+   ],
+   "A4": [
+    1,
+    0.1,
+    0.0,
+    0.5
+   ],
+   "A5": [
+    77,
+    7.1,
+    5.7,
+    8.8
+   ]
+  },
+  "Without G6": {
+   "n": 1046,
+   "A1": [
+    132,
+    12.6,
+    10.7,
+    14.8
+   ],
+   "A2": [
+    379,
+    36.2,
+    33.4,
+    39.2
+   ],
+   "A3": [
+    493,
+    47.1,
+    44.1,
+    50.2
+   ],
+   "A4": [
+    32,
+    3.1,
+    2.2,
+    4.3
+   ],
+   "A5": [
+    10,
+    1.0,
+    0.5,
+    1.8
+   ]
+  },
+  "Without G7": {
+   "n": 1106,
+   "A1": [
+    123,
+    11.1,
+    9.4,
+    13.1
+   ],
+   "A2": [
+    379,
+    34.3,
+    31.5,
+    37.1
+   ],
+   "A3": [
+    496,
+    44.8,
+    41.9,
+    47.8
+   ],
+   "A4": [
+    31,
+    2.8,
+    2.0,
+    4.0
+   ],
+   "A5": [
+    77,
+    7.0,
+    5.6,
+    8.6
+   ]
+  },
+  "Without G8": {
+   "n": 1050,
+   "A1": [
+    128,
+    12.2,
+    10.3,
+    14.3
+   ],
+   "A2": [
+    379,
+    36.1,
+    33.2,
+    39.0
+   ],
+   "A3": [
+    435,
+    41.4,
+    38.5,
+    44.4
+   ],
+   "A4": [
+    32,
+    3.0,
+    2.2,
+    4.3
+   ],
+   "A5": [
+    76,
+    7.2,
+    5.8,
+    9.0
+   ]
+  },
+  "Each concept group weighted equally": {
+   "n": 1128,
+   "A1": [
+    null,
+    33.0,
+    null,
+    null
+   ],
+   "A2": [
+    null,
+    16.3,
+    null,
+    null
+   ],
+   "A3": [
+    null,
+    26.5,
+    null,
+    null
+   ],
+   "A4": [
+    null,
+    12.3,
+    null,
+    null
+   ],
+   "A5": [
+    null,
+    11.9,
+    null,
+    null
+   ]
+  }
+ },
+ "types": {
+  "preprint": 195,
+  "journal article": 275,
+  "conference paper": 631,
+  "review": 9,
+  "not stated": 11,
+  "book chapter": 7
+ },
+ "years": {
+  "2010": {
+   "A1": 4,
+   "A3": 7,
+   "A2": 1
+  },
+  "2011": {
+   "A1": 1,
+   "A3": 2,
+   "A2": 1
+  },
+  "2012": {
+   "A1": 3,
+   "A3": 3,
+   "A2": 3
+  },
+  "2013": {
+   "A1": 4,
+   "A3": 2,
+   "A2": 1
+  },
+  "2014": {
+   "A1": 4,
+   "A2": 3,
+   "A3": 8
+  },
+  "2015": {
+   "A3": 3,
+   "A2": 6,
+   "A1": 1
+  },
+  "2016": {
+   "A1": 2,
+   "A2": 7,
+   "A4": 1,
+   "A3": 2,
+   "A5": 1
+  },
+  "2017": {
+   "A1": 2,
+   "A2": 10,
+   "A3": 3,
+   "A5": 1
+  },
+  "2018": {
+   "A1": 4,
+   "A2": 18,
+   "A5": 3,
+   "A3": 18,
+   "A4": 1
+  },
+  "2019": {
+   "A1": 10,
+   "A2": 21,
+   "A4": 1,
+   "A3": 17,
+   "A5": 4
+  },
+  "2020": {
+   "A1": 10,
+   "A3": 40,
+   "A2": 32,
+   "A4": 3,
+   "A5": 7
+  },
+  "2021": {
+   "A5": 7,
+   "A1": 10,
+   "A3": 43,
+   "A2": 24,
+   "A4": 3
+  },
+  "2022": {
+   "A1": 12,
+   "A3": 64,
+   "A2": 36,
+   "A4": 2,
+   "A5": 10
+  },
+  "2023": {
+   "A1": 8,
+   "A3": 81,
+   "A2": 35,
+   "A4": 2,
+   "A5": 7
+  },
+  "2024": {
+   "A1": 9,
+   "A3": 67,
+   "A2": 41,
+   "A4": 5,
+   "A5": 10
+  },
+  "2025": {
+   "A1": 17,
+   "A3": 70,
+   "A2": 51,
+   "A4": 6,
+   "A5": 11
+  },
+  "2026": {
+   "A1": 43,
+   "A3": 66,
+   "A5": 16,
+   "A2": 89,
+   "A4": 8
+  }
+ },
+ "domain": {
+  "Criminal justice and policing": 21,
+  "Credit and lending": 107,
+  "General / methodological (no domain)": 219,
+  "Healthcare and medicine": 79,
+  "LLM and language technology": 26,
+  "Recommendation and search": 482,
+  "Advertising and e-commerce": 187,
+  "Hiring, education and social services": 7
+ },
+ "contribution_type": {
+  "Meth": 757,
+  "App": 79,
+  "Theo": 100,
+  "Eval": 162,
+  "Rev": 22,
+  "Pos": 8
+ },
+ "evaluation": {
+  "observational only": 617,
+  "simulated selection on real data": 304,
+  "not determinable (no abstract)": 77,
+  "real selection, real outcomes (randomized/experimental)": 130
+ },
+ "fairness": {
+  "yes": 86,
+  "no": 1042
+ },
+ "domain_x_mech": {
+  "Criminal justice and policing": {
+   "A1": 9,
+   "A4": 3,
+   "A5": 9
+  },
+  "Credit and lending": {
+   "A1": 95,
+   "A5": 7,
+   "A2": 4,
+   "A4": 1
+  },
+  "General / methodological (no domain)": {
+   "A1": 29,
+   "A2": 164,
+   "A4": 6,
+   "A5": 18,
+   "A3": 2
+  },
+  "Healthcare and medicine": {
+   "A1": 10,
+   "A3": 7,
+   "A2": 41,
+   "A4": 21
+  },
+  "LLM and language technology": {
+   "A3": 8,
+   "A2": 17,
+   "A5": 1
+  },
+  "Recommendation and search": {
+   "A3": 348,
+   "A2": 94,
+   "A5": 39,
+   "A1": 1
+  },
+  "Advertising and e-commerce": {
+   "A3": 127,
+   "A2": 57,
+   "A5": 3
+  },
+  "Hiring, education and social services": {
+   "A3": 4,
+   "A4": 1,
+   "A2": 2
+  }
+ },
+ "audit": 1
+}

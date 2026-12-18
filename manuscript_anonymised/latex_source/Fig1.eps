@@ -1,656 +1,215 @@
 %!PS-Adobe-3.0 EPSF-3.0
-%Produced by poppler pdftops version: 24.04.0 (http://poppler.freedesktop.org)
-%%Creator: TeX
+%%Creator: cairo 1.18.0 (https://cairographics.org)
+%%CreationDate: Fri Dec 18 19:52:38 2026
+%%Pages: 1
+%%DocumentData: Clean7Bit
 %%LanguageLevel: 2
-%%DocumentSuppliedResources: (atend)
-%%BoundingBox: 0 0 358 155
-%%HiResBoundingBox: 0 0 357.045 154.584
-%%DocumentSuppliedResources: (atend)
+%%BoundingBox: 3 4 353 152
 %%EndComments
 %%BeginProlog
-%%BeginResource: procset xpdf 3.00 0
-%%Copyright: Copyright 1996-2011, 2022 Glyph & Cog, LLC
-/xpdf 75 dict def xpdf begin
-% PDF special state
-/pdfDictSize 15 def
-/pdfSetup {
-  /setpagedevice where {
-    pop 2 dict begin
-      /Policies 1 dict dup begin /PageSize 6 def end def
-      { /Duplex true def } if
-    currentdict end setpagedevice
-  } {
-    pop
-  } ifelse
-} def
-/pdfSetupPaper {
-  % Change paper size, but only if different from previous paper size otherwise
-  % duplex fails. PLRM specifies a tolerance of 5 pts when matching paper size
-  % so we use the same when checking if the size changes.
-  /setpagedevice where {
-    pop currentpagedevice
-    /PageSize known {
-      2 copy
-      currentpagedevice /PageSize get aload pop
-      exch 4 1 roll
-      sub abs 5 gt
-      3 1 roll
-      sub abs 5 gt
-      or
-    } {
-      true
-    } ifelse
-    {
-      2 array astore
-      2 dict begin
-        /PageSize exch def
-        /ImagingBBox null def
-      currentdict end
-      setpagedevice
-    } {
-      pop pop
-    } ifelse
-  } {
-    pop
-  } ifelse
-} def
-/pdfStartPage {
-  pdfDictSize dict begin
-  /pdfFillCS [] def
-  /pdfFillXform {} def
-  /pdfStrokeCS [] def
-  /pdfStrokeXform {} def
-  /pdfFill [0] def
-  /pdfStroke [0] def
-  /pdfFillOP false def
-  /pdfStrokeOP false def
-  /pdfLastFill false def
-  /pdfLastStroke false def
-  /pdfTextMat [1 0 0 1 0 0] def
-  /pdfFontSize 0 def
-  /pdfCharSpacing 0 def
-  /pdfTextRender 0 def
-  /pdfPatternCS false def
-  /pdfTextRise 0 def
-  /pdfWordSpacing 0 def
-  /pdfHorizScaling 1 def
-  /pdfTextClipPath [] def
-} def
-/pdfEndPage { end } def
-% PDF color state
-/cs { /pdfFillXform exch def dup /pdfFillCS exch def
-      setcolorspace } def
-/CS { /pdfStrokeXform exch def dup /pdfStrokeCS exch def
-      setcolorspace } def
-/sc { pdfLastFill not { pdfFillCS setcolorspace } if
-      dup /pdfFill exch def aload pop pdfFillXform setcolor
-     /pdfLastFill true def /pdfLastStroke false def } def
-/SC { pdfLastStroke not { pdfStrokeCS setcolorspace } if
-      dup /pdfStroke exch def aload pop pdfStrokeXform setcolor
-     /pdfLastStroke true def /pdfLastFill false def } def
-/op { /pdfFillOP exch def
-      pdfLastFill { pdfFillOP setoverprint } if } def
-/OP { /pdfStrokeOP exch def
-      pdfLastStroke { pdfStrokeOP setoverprint } if } def
-/fCol {
-  pdfLastFill not {
-    pdfFillCS setcolorspace
-    pdfFill aload pop pdfFillXform setcolor
-    pdfFillOP setoverprint
-    /pdfLastFill true def /pdfLastStroke false def
-  } if
-} def
-/sCol {
-  pdfLastStroke not {
-    pdfStrokeCS setcolorspace
-    pdfStroke aload pop pdfStrokeXform setcolor
-    pdfStrokeOP setoverprint
-    /pdfLastStroke true def /pdfLastFill false def
-  } if
-} def
-% build a font
-/pdfMakeFont {
-  4 3 roll findfont
-  4 2 roll matrix scale makefont
-  dup length dict begin
-    { 1 index /FID ne { def } { pop pop } ifelse } forall
-    /Encoding exch def
-    currentdict
-  end
-  definefont pop
-} def
-/pdfMakeFont16 {
-  exch findfont
-  dup length dict begin
-    { 1 index /FID ne { def } { pop pop } ifelse } forall
-    /WMode exch def
-    currentdict
-  end
-  definefont pop
-} def
-% graphics state operators
-/q { gsave pdfDictSize dict begin } def
-/Q {
-  end grestore
-  /pdfLastFill where {
-    pop
-    pdfLastFill {
-      pdfFillOP setoverprint
-    } {
-      pdfStrokeOP setoverprint
-    } ifelse
-  } if
-} def
-/cm { concat } def
-/d { setdash } def
-/i { setflat } def
-/j { setlinejoin } def
-/J { setlinecap } def
-/M { setmiterlimit } def
-/w { setlinewidth } def
-% path segment operators
-/m { moveto } def
-/l { lineto } def
-/c { curveto } def
-/re { 4 2 roll moveto 1 index 0 rlineto 0 exch rlineto
-      neg 0 rlineto closepath } def
-/h { closepath } def
-% path painting operators
-/S { sCol stroke } def
-/Sf { fCol stroke } def
-/f { fCol fill } def
-/f* { fCol eofill } def
-% clipping operators
-/W { clip newpath } def
-/W* { eoclip newpath } def
-/Ws { strokepath clip newpath } def
-% text state operators
-/Tc { /pdfCharSpacing exch def } def
-/Tf { dup /pdfFontSize exch def
-      dup pdfHorizScaling mul exch matrix scale
-      pdfTextMat matrix concatmatrix dup 4 0 put dup 5 0 put
-      exch findfont exch makefont setfont } def
-/Tr { /pdfTextRender exch def } def
-/Tp { /pdfPatternCS exch def } def
-/Ts { /pdfTextRise exch def } def
-/Tw { /pdfWordSpacing exch def } def
-/Tz { /pdfHorizScaling exch def } def
-% text positioning operators
-/Td { pdfTextMat transform moveto } def
-/Tm { /pdfTextMat exch def } def
-% text string operators
-/xyshow where {
-  pop
-  /xyshow2 {
-    dup length array
-    0 2 2 index length 1 sub {
-      2 index 1 index 2 copy get 3 1 roll 1 add get
-      pdfTextMat dtransform
-      4 2 roll 2 copy 6 5 roll put 1 add 3 1 roll dup 4 2 roll put
-    } for
-    exch pop
-    xyshow
-  } def
-}{
-  /xyshow2 {
-    currentfont /FontType get 0 eq {
-      0 2 3 index length 1 sub {
-        currentpoint 4 index 3 index 2 getinterval show moveto
-        2 copy get 2 index 3 2 roll 1 add get
-        pdfTextMat dtransform rmoveto
-      } for
-    } {
-      0 1 3 index length 1 sub {
-        currentpoint 4 index 3 index 1 getinterval show moveto
-        2 copy 2 mul get 2 index 3 2 roll 2 mul 1 add get
-        pdfTextMat dtransform rmoveto
-      } for
-    } ifelse
-    pop pop
-  } def
-} ifelse
-/cshow where {
-  pop
-  /xycp {
-    0 3 2 roll
-    {
-      pop pop currentpoint 3 2 roll
-      1 string dup 0 4 3 roll put false charpath moveto
-      2 copy get 2 index 2 index 1 add get
-      pdfTextMat dtransform rmoveto
-      2 add
-    } exch cshow
-    pop pop
-  } def
-}{
-  /xycp {
-    currentfont /FontType get 0 eq {
-      0 2 3 index length 1 sub {
-        currentpoint 4 index 3 index 2 getinterval false charpath moveto
-        2 copy get 2 index 3 2 roll 1 add get
-        pdfTextMat dtransform rmoveto
-      } for
-    } {
-      0 1 3 index length 1 sub {
-        currentpoint 4 index 3 index 1 getinterval false charpath moveto
-        2 copy 2 mul get 2 index 3 2 roll 2 mul 1 add get
-        pdfTextMat dtransform rmoveto
-      } for
-    } ifelse
-    pop pop
-  } def
-} ifelse
-/Tj {
-  fCol
-  0 pdfTextRise pdfTextMat dtransform rmoveto
-  currentpoint 4 2 roll
-  pdfTextRender 1 and 0 eq {
-    2 copy xyshow2
-  } if
-  pdfTextRender 3 and dup 1 eq exch 2 eq or {
-    3 index 3 index moveto
-    2 copy
-    currentfont /FontType get 3 eq { fCol } { sCol } ifelse
-    xycp currentpoint stroke moveto
-  } if
-  pdfTextRender 4 and 0 ne {
-    4 2 roll moveto xycp
-    /pdfTextClipPath [ pdfTextClipPath aload pop
-      {/moveto cvx}
-      {/lineto cvx}
-      {/curveto cvx}
-      {/closepath cvx}
-    pathforall ] def
-    currentpoint newpath moveto
-  } {
-    pop pop pop pop
-  } ifelse
-  0 pdfTextRise neg pdfTextMat dtransform rmoveto
-} def
-/TJm { 0.001 mul pdfFontSize mul pdfHorizScaling mul neg 0
-       pdfTextMat dtransform rmoveto } def
-/TJmV { 0.001 mul pdfFontSize mul neg 0 exch
-        pdfTextMat dtransform rmoveto } def
-/Tclip { pdfTextClipPath cvx exec clip newpath
-         /pdfTextClipPath [] def } def
-/Tclip* { pdfTextClipPath cvx exec eoclip newpath
-         /pdfTextClipPath [] def } def
-% Level 2/3 image operators
-/pdfImBuf 100 string def
-/pdfImStr {
-  2 copy exch length lt {
-    2 copy get exch 1 add exch
-  } {
-    ()
-  } ifelse
-} def
-/skipEOD {
-  { currentfile pdfImBuf readline
-    not { pop exit } if
-    (%-EOD-) eq { exit } if } loop
-} def
-/pdfIm { image skipEOD } def
-/pdfImM { fCol imagemask skipEOD } def
-/pr { 2 index 2 index 3 2 roll putinterval 4 add } def
-/pdfImClip {
-  gsave
-  0 2 4 index length 1 sub {
-    dup 4 index exch 2 copy
-    get 5 index div put
-    1 add 3 index exch 2 copy
-    get 3 index div put
-  } for
-  pop pop rectclip
-} def
-/pdfImClipEnd { grestore } def
-% shading operators
-/colordelta {
-  false 0 1 3 index length 1 sub {
-    dup 4 index exch get 3 index 3 2 roll get sub abs 0.004 gt {
-      pop true
-    } if
-  } for
-  exch pop exch pop
-} def
-/funcCol { func n array astore } def
-/funcSH {
-  dup 0 eq {
-    true
-  } {
-    dup 6 eq {
-      false
-    } {
-      4 index 4 index funcCol dup
-      6 index 4 index funcCol dup
-      3 1 roll colordelta 3 1 roll
-      5 index 5 index funcCol dup
-      3 1 roll colordelta 3 1 roll
-      6 index 8 index funcCol dup
-      3 1 roll colordelta 3 1 roll
-      colordelta or or or
-    } ifelse
-  } ifelse
+50 dict begin
+/q { gsave } bind def
+/Q { grestore } bind def
+/cm { 6 array astore concat } bind def
+/w { setlinewidth } bind def
+/J { setlinecap } bind def
+/j { setlinejoin } bind def
+/M { setmiterlimit } bind def
+/d { setdash } bind def
+/m { moveto } bind def
+/l { lineto } bind def
+/c { curveto } bind def
+/h { closepath } bind def
+/re { exch dup neg 3 1 roll 5 3 roll moveto 0 rlineto
+      0 exch rlineto 0 rlineto closepath } bind def
+/S { stroke } bind def
+/f { fill } bind def
+/f* { eofill } bind def
+/n { newpath } bind def
+/W { clip } bind def
+/W* { eoclip } bind def
+/BT { } bind def
+/ET { } bind def
+/BDC { mark 3 1 roll /BDC pdfmark } bind def
+/EMC { mark /EMC pdfmark } bind def
+/cairo_store_point { /cairo_point_y exch def /cairo_point_x exch def } def
+/Tj { show currentpoint cairo_store_point } bind def
+/TJ {
   {
-    1 add
-    4 index 3 index add 0.5 mul exch 4 index 3 index add 0.5 mul exch
-    6 index 6 index 4 index 4 index 4 index funcSH
-    2 index 6 index 6 index 4 index 4 index funcSH
-    6 index 2 index 4 index 6 index 4 index funcSH
-    5 3 roll 3 2 roll funcSH pop pop
-  } {
-    pop 3 index 2 index add 0.5 mul 3 index  2 index add 0.5 mul
-    funcCol sc
-    dup 4 index exch mat transform m
-    3 index 3 index mat transform l
-    1 index 3 index mat transform l
-    mat transform l pop pop h f*
-  } ifelse
+    dup
+    type /stringtype eq
+    { show } { -0.001 mul 0 cairo_font_matrix dtransform rmoveto } ifelse
+  } forall
+  currentpoint cairo_store_point
+} bind def
+/cairo_selectfont { cairo_font_matrix aload pop pop pop 0 0 6 array astore
+    cairo_font exch selectfont cairo_point_x cairo_point_y moveto } bind def
+/Tf { pop /cairo_font exch def /cairo_font_matrix where
+      { pop cairo_selectfont } if } bind def
+/Td { matrix translate cairo_font_matrix matrix concatmatrix dup
+      /cairo_font_matrix exch def dup 4 get exch 5 get cairo_store_point
+      /cairo_font where { pop cairo_selectfont } if } bind def
+/Tm { 2 copy 8 2 roll 6 array astore /cairo_font_matrix exch def
+      cairo_store_point /cairo_font where { pop cairo_selectfont } if } bind def
+/g { setgray } bind def
+/rg { setrgbcolor } bind def
+/d1 { setcachedevice } bind def
+/cairo_data_source {
+  CairoDataIndex CairoData length lt
+    { CairoData CairoDataIndex get /CairoDataIndex CairoDataIndex 1 add def }
+    { () } ifelse
 } def
-/axialCol {
-  dup 0 lt {
-    pop t0
-  } {
-    dup 1 gt {
-      pop t1
-    } {
-      dt mul t0 add
-    } ifelse
-  } ifelse
-  func n array astore
-} def
-/axialSH {
-  dup 0 eq {
-    true
-  } {
-    dup 8 eq {
-      false
-    } {
-      2 index axialCol 2 index axialCol colordelta
-    } ifelse
-  } ifelse
-  {
-    1 add 3 1 roll 2 copy add 0.5 mul
-    dup 4 3 roll exch 4 index axialSH
-    exch 3 2 roll axialSH
-  } {
-    pop 2 copy add 0.5 mul
-    axialCol sc
-    exch dup dx mul x0 add exch dy mul y0 add
-    3 2 roll dup dx mul x0 add exch dy mul y0 add
-    dx abs dy abs ge {
-      2 copy yMin sub dy mul dx div add yMin m
-      yMax sub dy mul dx div add yMax l
-      2 copy yMax sub dy mul dx div add yMax l
-      yMin sub dy mul dx div add yMin l
-      h f*
-    } {
-      exch 2 copy xMin sub dx mul dy div add xMin exch m
-      xMax sub dx mul dy div add xMax exch l
-      exch 2 copy xMax sub dx mul dy div add xMax exch l
-      xMin sub dx mul dy div add xMin exch l
-      h f*
-    } ifelse
-  } ifelse
-} def
-/radialCol {
-  dup t0 lt {
-    pop t0
-  } {
-    dup t1 gt {
-      pop t1
-    } if
-  } ifelse
-  func n array astore
-} def
-/radialSH {
-  dup 0 eq {
-    true
-  } {
-    dup 8 eq {
-      false
-    } {
-      2 index dt mul t0 add radialCol
-      2 index dt mul t0 add radialCol colordelta
-    } ifelse
-  } ifelse
-  {
-    1 add 3 1 roll 2 copy add 0.5 mul
-    dup 4 3 roll exch 4 index radialSH
-    exch 3 2 roll radialSH
-  } {
-    pop 2 copy add 0.5 mul dt mul t0 add
-    radialCol sc
-    encl {
-      exch dup dx mul x0 add exch dup dy mul y0 add exch dr mul r0 add
-      0 360 arc h
-      dup dx mul x0 add exch dup dy mul y0 add exch dr mul r0 add
-      360 0 arcn h f
-    } {
-      2 copy
-      dup dx mul x0 add exch dup dy mul y0 add exch dr mul r0 add
-      a1 a2 arcn
-      dup dx mul x0 add exch dup dy mul y0 add exch dr mul r0 add
-      a2 a1 arcn h
-      dup dx mul x0 add exch dup dy mul y0 add exch dr mul r0 add
-      a1 a2 arc
-      dup dx mul x0 add exch dup dy mul y0 add exch dr mul r0 add
-      a2 a1 arc h f
-    } ifelse
-  } ifelse
-} def
-end
-%%EndResource
+/cairo_flush_ascii85_file { cairo_ascii85_file status { cairo_ascii85_file flushfile } if } def
+/cairo_image { image cairo_flush_ascii85_file } def
+/cairo_imagemask { imagemask cairo_flush_ascii85_file } def
 %%EndProlog
 %%BeginSetup
-xpdf begin
-%%BeginResource: font IFREKV+NimbusSanL-Regu
-%!PS-AdobeFont-1.0: NimbusSanL-Regu 1.05a
-%%Title: NimbusSanL-Regu
-%%CreationDate: Thu Mar 20 10:08:51 2003
-%%Creator: Primoz Peterlin
-%%DocumentSuppliedResources: font NimbusSanL-Regu
-% Copyright (URW)++,Copyright 1999 by (URW)++ Design & Development
-% Generated by PfaEdit 1.0 (http://pfaedit.sf.net/)
-%%EndComments
-FontDirectory/NimbusSanL-Regu known{/NimbusSanL-Regu findfont dup/UniqueID known{dup
-/UniqueID get 5020902 eq exch/FontType get 1 eq and}{pop false}ifelse
-{save true}{false}ifelse}{false}ifelse
+%%BeginResource: font f-0-0
+%!FontType1-1.1 f-0-0 1.0
 11 dict begin
-/FontType 1 def
-/FontMatrix [0.001 0 0 0.001 0 0 ]readonly def
-/FontName /IFREKV+NimbusSanL-Regu def
-/FontBBox [-174 -285 1001 953 ]readonly def
+/FontName /f-0-0 def
 /PaintType 0 def
-/FontInfo 9 dict dup begin
-/version (1.05a) readonly def
-/Notice (Copyright \050URW\051++,Copyright 1999 by \050URW\051++ Design & Development) readonly def
-/FullName (Nimbus Sans L Regular) readonly def
-/FamilyName (Nimbus Sans L) readonly def
-/Weight (Regular) readonly def
-/ItalicAngle 0 def
-/isFixedPitch false def
-/UnderlinePosition -151 def
-/UnderlineThickness 50 def
-end readonly def
-/Encoding StandardEncoding def
+/FontType 1 def
+/FontMatrix [0.001 0 0 0.001 0 0] readonly def
+/FontBBox {-8 -217 762 741                                   } readonly def
+/Encoding 256 array
+0 1 255 {1 index exch /.notdef put} for
+dup 44 /comma put
+dup 47 /slash put
+dup 51 /three put
+dup 53 /five put
+dup 58 /colon put
+dup 65 /A put
+dup 67 /C put
+dup 68 /D put
+dup 78 /N put
+dup 79 /O put
+dup 80 /P put
+dup 82 /R put
+dup 85 /U put
+dup 97 /a put
+dup 98 /b put
+dup 99 /c put
+dup 100 /d put
+dup 101 /e put
+dup 102 /f put
+dup 104 /h put
+dup 105 /i put
+dup 108 /l put
+dup 109 /m put
+dup 110 /n put
+dup 111 /o put
+dup 112 /p put
+dup 114 /r put
+dup 115 /s put
+dup 116 /t put
+dup 117 /u put
+dup 118 /v put
+dup 119 /w put
+dup 120 /x put
+dup 121 /y put
+readonly def
 currentdict end
 currentfile eexec
-d9d66f633b846ab284bcf8b0411b772de5ce33c33655f6ff751f340a8d6c01e3
-2e02c24e186ba91b34a1f538959d4450cb683eae5b034d030186901b458d3777
-6b3942bd2e07121385120248891aec2eb33c4e3a0cf00828d0f130c31a918c18
-979fe94379c648ef21abf659253e43cd1253866f157f1df85ae7e8714f061b1e
-aba3ad094fe8d6293916fa82ee4f486c7e513a06d4c9be44306a8287970b4abf
-b6d1f9274a5a0bb6ecf713adbd1260d5d6c4420d357fd486470a74b2f0621b59
-a9373abecdbf32fa68bd4b40be01c02ca58aa027e7f32fcc0bfee0c92ad40c06
-1893911ddd0c0e1818cf81354c6d3bd963081b9ad5a2c4bdd128c90c38d82d41
-6e60eb62af77228ade7aa99ea02318754c0747e0e2dbf8b8cc32cbd7bdd86f66
-f3675d8c84c714bcb8c4f99a56d66d17ddd25dcbe67643c2be4be1e3cc00b15c
-1e00511c7f6faf9382763d6fb6ea7c49535fc1a39936478fba346a3941a43cef
-b46013697fbeae909d92081fea9e1de7cf53ef5ef25e26052c50abf6c47bd71a
-e3fcad36396f4ca4bcde28a1ff4847d74e6ed6b4ac4c6989dac0422d1f4d8b1e
-79b96c62cc9e7531e753f9efbd382781b2f685c20a6ef65b1c2475c3a826eeed
-5c72aa3c5bc9f952a88426642b22d5cd1cde08423d1effbc3085520f9a6c1e27
-5764898da403dba04847e9d5e28bf8fb8953de88b57f54a7d5dd672080a08c88
-030ca2274e00a4af931834e7feae3ec27f366cab5794258f88c40b83801b3ded
-2a898bc73fb19a154bf57612b033604af47aa862983d4ecc4e035627b192fddf
-be75b3f76d3e87702cdd0cc453816e40a72a67f608b2c1071d68aa366c3f26f6
-184ccb5fb40fd206ddcf9685991491b9176080673d0e8ad7eb12c82fae0e0e8e
-07795a5e8110af87411a6aa089b4a8d0fd7cc0b00c0aa601e741d00889e2893e
-f4e732cd4175c042593a426737afd652132cba22ebf217d61431b799cbb83f38
-0c075a92772eba1830359d15b3b9b1de03797ab4777a39ee926a51ef6cb9b73d
-e78b2e9e87b597e784e8fe4edcb035bc790481d36a48723a0de4b921ffbbed2b
-67cf8f14ade0a979f8206406a646e3403c971c69704162f3f3f6a80cd1e429ac
-f72aae248fb870efd1e2e3128fc057563a893b24bd3dc290209ebef0bcccd05b
-a7be59838459b10b5eb4cc14235f8edacf58547aebadd94f406b1c6d95f151a9
-92838ce701d4af2f3b28128e5d063326c6574de1ecf42e11fa684d27815fcd39
-00aedfce9da893d35171cbe8503a9c500c438ad659f201e90af80a18a8fdfbd6
-008e0b79c997b9baef62da4f07cff31eea009d1766f2755bba0470fdfdd2a2a7
-23d6cc8128b133bcf822e3f704593ad9c3ad3e73bf90b522ee165fa75d1d7cca
-b2869d00db65ce1ae6bf53dc8f6d3be2486acddd9df9ba9243aa31d7dc3cad21
-516086a7e2e992d49a922d0027c6ab72ea717ccb069ed0f0b0dbaa34251c8a94
-abd206bbae073231eda6a57ae4dc23b6aa1dc21dd9618fe27d2613d75a1ba66e
-31103d5cc2564bb805670fe1d89d1b1db409fb67a3fbc7233d6cd4743cbaa99e
-598b2dae796f81bc36a12ec58088b80f7bdda0e5fd8387a56df7864a7319e863
-9360b5a44506b38be71280d168397f992408e3e8bc938d4808ab95ccf84d763e
-46936474ec513bef0c35fd178080330302ab660ff7ac1e26179979a8c550b42a
-555b8bac41e93840267d7d1a951a54912d78ed733e90ef3ee623c03dc14b8d20
-047154d6d5b0dc04dd7d589d339353f5cabf827f49549090a230ba564503ffb3
-62f8485896191be975e132b1c20cd382eb8eec2982333428081f09f426bdbccd
-4a743de63b7a8395f625ba36d9134ffb8994579e0abc08466dd6a28b95a61197
-0044f0d6fff9a0d133185d44f9d51dcb9aa35cba2e22779c13dc49945c60523b
-c0392b050b9540bda7e41941a3fcb02f08060e2cc989ba3e13b958c0df5aaf91
-f50d9a6bab6a3c7793dd611f66c16e21a607bccbbb8e36c9de8b4fdc7f37fda0
-e209928f53ab7e5af1dab361261f8e2ae29c1c9143b78c1c9a08981f789a69ac
-de989b3fd5a07cdb16d9beb4252d67c718c2a4595075c1818f6a1d30f81664f2
-aeda58aecfed688a8dc0b24157089e579969c9bf448f92e9eb110e4a01476be6
-8e839dd0a973c6552c3719cb2fb7c4b1311adb97c07ba24772529ceb51bb2a10
-44b616c6a5ae051f9fd2151f83b22bfe8f6e8615bcd0e6cffe077688c3658889
-21e4560b598b4ecb16eab8e169a5f197b2dfa31af1544e5a4c42f93ee60c9b24
-d78da80b72bc08668e391ade6cae738e89fbac2679bf0391c50fb3bd9ada1227
-b4558d517ae2681176cefb2bca17346c201b641ede7bee8ff09fa82d5e4c5fc5
-41ccd82439ad70af745817ca28e2276477c6ecc6f91259113b05dfcb25a3ced4
-d9788ec707a95c244f5f972668d327a0077445cdb87e2348c600b526ad5d4add
-022369680d03bf1fe232658a2225231d78b531660ec5e7bc811be21f547d4aac
-c98f1d859eea5655b444908789880ddbf3f09f9d98f298386b567e12f83c0591
-b53cbd3d2b9039c5b2765fe2380bf5aae7a6bdf29de8d20c21fa7ec33af38f48
-f5770432d63b1c903e5652485d15d9b48709e18ab6dce8ef92201387bd36422a
-090b991db414438c360d6630f416d87d87f63f773b666dd60219561dab23143a
-54020a8d0cd9ddf5f20a5584281a2a331fd74de3baee99339842a2b61af6330d
-3dc2e7b0a4df9af3883027a2c2be28614b9fa2ce8c1c8a16918ec14e06d73f2f
-465647cc70f4d51c2b1cd19e7590cc8e84b16a1a9dd8adfaf3fddea07bd62f4d
-3d8832084aefd663c5f242bc53a32b42160a5d17b703a11d3ed171be4b505a63
-372b85e9b6306c41216fad879fa31b15e36af83a28ed3662fc3725f23d575db8
-c761ac3e78d52a5481d05cc606309c9eeadf92c2ab83abbb4a74ca267d25115d
-d6c47ac7161b360aaafbf9fe3285000ce1282aaefae19adf53b1ff0278b99b72
-224350c95d7419226916d269bd4111b56f91c28772d0f934dca7dcac22adba63
-388828efa0dd031137033d8663103b2af50c146052710677e899be3c11e4fcae
-2ca13d143c634df87763bdf50ed37151037384e63fdea1ad1713f40d3f1d0fff
-f0c35b5eb171b30f1b65f5424b0527971075a2dd734a55bc7e70763ef5610ba0
-17ed8638b7628fc497884ed4a8188714791db9dda7c98aea9bca324053e68685
-e7a1476800a7ab03db07b002e46c82a811cdd29c8ecec20ebd8a747cce0f602e
-5399cc12d9d0397fbe13acfdd02205f3cf5fcc722616b4874ada8ea3d572d9a2
-6f356d9ca9d7f5bfdfc35eb3b1f0f614858635252941e95325d1f3d99adaf163
-82e15e9d27c288221fd85d2fdc15aa2dd83cdb27cf0a652c022ab9d8180d57a8
-ba52d6e44eaebe3062988374051f72f0e023aa97c41cbf40791f7d1aee21f89e
-73145ad9b45d11b8d8c717e400739fe546a913c1d3b135eae60f5210428296d3
-7a8de6d6a51658ba6ca65017a548d28e0a6aa71e481ff3f74e375baa095a828e
-f3e92b5dba23f1b24027e823c47590c95ab05672474b62b065e35fe34989c9f5
-a23317e4fbe95450ca3ae9e978a3fd3d113efa308ae782f7d90d790de097716b
-0fcfcbf05590c81c7d6d4f862453ca49ba57e2532bb30e5860dfc00dd934f485
-f3f19edbcd5be5d3eb7162718a91ac725d9cc591881c4f1b3bc1033aace34607
-04fa78547fe3d8e4e6b3b4d2363d0a8efa7d82b369d9d5e602975a580885b805
-964694dbb725efe4ebeeacc333219cf917b9a5859c231149ee655e64fa31cc9d
-998f64a4784ddbbf2efe2306477d2fabac6b5971552c393ca16642d36602d466
-701b58405f93670574ce0d59f4fed7025c73d37e2dfedbeba57061d4b3d731a0
-57ca47f819cda128df1b9cfbcc7da5f850953f85a8889dd3f3c0e4eb2f710048
-6b3ccb239fdbbe2e2a4f120db97af9673bad9cc0d942d91a4f4da15a8339c44a
-9d34c34799eca9391c87f97b8d38766b442184899eb895030117bdab6ee38028
-44588081019e1ec0eac64e57d24d400ba136e6e09fa293a0787acf2221220f63
-a3e0b828555d5ed0576a11a47c478235b580467336f0ece094b93e6c20389cc2
-6a96a10f5a033f269c5fb6a5f0ec4eecb856b1d659d5d46a158262e4153a11a2
-f704767f3ef3aa6be4e3460d67c21aa75d70cca668061391f5321edf2cd0c323
-ec6a7f022c9f19a42f002045cbb24dcdacb011953d093b802d777cc5bea2e72c
-8ec91cdfa58d6ad2e7b59ae74f71f313a7ba02416e71fda5e29d6a26f813f6fd
-43031a0be666711c70918bf05e699fb8c620385e067fbaadd495d3d133fe0639
-8c1f4d2fce94efaf1340378329e7c42358c6aa31814ab1848d2574cc6f1e79c0
-c2c2f76597f9a325a6af9c95f313520e869609a0dba2d070e6659be7f135b4df
-c5794319f802c12bfc16ad317f35cdf146512f2ddc6a290c79462b0f4e39ee25
-24bdf8fa8c9676c0e5334c947b9e0d15756ac606fe977893fd516012cbbc70f6
-7e9763f86ab6642baccde31d94cc570f42f71c13a886318821e8cd5cfd17bbd5
-1e27f969905b66354777c0a4bcee2a7ec2710e18a250b59acdc0aea79a0d5ba2
-4a3c490ff2c0fae192242b71e561a23fb057d43b472ef7d9d01fed592c0a672c
-aebf09d746692bf7a23b9ca5f15f2a4f67cb8d6c76504e16286d03f20576b3f6
-419057f6149fa24db7388c3167158be7fae639e77c88e93270554d7ac267e54d
-ae7c68ccdbcc1da1d3dee13c20034255ec4747ec47fad750f6a4f6cf4261928a
-ade866e697ab135a58ebc90f5c3432de54bbd5446b98776a0fe5f9c58175d4df
-b4a3c98eb942f9a6bdc6e02de585c7abda1dc383edc7a48e7de4f46ad0f81962
-485772d5dea840bede7243036e55a4eb9d5a19177b551c465c99a74b2b092ad9
-2213a672303c086aa0aa81096afd5d7e81b5197ce3fb12ba76d2c2f20451cf87
-70e2491d6ed16d49eb149edf7312bfa7d2f30b708e4930e4395174806f30a355
-a77186636f5fdf4019b724070f593781a8f6c535bb0ed23098fefd369baded53
-cdd973cbd52216fc1533273edd56df71c3ec085bdd11ad46f9def8ccdfe02667
-4abaf8b019541d68e99da58edf9565bc25360d8f533f2b2d669a582ac5480738
-5a7f553714750f761f6e7f37ac2d09a61ffacfaee641f3043102b62be4198f62
-e843a75759afa94e2e12df6aac3e358baa99d069327e6e5a01cb0ddbba61cf5b
-de6edbc55bde579bf3a77c9bad154ebdfbb8fa76fc15a99e0248d0fa1f9250b5
-91fe09a6053350ff7a2910712bfd20548ed747ebb27dbdf422bc87c79b14ee3c
-01453145447382831d480a44adaba0244abd82be1a7a5b902043280992056fd6
-27dbf44d2cf62891d50b30a9a725eb6813de42ce3ad06c444e9d82ee4c2cae87
-58b14f0582c6284a0e661d877613cfc0dd9183792766e6b731ffe08a28fa99c7
-cbdfadccd58ba32cf591d1be1cf42c8f6a380af98ce0b43a28e388e78999603a
-1ee44d9125affa3dc9bd47446a8fa1a5745359bf8759c7f29d0751a588bff3c3
-cc3a80e4dc2033f79161d5c869a8fa8c3561b49ffb46ce9c76cdfb37ed2df052
-d2186339037e2a57d1151a4e37b7c00deed132091b05a3a4ec24ab8e73f885f9
-4d1c48c1fe35632d15c9ba32a9e322eae4ca2558aaaeec11459edc23f2f0071c
-48359519b1979fd21c59583f999d90a61a0a8760d5c742bea213f1258b9d274b
-a3eaaeaabcd1f7e2d77873202c1b63b59bc94b67b31a877d5fadb08569c709f9
-47ac06607c2a44570e36eeb023dcfb3ce2a3465fcee18d4f0479eb4c74c2b3fb
-f4bcccfcda8616870cbd6d24871d0f7062b779f4b17c7a02d94e43634c403c77
-8b2e75de222017edf342da51fe0912b198fad385bf6bf8f1281bff2a97ef0812
-bfde901029feea3b32c69e409565844890a9c4190abd189c4e89c4093d88ea07
-7499e7e2a20297698c35422bf1fb99dc403bb9196d265d8d0890e29b14c14b4b
-9adc53b87d12dd8a8a7bb1386e477e0f5d64712fa2d38679abe597a7a651c7a4
-fefbd85c4c47675b4a4c40e8ababe0841e4f245dec5f607ec35b27a9d5e12bb0
-76ed1249db4a365a1d4626a6c9f263c6f51f9b830812081917a4f806e9db7f66
-f1752572ad1c8158e9ae2282a4c2452b870f5d4eb3e6f35a6c6be14e2fa3c2c2
-0db258524a6c07e024686daf9dbef262e765a88fb2fed6f150d767d95fb350f8
-bbb649496c06214049c83bafa8a167f84342451abaa7e74fab90ed303d2f7ef5
-a9ce0af7fd1e9a6ef6adce1c585f50e94ab5a0b8da5e8af8d9118048c3547dd1
-91c285cb58670c0d3aa8a0dbe08fab705788ae982071f11cd2d2f47a2cfe2b8d
-c608111ff2868f3637512abd0c949ed96f91d594bd163c072ddbffc8c6bd7b13
-ab8ed3e7183a00fc2c8d02e696842fd2beaecb4e05a598ed60faf1c37ac5f080
-9432537ef94b350d8e235de03d71d0f648810186b168608f7a940160b8f7a691
-723c54857f956bef76c7814a65bbed505c60910820ac48cf884e3c0b457a4b20
-253db733efc93256190c4e7ef54aa1f843c459993fdbad6e7ef03456a03bdb40
-3fde3111c47ec1cc9d6d8ff0120b63db20b2c1cf6340405e3ced4cc526cd3a91
-d8e86b0951d18ffbef9dff1d8b60105a5db8d04d476e0bb3713835b47a29903c
-0f5234864774deb409224a752de4e2b631d1b27ccf17f7eda0d5c25db922183b
-3d5618e69f4cb3e696863aabd5ef5cd2092558f89f32fcbfc7f7bef04a0495fa
-2461761bc55f1b3108ff65fce0e1aa57fc79c9b706430e456f13990f65618bcf
-e5f27db8f49b01951979fcec9d00d27fb0c40fe90c98912ed79b8f717076b8d7
-0ab7b4dde415ab0ef6d30630b014c21cfbd82ff3af8f4e6c4d0aaabc1b32e871
-80bac383237cb550e18f98ec7691d39f216f7c1f70efa04f059473766499cc78
-80498a88642352f6ddb66656d28e56e87c8792a273aa2cf28409d0b465928d28
-789dd5cf322d45cc4d6933a750aa9f800a2a28ec7986506e07e0aced9de7b07f
-30fcaf412a37ddd0fca976d8f7e0b066260936d3c0d0d594104cfa71d0a0ecd2
-73c0997797bc70546ae181e28ea7190fa6b1414f26152e8bb228db0dc5e3f9bf
-46a58f6837afed6148603c63a8bf118b6b74139903ef2f8db5e3fab85fb22460
-19b4f196c0bf8568a19d3152651e2435dab7e088ab32a28869872e7cdf8388c9
-c6d1cf638f2732e592860562de9191abb5ee73a3adb3c22dac6264d05aefc17d
-a5dd565161f334a8f68c231fbb6e5055a23c30ebdc0fbb3d77c7c8c1ab50d8d3
-40d3176e5f13bdbcc843329df1f5cdf4042f3506e12d867ec2e19fff0df18eb9
-74a71ac861300a0560a9fc6809117decc3c66c791366bddd60201773721bde37
-465e662d55e9bb0e0ae075fe1f0fa5475c974037881fe6b5b65aaccf02cbda5c
-9cd948268f936a1000a34e0f75210772396e1ea9c377279886fee76649dff832
-84a33087935b4974849cf940fe36768e0bfda1a29c0299fc4e2e2502636701ae
-2b123009d3a49a953def964bce48ebf9f928828293769c49aa3e816b449ad59b
-fe328437ba04c0f56344da0312d901041e8877f0d76076893a5a0f166a1bf534
-404880680213b3683ec723e541f69092f69128e6205d2ea003bdfc420576ab5a
-265efd0e8164265483fe414d196a6b1b86781cba209bb37f719842c5e63cce20
-d7072819bced1134894df0cfb2503f2377a91bd1c91a361e4d2616b1ff6a6a96
-d86e9c29d54988ded61d0f00bf696695d021a3a9f559eda06d47f043c3364ca8
-1642d9914a5beff7
-0000000000000000000000000000000000000000000000000000000000000000
+f983ef0097ece636fb4a96c74d26ab84185f6dfa4a16a7a1c27bbe3f1156aea698df336d20b467
+b10e7f33846656653c5ac6962759d3056cbdb3190bac614b984bf5a132dc418192443014ba63de
+800d392b6fea026574bb2535fd7bb5338f35bf15a88ea328fdaa49670c7852e3d060f3c5d6b07f
+2ef6d0f22646c5d18e19a2ae3ee120390f6dd96f76dcf1e127de5e9299077a00c17c0d71e36e5b
+9d5ec58fceda57739a6a4214d4b79d6c48d2784b60c320323c7acddddf34db833cac0cf109f799
+69d114a330d372e5c978a66acc84e3fe5557f6240856a013ffaa0199444e5c5036f775eba4a5c5
+8cde66cf604b9aca2178431127b8a1ff7ed633a65c04600af5f573483112251cae05fadec936cc
+8dac7a3f8a3ab1bef3a39aef77c611866cd434afda55e08cfbf052d1db42ad819585ff92ac20d3
+c34446904b25a215ec7f6c22ec02ce64ce2f661249c5abc18297d03ff360afb5cb0ece60924a7f
+57b70e6eda100f657f5f9b2d437ebc9caf7225c8b53b37cdfd8d3f91f93f444561b8d11c577b95
+91f2b0b204ac1a0a94ea9ba07f07878a46e8305022cea8843b3def0e1c665bd0d23b0181d7b28d
+d20cbe49611168ab0d231d6cbc34434a4da305c9fa70843f841bf1e02c91c149eb65fc19aad9b4
+3c37bc392b409b3a001ecc62ea7f1227ebcb1e4d4793b2333a50ab0bcb8c2f77eb4937fa3dfc65
+4a0078846e36ddb0d58afa796a4918348adb70aecfb7544e88dc1fb9881c9ab033fbb6d65010f4
+80c7e084c0e15e49f5f01f51799fdb1736018d2f566b2a580d06293aab62665b535b2eeaec9a56
+1f878af9aa4126ba235755a7e3b98e58cd3feafb337846d5f11d175f4e1a8e0dc9537aa0e4c588
+f40f46837c3cce8be0e4eae2d86214a4f8cd1d8a32b0cc3d37c7d36d004318e3eba1acdc4d4a0e
+c082880a3e4a6c3657ea8e0769297406bda40985b37fc18061e2effd985054a5ba10c1f773c321
+7fa6aa70720d35649bf2e260b8b8325664e51a93b1bd97fd20a22db7afd59e7779b3b149136589
+5be91916b5f21f81dac19b28c16b9f1dde5e3d632898a3e67bd7e897a4d7c9e67e202118e18b5c
+1755fa2998a37611fbb37086ac4cee8f24f27ebae981b924f2dc8433f4c1ab8e986178da60679e
+bae34440910ffde9bf3ed1b543d3f5a716436e949db927fa893566a16565fa2301de2a7905ec01
+fcdb74560447ea50cdeda4b6dcbfafc74154199b541661a205ecc299fbd9a74a0612e7c0054af2
+b00010aced27a3c93588774b5f534917d566ca79db02859f108d85f4a743b6d5bf1ea7a2eebb93
+82fa4c2abacb90a87376e55f9ead830f022b56169ea605fe46c0cbfbce48c8508b19e2d5b71243
+e7d264b146785a8933299d03eedb55781adcd9a047eb8f170ef70bb7990fac2df0914f4596195e
+788fe60a237fcab50c63c2c98b03b15826ef14eac1e2e0969bc85681d27b2baee093b1fa68fb4d
+1aa1223d75923f32d1a1821184920441aea480c4c612fc57c2d5b6f0bf95928953ec19b1cf8592
+851df4b3645c2ec12515ff3abf9dc944f8a57bf672d5fa814a19452c94c574e21822fc26beb5c1
+9d3500ee29279d337ab4d7493e362441712efd4b438e4fa54c8eb94da5ab4b333e3490c0dfcc73
+56bd6cc7e70a143dd144e50dca1ef06c790a55a17a05f67ebfa7e266cab6436bfb0b90e5149d1c
+6448a61d29ad7375c49009aae63b23745e9865b247ac0e433bef6d820a520dd186c3272702b280
+39dfc34fb963110048afd56ebab08e4ea2c2cd832601f256ff35e3bd222ad968a357b8ce0438dd
+7674186dd89c648a4d4505aa69767d0bb5b1e77cbd332eb57640caa3ef3ad1747e7cc0997fc9bc
+3e6c73134463aaf785d7df6105cb783c8f1a1f06829d437c0607da6c91880a009909c05e133804
+d913391d9e8927543fa1d17971445cc87c72765319d20da40dbec9e8c78e5b257164133cc87ba9
+8f5a4185e65b0447e64e0ad68eee7c99030af2e3b63c66f92bd99832dd5e66e64aa1762155473a
+49d21c3e3f0bf4bc8265630c768c2e66305024185a40a6c154bd66db5e91a8f7e31aa4447ae6b4
+3964598e2da4b491536cef9dbf71e7087f1820427dba38f79b100985f1af0043fee49a36ad2f0e
+20e70cf7d9f65341e2b348f5ab7998ff38c7efec047e505dcb5571ac23cad65bab84a3c06dba32
+1448b9565aa7b1ba1c040d7f4f974622d3f17a2ea3359ee17e6bc73fe0f687e850a95b33df7582
+e296838d7d7f7f9d7e745bcbab7b08256b094685a09d725e1e0afd610ae5b9e94a7bd35117f597
+de456d7302ff5f67457842497717c8c1d26a95b905e5119a07e2f656ca5d2d1856cf30e8c3a650
+7dc342aa917dc9af2b364ef2dcc82a337ca31dcaf7890507a29fd157648c77c82efba56dfa81eb
+ec5547cc40bfcf2feafa8eed2c367fa7dd5dd734009c90f9056b96d40bbced67e74ed8aa825436
+bd31b67f23a35348c40f96b7003d182674a4e94157f2fb7cfaf631dc4dacf02076e5c8a3db3a2b
+4b71259036c848c540ebdbbe37133e5220d0a37a1d4f89c3686aa19f9e4ef925f2ab82580fa3ed
+656966901958e200ccdd2ca80864afee42c678aee2a73934bac886cfd429d29401b6217e1484ed
+70e5687a81397b4d9c5030b5b2469a798674f7dec90a479c39ccee77277fc61e8d14d488defb53
+1ea92ae62dd4bbd483757af1329b46edc6bdd39e76b1357e6b3d3a81099da63d302cbc528e4eb8
+2e250cc8c7e0ee7f8b4970f77475f2ce1991e8fabad053f7e3487970a1c892701590bdc614c679
+dd7908664a01ff0d4b5f00095b149c3ef01a4fe5f0a88fd28deb126bf5b311cfde9f5180067f1a
+50a4627cf65a63cf2a927e5fc0e8c384b12e811582acfe6f1a1438086b94f5a5c0834b8003398c
+133e72ba98b9d27553617dfbb98ebc65fc6baaff8bbb5607795e0e0de87a91f77359f5560d1105
+b14c9bc000b072ec07c2603de396023a095c6c72c9b59266f6d92a82a96482d082d2d225432ac7
+985bc67ef9a400d50f69d4bccf381cd5c1e6f21e1f016b943893f126efa00ab7b789daaee7412c
+86f973e160d9647c568d1ed13de5e6d9c4f678d11c1fe215ab48e228378c91848f858c3f8be51c
+5eded6b2ceda5b0b22b7f4f9fad94cc20ed1b36eb2c643d5975b516cb4f0242f727e60813e0d28
+a005231d03b51d3be4d756c97d8e8054e1eaf327222ba3748ff4b3593968e9810329377032db61
+0b78d52f0550a0407873a62a24965dcf243067c1cc0d5aff2dcea1719b1133e39e9ba8d459a89d
+566e676e3be0f70371a8105ca644c436747692b639d6bf587324f9538c986903f2809ca7b33c5a
+f236404307489819bbf1a09b2c55db06808ba44cfecbf065a2a28836ff6ff854a1d272634d8d53
+e3a6f7bfffd1a819aef8b261a6fee4dc5af2ced451302c2b2502af181fb266611cefb3dcd4cfdf
+a680bbe8b43f2f749a2bba6ee6817662949e531c1e989125696032f7dbd0e605927eedd5abd0cb
+11e343f1aa23cb137b60a2aa9592c58b00e35edd44a6c891dc73d43465bcc8c552bdb914353b48
+e5b5421b3785dd0d6219343ee0c2026517fb1e64d9e37b0f86f2ae457c227ea12bbc984d428312
+00e3752b79451d8ce22b43eac64b74cff9b6ca9e122e1d0b795813dea332312449855ae2b47274
+fe4b0ca7880cd99e926f95900adc99ca6420dd58ab4f538cf23299dd7dd9329dcee3735d3640ff
+1268470e066c581426ac435ad7a957a067b074fcafb7f9526a5bdf93e4b96afeafb137e2aadaa8
+2b688cc820ebc2eb75a76ec2fb5bc5bb7326bcac526712b3e654ec0aac8b981ae8ad17886fe54b
+09e420f165f321576bdbf169a5769b45b412a11d3779bd3785033fd8af2648a63fe412a709d3c5
+b64bdf0ac7e3398b5dd928d217427c66967c6bca08fdb3b879bb83d5fd2ae1b8ed3f84b48f8f74
+d51523ae476312fc4aee0842aee1dfbd49b4bab681537ca06c1ff358fa9a4fda6c2ad34770f360
+73b64f39ce08e7606efb110e465452430c2dd6bdf7e0691dd89158c9b061bc0d4c32e64680907b
+6f750a48ad5a8e3d9fe723b251cb606333455c84e1d024b7e9b7e1ef7d6ff00055856ced160bd5
+bfa59baab39c1853bdc72077499bf7e4d446c059cbbbbf16af2925b509706feb254bb511b457e9
+cc4d61e6e8ffc072c05a74ab4bd35aa11dc44278cdabec3e307519e9277ff464e5357263fbdd83
+120c5b3c6ea65288948f0e55a5eef90a1251ca9e8a276586116a1e85418662adee22168a0d4a9b
+232139625ff5f8cd34c6ce46d0aa2841c401abe3e0141ec96bdbb7f7125981bc5308f9b9fa1f9a
+84d03141802f89b6991dd80b7874458c136c71ecf64c1589638ad34499009292b1ed1a4aa58acb
+98e57173089080dc415e2d44f9912eddcc47135ee533c4b3e5765505f87bdcc021010fd966ab1a
+2c2fb222a193ea094a6986a666b2dc145f47b319aa2d3e8a0fb874aee64c2fd302e745e66c61f7
+76a71dd5712769fff4a79b95d82a6f98748c5d62387f5e2ad07b2ddb05fe54aee70cb8b4f52641
+9927979488c065cf7f53358ac2902b5c15b64e0996e852a8e98235d437f3660430070a3ad181fa
+9faa39d846b12774e7e90c7cf56794d5a4b82d9257a91e742263926b078b7c0bb7b6ad8195784d
+001473081e9e41aa307874bb837864b2893247e595459164993e310c87f0ecb12a71baac58cdd8
+0b332e5fb3588be9aeab2131b59740310162e40d6e7f441ad12126999f0288521719ab7e71cc9f
+b16d868bf29d6333f6af1b9a1edce59d16c889f0686b53895c3d5ce1019d98f94efb39624b3af9
+98e3ac0872b0e199e202d3e987a19386f5be83b0826b1d95235c9cf642f4c7bd51d64e464ae146
+c4c13e35443c7ea734d0b37b4cd23a2f4cbd5370bc482084dc9bbba99c9e75e4b6f3271396cb9b
+6c438dc7139e2621884463fe2210f73b7871f3227300a869fa0ba2bbb8bf36d8a1ff5840ef76ad
+49a46e4150f2abaea004a1e3544b0fc0e0bbf8423453914027836fcc355b823bed97352bcde492
+bef3bf7f163f45afbddbd1389d6ce1346a6b8fc81c8bca99a4b697e97a13a346a87f6436ce0cc2
+d6aefcd30d468b096cf1e659a675b28485244d720092c909288f2271585d7bd90263bf769ec882
+23b34b01675880d1d814da733f6f2143c82a0bb3a9f453e624f35e2c8a56d8c2055bb65504a5bc
+58cf73fb5a50fc89526730902588d2c848a72bd0b0f9bb28f8ffecca8eb31fadb6d22d90d9b8bc
+280e90c057893310ca57bf111e0a6edb03f62f7292fd83b6f97bc47ea593137aea2ecad96bb381
+92e07fd2563005e5f2e6b11f404acbf82f43be41efa6634aac29742838519b330af897e7dc16ed
+09fde3ca26f2420000000000000000000000000000000000000000000000000000000000000000
 0000000000000000000000000000000000000000000000000000000000000000
 0000000000000000000000000000000000000000000000000000000000000000
 0000000000000000000000000000000000000000000000000000000000000000
@@ -660,232 +219,103 @@ d86e9c29d54988ded61d0f00bf696695d021a3a9f559eda06d47f043c3364ca8
 0000000000000000000000000000000000000000000000000000000000000000
 cleartomark
 %%EndResource
-/F7_0 /IFREKV+NimbusSanL-Regu 1 1
-[ /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /space/exclam/quotedbl/numbersign/dollar/percent/ampersand/quoteright
-  /parenleft/parenright/asterisk/plus/comma/hyphen/period/slash
-  /zero/one/two/three/four/five/six/seven
-  /eight/nine/colon/semicolon/less/equal/greater/question
-  /at/A/B/C/D/E/F/G
-  /H/I/J/K/L/M/N/O
-  /P/Q/R/S/T/U/V/W
-  /X/Y/Z/bracketleft/backslash/bracketright/asciicircum/underscore
-  /quoteleft/a/b/c/d/e/f/g
-  /h/i/j/k/l/m/n/o
-  /p/q/r/s/t/u/v/w
-  /x/y/z/braceleft/bar/braceright/asciitilde/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/exclamdown/cent/sterling/fraction/yen/florin/section
-  /currency/quotesingle/quotedblleft/guillemotleft/guilsinglleft/guilsinglright/fi/fl
-  /.notdef/endash/dagger/daggerdbl/periodcentered/.notdef/paragraph/bullet
-  /quotesinglbase/quotedblbase/quotedblright/guillemotright/ellipsis/perthousand/.notdef/questiondown
-  /.notdef/grave/acute/circumflex/tilde/macron/breve/dotaccent
-  /dieresis/.notdef/ring/cedilla/.notdef/hungarumlaut/ogonek/caron
-  /emdash/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/AE/.notdef/ordfeminine/.notdef/.notdef/.notdef/.notdef
-  /Lslash/Oslash/OE/ordmasculine/.notdef/.notdef/.notdef/.notdef
-  /.notdef/ae/.notdef/.notdef/.notdef/dotlessi/.notdef/.notdef
-  /lslash/oslash/oe/germandbls/.notdef/.notdef/.notdef/.notdef]
-pdfMakeFont
-%%BeginResource: font GPXKTG+LMMathItalic9-Regular
-%!PS-AdobeFont-1.0: LMMathItalic9-Regular 1.200
-%%CreationDate: 16th September 2009
-% Generated by MetaType1 (a MetaPost-based engine)
-% Copyright 2003--2009 by B. Jackowski and J.M. Nowacki (on behalf of TeX USERS GROUPS).
-% Supported by CSTUG, DANTE eV, GUST, GUTenberg, NTG, and TUG.
-% METATYPE1/Type 1 version by B. Jackowski & J. M. Nowacki
-% from GUST (http://www.gust.org.pl).
-% This work is released under the GUST Font License.
-% For the most recent version of this license see
-% This work has the LPPL maintenance status `maintained'.
-% The Current Maintainer of this work is Bogus\l{}aw Jackowski and Janusz M. Nowacki.
-% This work consists of the files listed in the MANIFEST-Latin-Modern.txt file.
-% ADL: 625 175 0
-%%EndComments
-FontDirectory/LMMathItalic9-Regular known{/LMMathItalic9-Regular findfont dup/UniqueID known{dup
-/UniqueID get 0 eq exch/FontType get 1 eq and}{pop false}ifelse
-{save true}{false}ifelse}{false}ifelse
-17 dict begin
-/FontInfo 9 dict dup begin
-/version(2.003)readonly def
-/Notice(Copyright 2003--2009 by B. Jackowski and J.M. Nowacki (on behalf of TeX USERS GROUPS).)readonly def
-/FullName(LMMathItalic9-Regular)readonly def
-/FamilyName(LMMathItalic9)readonly def
-/Weight(Normal)readonly def
-/isFixedPitch false def
-/ItalicAngle -14.0362 def
-/UnderlinePosition -131 def
-/UnderlineThickness 38 def
-end readonly def
-/FontName /GPXKTG+LMMathItalic9-Regular def
+%%BeginResource: font f-1-0
+%!FontType1-1.1 f-1-0 1.0
+11 dict begin
+/FontName /f-1-0 def
+/PaintType 0 def
+/FontType 1 def
+/FontMatrix [0.001 0 0 0.001 0 0] readonly def
+/FontBBox {0 -205 869 705                                    } readonly def
 /Encoding 256 array
 0 1 255 {1 index exch /.notdef put} for
+dup 44 /comma put
 dup 68 /D put
 dup 82 /R put
 dup 85 /U put
 dup 88 /X put
 dup 89 /Y put
-dup 44 /comma put
 dup 100 /d put
 dup 102 /f put
-dup 222 /pi put
 dup 117 /u put
 dup 120 /x put
 readonly def
-/PaintType 0 def
-/FontType 1 def
-/StrokeWidth 0 def
-/FontMatrix[0.001 0 0 0.001 0 0]readonly def
-%/UniqueID 0 def
-/FontBBox{-29 -250 1075 750}readonly def
 currentdict end
 currentfile eexec
-d9d66f633b846a97b686a97e45a3d0aa0525392eecac163e584a9104d99ad0bc
-1b1844a0e222653fa481b8809b26a46f4c483a5d7e95816ea6582584156cfede
-b994adcff4645140e3617e4d7e1b0e4541cb9f562e55829b4dd880aabe2229e9
-4a9fa259a734d29bba91ba1e2055cbea4339bcbff98d32ceff11f296225caaba
-dca10577a5d431b714726c1278d8101abd1bd8d0bd0174fff9148f8c61c241d9
-2ad360a28616cb4a0670c1bf13e4018ca53ffc8b28e49b30e8028c685c8fffc0
-5f0a4499a4a15881e0a4254902dbf044b321740247ef89269993ce3eeac6f046
-c3156a7b966a757c2fab51dbc521e8cb43ac92fb270782c9a6a127af291ab45c
-519a619db010ba31c7dd9ad5ddbeb91d9105095d2f1d77a793546dfb7fc7e139
-e04e4f62f509cff17b1acd6133b4d107962326ae697c6e8e197fc3d308587247
-1a80597bf0c905c04ae93a8d555fc3e36b3e6bb26d613d99f5818ccc5466a7ae
-7b22c519ed98a9f75e4e9d96daee85548f00063fbf5adb7d3931c3301c261c8d
-a82da8eab12cb5389fe7573b1828d972e29b49d7482dcfd683cadf9a82655e4e
-9467b9a16e6f4ec3517969ba5fab8223bbc3bfe5666354f6678adc00d7faf09d
-dcb66b5682edab9aa2fa41e3262014ae9f5dc4a4de1a2f41ceb5c6ccf0a61ff9
-8fc215ba20c2e5c06d89fd0c40bddfba44b3d980ec6abeb90edf923601c01dcc
-7c14503791a70fbdd9c56ff5adb8dc4a5e7c149a0938232815df56f5d4db9d44
-45d0a9d2fac0c089739cf73229635b8b0f9b032df7d85f07b62083d0fd7e13b4
-9b92e47a7489d55fb3cf1334fdd8fd1db89c33cba7b4da4731c38374437e9bb8
-30b6e4901f638d75e153e9886b11365106e80cd854c6b1c155fc65e7af6670b5
-32cebdd599b8766812225991d24784496e00be52f473e36d3831d3cecb30db5e
-5b386b2745554be795ca06545e171dd76dae9ea7e7bd324430a2d28d7c2fb191
-f95c1072585e883684db619d0df8604aa5ecd52ce7e24dd58603ebd7ead33174
-d50bca8bc00e4a6d8f1cb6c5426114884b51dd620c94302e531db7b31daa4964
-2ebc43daf9bc9fec4c2ef1d026b441e082296a65d841821c88aca493ccdfdef2
-b50e7b3ff3180a9a9ae03493ff5837128e020d5957149e1afa0f0528d4442f86
-3ca06cdbde3c419f578f53d7c022bffa30978d018b709b0f069e2318f53341f3
-709244297a5b6846271fd375ff54c8cf3549c701002ec7e3830693615747ca78
-0479991c134bdef16e4fbe4e91e9aaeaa7dafd44c995db7119f27b189accfa1c
-ec30f3d3f392c3c46c5fc40bb41453236f59fc689cba73691a03d6990a5dca77
-32a29f37a08a0462d2be053128e0aa631d4e99ee0680e1fc1895fc8bc7f4751d
-15d11f807b285fc1e08bdcc974471292ff926171b0e25fc7ea594e01e0e7cee1
-d3f3a3b4c329912debf2f1fc60c1b1f97d357057b13a2caaa2e1a47767726bd5
-568fee2fc810f914909be6b82efd33741743178cf16f2d4e2880eb4a14263d83
-092cd5abfa557eb42466f27a921214cf0da84fc254fbbbdc95998def2ea825e3
-bb2aeeacc0f308419ac8c8299532c59403567379760ef3c4cfbb9a1266d8d4fa
-c7f0879e6faa36304c37a164203835a1a67777f03b29fc8d835c9f5c91149842
-4d80e3ae4a50642a04ff515a13962603bdacbc78723dff8ffb2050105e0cee04
-dff82bf14931bb6efbde99ef91e5928e83c25cb21f1e27774cc20d0d15dcefee
-96974374bb6e9d392b51363c384bbcdaa0c2b2226895709294ccaa488c45ffaa
-2d9deda7b6efceb488dd5471be9719f7f07ced73262c84a7231efbc222e4a0b5
-2cfefa7387dec5a0b9eea8d276be7b75f053e4b00add06b7ed1080868fccf8c2
-7b8893041f84f2c6da434ea611ebccdb60e268702079c5036c5c41344cc7081e
-8b778b0aafade5a25b10201d202672df6276a805dffb0936772a5a38a46c2dd7
-60e55a38a3438240d2f1d473cdb0d161a284b7bfb9623b3d7e59950f479b42b3
-0331eee94c0b9169ca76119ae610630660aa617fe65bf412ed4cd91f1597d64c
-fc759e5823641b1d87a9f896b001bb71d1775eaf139743bd566ddb167404993c
-30095576a72730e1338b3bd78741023d976d4a524abbe98aaaedfabb31c4899f
-34f5bf921a7f042b4e4ccf144446e6f5b9c2ea029e7355cb91f906daff44e6c7
-c2958565358f1201006d7ca916184a2a8447600e90e6ac7243f6144866228e05
-3ed37fbc0eb2770fdce61984aaba6be70ffab376674f6facd076d1b6aabd0899
-df5f078a1e18124dec8a255e5859056f3c60dede88ba1df08decdb74674bffed
-d14033e46ebdeeacbe2d711f4eb24e6647be39f450f947350e2926a27d510e69
-512b9c70c2434513ce55ba9eeda4317ed42a8dbddf345213cb58d5989fff2b0c
-cae9d3fa667bd00eb27062f8c5dfb2895d0ccc68fcbf51f998e07263a9eaa599
-305d6332b34638a77078c22d133236a88df490bc69b155125c46e0b9321caad8
-3cc8a36f806d6753d23390af0fef7a9fae4339270b8c5d809cb7e2deaa16597e
-0264a7f978d83065bdd9097f2e665d13bbef95108334977e7fe842a2159f2b9c
-8553313ca0dae6a9e866bae054f5a8296c4ea928ce26c718b5e5308ebcde319b
-749b3a175df9bbd265b94c439ec54729beb27be1cdff9b7db62cc74e8171ee39
-b996859472d4167db96b594b7f8296fce3845ed8faf19ef61a7ea9b3ed2a3c73
-3fb9d45f81757cfc8ed6bab5643913c5028d0f35b01f081084d92ea30ac2431d
-eecba6a26303a7593334f55966002be5b2b0e49acb078c0b55a9d3491d7d5739
-53f430eb05c6c1c7c8f89533dafbf030c28797334f1e1229c67d5bba26533acf
-63963449b77b31498f1c66256c554c63bfb62077060020baf108df807b13127f
-7b5e72eab0efaa58ca07156ca75f41ffd7f4be4a37cdcbe71e9191121cad76b5
-178d7a735ce1a0167033aea95311d1a44e9c4e7f1631c8345fa203756736036a
-a3f9e9b278571fbfdf47b2f1f4d97ed2666e9e230b8500bc2d312b443b447d74
-3c96b360db10629d785b7ad2b046cd25b86e6b4c0907c59b1aa42cf2e87d6e4c
-74b830202b899a465cf31e097a3d406b5c9891c8776c830fb8d5d967ddc40b24
-f35eb4c21ba12d98f4f7c4639226c7e0dd0c25d1d66202d3db93a1ee468a6dcb
-1b763bc1c1596be86ec0750b6a6fba685796b275260d3e00c4fecdffc8802e30
-0a49f5442b951a4cdb8713e8293926f48c22306c6a506776f3584e162d5255b4
-2b479fd21e114d770cfe91a1f6493f1bb47968cfe1558610e4c839c812f47cc2
-d71c89fb0176f74c0374cb253fe2332ee69a262d9222db8927dd528f30302de4
-94dab7bb543d5591627462a20f6c038e32b82a524939c4f961195e23ba949040
-8033b7c995e8353ca6ce9be6e6689326b59140f2f1597cabf3c3681849faaa81
-f0d2d8754b252b5437b85e130c0657cca916dd5f1a94e5fe7eef1ee897edc365
-75298341f3bcdc7124c6f73cf1d031e0799ca5380dbe6ce88b9b417b738735b3
-db19bb9e27328f74c54f7e107a104a58ac467559d9b2fbd4a948bbb6e8f4f30d
-fd73dc71e40eb1fd21e1530145d80ba7810357c6d497aca55348d958eb92fd25
-aa0034c22611fb97bcef2fdf36dd27a63c691005c9b82c6ec795ac58e3797861
-6221d54590cc16765ffb32be5aa3c4f63088d98185eae3657d7d322ff94414b4
-613728d9ce176e7dc9f73586c405a7ae53fd4148c6bc96292fd9ce75910a67b8
-07b6835d45ef4cf18088909b701d8dd42121acf7eacfa8dc4220a058f2970318
-4c9d588c5f407305e8d179dfd91bb0c41da5304fce1f1aabe515d9073e8c23fc
-414c8effd54db4aabc211888795cdc4615c5a9d71a3ecea5387a77e42f0a10b7
-a4861a43db0c6060927ec46753bf168801bb4b68da7512eb4d28a3d0ad7e0ce7
-8a619c2a1f183511a56cf4cb2a7520913eee3371161cf59b3f70198aaeda39d2
-0c252de776158b6f57f888bc32361d4d9e6e928c1c3c053d5dcf7f498dd4e9ff
-8ecfccbd6e8486327e6ef2204e0e922ec4bb32a31728646d69119788c7796cc5
-f356bc9a0dc3a04dc5d8f40c7fa40791289e9a8f3debcd868abe440e0811a4fa
-b0fedfe44d1975cdbb0a507e18afac760b6a8846e7a88e0a4b2831d772f3c5f9
-288e8c98a6f34fb2a42e685cc168c76330a9f421a23325879320465361a9ed5e
-304b13fff1328dd9a61077eccad53dd949ca448c645362eb71e91f7ad44f64ee
-f5d91563d1fa4cd86b2ff5a4389c4936cac362f3a556212c17f6d4c16d023d80
-917b1d6e89eb95b3f639871e0da5526f9343a8a6445eac86b6bb7e89252447cf
-9c26a981ee55152a1f66ddc72eb83fe6a79a56a6d41a5a2d5f5f9d40c6dfcb4d
-cee074a7407a07bd7cc8649877c48d2554786662cb5278257c5b7f053ec6050b
-d55fa00f66546aa2301d231a7619a4d74775937d67fef488e4f8e4a3fd915456
-b8d89e309b5d9109926b690bdb0a3306d465b1775e66f0ae9fd88a12a0858ae7
-1d8ed8cb7324aaf940d8615d3dca4b95e1ea5645ef638f3a8e68018f79d6b90e
-45cf3b9c26bddc847c4cd2572f01c4de68dd0311170f8cb251702f28bd444dd1
-b0efda4c699873e283f24fd905c83465f26fc1b261dd8122eb9b3342567b301a
-87c55f9008679be6560348cb638d8c8018b08e47b2b33fd038a0e592c00745a7
-8d6197cc8af67072ea9b4f2325a462e69e39b9be23b8e53951f626c61c00bf86
-988d1ab4d50831db01cb1f691dffa479f922bb3db1c59204e197d7495b2d92c5
-c550217d88efc0b3114f388608f89d2c87c9408feb63dfbfd7c32130f13546c0
-0f17ff14f3013300112029bde6d6b8d6fb11186148849516ce08d90469e95879
-983345bf5f66754006e0b78667b3ff9a5176577d630f7b3489f4d6c452de40ce
-d7d34b796e954c0858b48faac494bc67edae752c93752affc0272d6f0b01279c
-32573c0734899b54b1ea803002235f191b0a1a4dc737ab9906777c3608de6ada
-dfd5b1d95dc9485d58922eda1c11c62d68648a9ba970441f31ae79edd96a3538
-4f077609a7bd63540588baf2db766f73cfbcd87d92a5c0c601c3b4447bbd2206
-32ff189a445007f7981339ae78bc9af29c610a4a5d3075eba3128ec4e16bcfae
-ffb3b4343a72cbf587351a0f32470353b542f75b49262804a395d2dbb81ced56
-6dd1362d66977df6195f7913825ec10131f5db9b7720861ef2905b91976cb518
-431e8d7c9b0276674405cb0b89cfc4e0090683316283670fefed949aecc64b50
-2efbd26aa189db808a9527d9bddd38c8827ad41fe8fdaeb716a1d06b7b15af9f
-7d7f188848c039f9f9284a74839ab0f382fc4b44f3596d8e195a94a4c1287415
-20da35e3fcb14c5431cb5de4d4040a72f28f0a0df4eb27b6a541fc83692c0b15
-8b43a5b852aad9c842a896c07beba690e7f50875ddf46e4b069e5d675384e978
-b98c5b602f139dba2fee04df292c3909c0a87252d94c765142fec98806940715
-75d011c1124fb38cfd2ca239bf8f2ec5a6da08798e33c8c9af840c3908091def
-b32f5020501189d197e1c78216b2f82979e4b3202f9debf0694bce541e02c8b9
-dc26044702046cec5dc93da66f6a7937698444863b185bc0cf750eaf7d924b06
-d6218ad3c842b02c471a86c47435848fa9654344cf09653b7d929fe9bc1130b2
-4f0d3eda5bbebf135fbd7c5bcae220150b97e81ac2f1959a315f1ee7285dfebe
-b69c52d08827b0a527e5a712a5b8c3dbb469d9f12faf1756f555f04923cfb71f
-f2f1f6702715048f9446332a5d9f81cd3558c125e7b6d23bef0716f2ce8a5428
-d84bd43f14d252cfc5466c50098d70bb58b8adce237429e0c27bfb5bf3e7658b
-48d5354e098763b27f6e65b56ae70e4a2ec6e2726ed9f070578546957545c2e3
-0b9507bd56c374be33c319a506e9815fab60eaf0a00fc5771c2c983f0dd0f0d0
-8b8350b63e2820aa6e45214d61df38c50f5ec47d73a5849b01d214a34d35f915
-188111a2651b893aa464a3d3e0c5219ae96370f1bc4877f7ccc8202596fac330
-ee62296358d163131619b1c8053eecb29f1ce587388bced023628cfdb7b4bb0f
-af805eef1564d74f1dd177728c0963f06b48653fda6bafad2ed99440003098a5
-c4
-0000000000000000000000000000000000000000000000000000000000000000
+f983ef0097ece636fb4a96c74d26ab84185f6dfa4a16a7a1c27bbe3f1156aea698df336d20b467
+b10e7f33846656653c5ac6962759d3056cbdb3190bac614b984bf5a132dc418192443014ba63de
+800d392b6fea026574bb2535fd7bb5338f35bf15a88ea328fdaa49670c7852e3d060f3c5d6b07f
+2ef6d0f22646c5d18e19a2ae3ee120390f6dd96f76dcf1e127de5e9299077a00c17c0d71e36e5b
+9d5ec58fceda57739a6a4214d4b79d6c48d2784b60c320323c7acddddf34db833cac0cf109f799
+69d114a330d372e5c978a66acc84e3fe5557f6240856a013ffaa0199444e5c5036f775eba4a5c5
+8cde66cf604b9aca2178431127b8a1ff7ed633a65c04600af5f573483112251caca4fb931eaecf
+5959ba3562b352e580fe165cd2fe1b2f78dcb313d2f93beb7f64b8953464a97c193be73e19f87c
+cf01377ae22452c4a38021045dc09c95c90d23f0588b84c3704906d17588e1cc16c84b4c8a530c
+7d9d2e393317b0f762d34b7189d57c542deb85d61049c597ed0ab107c9017759ccb6fed3a51f8d
+0c5afe56166e50d898833d3a92009d9ae9d23edc31318d6c8148170af0e48967d5b7811daca34e
+0320e8c11f01314137ac93dad9961d0fdb2211441aafe68dfd8f84bb6e44bf355b354d2e80e62a
+394a51128266384e3f8171c6932eca1ee1d67cbb7167ba572c35d11a766020702f97a2f2668a79
+1f8244824e0658e785f6e18b3ee04ed5a34f98fa1bfc106b350709aa2941c1fa82167d6a65541f
+98685b78dcdceec8dc28ce02673aff00fd037b97f71390dce020663f59c65dba370c34f74f4228
+4485bfc28bbf49763ab5bde56ee24736ea98c5d6302076f4054e76234b695dab8c94f0a5376baa
+edf4c67b2cdb0a53a8c14ef3b3c4e0da0f72b3f5cd882c0bd47e8919aed030ebbb77717babdeb4
+2b04297a8b449cff699567873d1033210c19c07dd76af484237c805016a18cee8920309bc75dcb
+b21fb5960de94fb07a6dbd55ed2d98da057a87b4499f93b8e5561a4114045b596b525f474c8301
+3370482d8ce96f8595a83373f624b96c3cc92b0ad4d38b4b8ec5be9cc2e0dbf3112fb0ddef5ab0
+32e6a6800fd3475b8901f039695002ca9297dd53b4b8b0dd2e71dd2b8e426ee7bbd6cc67d8f5dc
+0be26538278cf6c8eb62565f1dee68bd6102a7dbeee0b95e62bbb6def36cafb36b41a69c0f09f5
+d5a71f449e11752e0845aad55cd0af00f0fc18538b735451d3365511d50916271e5aed6bf31086
+1d42f7d184dfb6d5c046d0edc1f70ca51ffff4d341090b481da546730d0223f9a554c243af1a6e
+03a9f19f6dc8a20ae6d9b36c874d6f19f8f0894c659a61436765269170e4636f894bcd08cb018a
+b64b0cb836ed59ea2692fb6b087444b6957cd7181f4e2b49187206c7fdb5f27b5c48841299ec13
+8a4a254922bb05162f24ed396c7d31456b2d6bf296b6cece26b9f5523beff9cd258b6754a81f4c
+bae96a954e1b93cbd68706f79b9580f30032e4d9ad461a9c322d6cc04ddb746a0a6e273f4090a9
+d02f5434fc5fa4d47bb8572892ece49f869e2bf8db25050e14a86df68259dc76903ee661af9bff
+c889dd709ed7dce75880438d95b5394e2bd7dce0fce81ba35cdc5362f4397baa7eaedf480e0800
+d8c104e348350c45294835af19366ed9ca107fb2d49301060e867f7d491db394f2fb12d73a1c9a
+4cabd353e726cbdfef52bd481fff6b49c2f3c500f87f6df3c37205060c30a2373dd62a8e033d46
+ce8f3bd9bd92a781f06d7238f0db17d95f5baada96d043caa55cc81a00a5d707f3408b16e70ab4
+2f96ee67732055ebc0c5b1650c3ef649dddb56a424aeac9a3aea8913d2ca3be8a9491257523307
+9946e080029004eb9c7e7363747531854e02e1256bcc68bf7ac40ef81354437d065ef265a8f2d0
+eebe85cd662daddfba877f5ad605a00cd4dd33dd7f874b30af9340cc6028af926e274030334092
+8f45c526c308eccad0b43d0c7da3b94c09d3d518b7aafabfc9f64122fd97d70024987b4dcf259e
+6abba7dbf6017235f22d10f9839409d351210fc4e2fddc305b3359be53f5ff61102bd18ea8ce28
+78c8983159961d1c32f907e703419b1abb3da30080f925109f8cb52b5e484dd99f369ccc87b8de
+fdf70014c60a802c285727846d9093a60e87aa1a8499a685b2c02b92ba3ace3f046b967e25c989
+5ba2edd221d4ef19804f9781ff9673a21188e499d214c7e34681d0e76e540bc7009f4874c6dee6
+3fe6adb19a2aec2ac62cde90dbd8b3aba647223a3edef9b5e30bfc0d9143f021abe526bda54d06
+ec532e7f720b051fe19c6c3e40c83bd9da2ed90a1581d23dfdd6afbb0424a96c9ff3a1626f857b
+87d15799375620dc26118548e364d4ae0962da8fa7feb8bfccc15913d98ad955f99458504e1634
+8d47f9483954eed860a6dbdf2c005f5caccac594de57969d4cf463ba885c9fa7f2d28027bc73ae
+2f16ed4744fd3c07a3847391320635e22b579ff758d98e23e1251d6dda5537998f93dd338c5108
+209074bd13ae3fcf621bdc42fc3477e3bb8298c4013fb9f2bbaf0df98fddf36c2c33b1946cc7f5
+f77a4bf52a1f779399c659f018577ec45f05b648665045329296d49ef0e8e4b4fdf2f853357e36
+55b83f47133e114c127d47889d81f03ceeeeb585ae7d539be4a8d128784193a60394fef6e7c7f4
+7f3440bdc5163ed0097179c6a3cbfd703334df064b634f8955ca95f205a7210125c1f6908d9a56
+d1da479164f162c6e84b9fa28bbcb7a8fb4d8434e63b26614e8435e80adf1a2dc4bfd9d32f571d
+f5dda43169a08fa41cdcc712a088419bff0681db48fbbf8a3bcb6051bc4d5d200e1d7a86176e81
+b0f79505b3d45f977f3d359f81fccb28eef7438d57748fb816f90ad13142ac6f7d8a12483d606e
+d84cd642eb9da984a8a07c4e83a623a16ae90a3b5bfba537abee551720529b0f7934397e0c1258
+464205dd44e929e34842bb2c3406ce4b65383b1d235f2ea29d6c5f647957494e5910b49d2a1e8f
+1fb70349aa3f51574f18c209c4fec81bb01cca733c9536a90cc17be3664327118f4ae7673b1eb0
+c2e3f15ead035540daecb3589303146e57ee6df61597a9c0d773ebca656d1db7709da621f488e5
+df02a3b6750fdae1194b83d584efc8e4d5d6a6de91c52ca9952408d5051fab8c573de17089c2fb
+58046bfe6621e220a8a38b4c80fcdb794c0f0b2973a9b3a0129d2b551a94b18f8c1095ce2db0f2
+e8d31d2d6f725b4160142837fd780001d69b33653745ce07562e8b4a44bc08bd08005778ac1866
+49316629c85408189a4e4ef157871bd223699cbfa0b7ebc352274a3987fa1ba32e1f825e98146f
+428ea1935ecca67831f0a8f2b801be1822a8e2b25b445b2c5be3b78fba76b8ab957f77e4771100
+afe7edb47b3c119368a2c47a4ca7190e5fa7c6bcc20746c1afd437d258865eb0b59c5a8d56e778
+bbe82e487f956d2c104e4593f13131407c47f7f9b366deb9fa793700f2047077df03c567b8045c
+39bbf4c8b682dc2eb4db584705e0d1724796b026c09cdfd68973043d4237d613d5f1c616880270
+9d529e7a1b496a14a849cdc7cf2bef2b16e51590ee3e5bd9ee970a2fa1d91911c5bb7e4764bfaf
+19356eabad35341e00d96d3e0d7cfe55b369ee3f7ea9e9692a18756904b019726deefbc9188758
+30cf64c7dd9bb0607e5855aa87c8a6d3e7610b8238b739b0ad512057ed16721cdb66994d9517f8
+8431ed6dc458311738dfb4874a82209775726831098b12707c5dda9335ccb0bdbfb21ee5a29688
+f9f3b6e42830531aa292d5eef5dfcd010e0e59b9da37e4f88842c2892d5f1fd43d196954df4b76
+67a88def8c74c8ca8ff73736334e41854fc5cb2144863113d0dd754e34a61de8e126f22f6926c4
+3dfe5c36b06fff4ed6578cbaade268385070fae5b8a576bde4881a1d7b7aa43d88cb92413663ec
+803e41fade26cf8f6f7623454340ed3d823e724fca7b3ddea91f12167dd68eb4973d0f31b1c541
+260000000000000000000000000000000000000000000000000000000000000000
 0000000000000000000000000000000000000000000000000000000000000000
 0000000000000000000000000000000000000000000000000000000000000000
 0000000000000000000000000000000000000000000000000000000000000000
@@ -895,142 +325,36 @@ c4
 0000000000000000000000000000000000000000000000000000000000000000
 cleartomark
 %%EndResource
-/F8_0 /GPXKTG+LMMathItalic9-Regular 1 1
-[ /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/pi/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/comma/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/comma/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/D/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/R/.notdef/.notdef/U/.notdef/.notdef
-  /X/Y/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/d/.notdef/f/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/u/.notdef/.notdef
-  /x/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/pi/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef]
-pdfMakeFont
-%%BeginResource: font ASFATA+LMMathSymbols9-Regular
-%!PS-AdobeFont-1.0: LMMathSymbols9-Regular 1.200
-%%CreationDate: 16th September 2009
-% Generated by MetaType1 (a MetaPost-based engine)
-% Copyright 2003--2009 by B. Jackowski and J.M. Nowacki (on behalf of TeX USERS GROUPS).
-% Supported by CSTUG, DANTE eV, GUST, GUTenberg, NTG, and TUG.
-% METATYPE1/Type 1 version by B. Jackowski & J. M. Nowacki
-% from GUST (http://www.gust.org.pl).
-% This work is released under the GUST Font License.
-% For the most recent version of this license see
-% This work has the LPPL maintenance status `maintained'.
-% The Current Maintainer of this work is Bogus\l{}aw Jackowski and Janusz M. Nowacki.
-% This work consists of the files listed in the MANIFEST-Latin-Modern.txt file.
-% ADL: 625 175 0
-%%EndComments
-FontDirectory/LMMathSymbols9-Regular known{/LMMathSymbols9-Regular findfont dup/UniqueID known{dup
-/UniqueID get 0 eq exch/FontType get 1 eq and}{pop false}ifelse
-{save true}{false}ifelse}{false}ifelse
-17 dict begin
-/FontInfo 9 dict dup begin
-/version(2.003)readonly def
-/Notice(Copyright 2003--2009 by B. Jackowski and J.M. Nowacki (on behalf of TeX USERS GROUPS).)readonly def
-/FullName(LMMathSymbols9-Regular)readonly def
-/FamilyName(LMMathSymbols9)readonly def
-/Weight(Normal)readonly def
-/isFixedPitch false def
-/ItalicAngle -14.0362 def
-/UnderlinePosition -131 def
-/UnderlineThickness 38 def
-end readonly def
-/FontName /ASFATA+LMMathSymbols9-Regular def
+%%BeginResource: font f-1-1
+%!FontType1-1.1 f-1-1 1.0
+11 dict begin
+/FontName /f-1-1 def
+/PaintType 0 def
+/FontType 1 def
+/FontMatrix [0.001 0 0 0.001 0 0] readonly def
+/FontBBox {0 -11 583 431                                     } readonly def
 /Encoding 256 array
 0 1 255 {1 index exch /.notdef put} for
-dup 124 /bar put
-dup 123 /braceleft put
-dup 125 /braceright put
-dup 179 /similar put
+dup 1 /uni03C0 put
 readonly def
-/PaintType 0 def
-/FontType 1 def
-/StrokeWidth 0 def
-/FontMatrix[0.001 0 0 0.001 0 0]readonly def
-%/UniqueID 0 def
-/FontBBox{-30 -958 1146 777}readonly def
 currentdict end
 currentfile eexec
-d9d66f633b846a97b686a97e45a3d0aa0525392eecac163e584a9104d99ad0bc
-1b1844a0e222653fa481b8809b26a46f4c483a5d7e95816ea6582584156cfede
-b994adcff4645140e3617e4d7e1b0e4541cb9f562e55829b4dd880aabe2229e9
-4a9fa259a734d29bba91ba1e2055cbea4339bcbff98d32ceff11f296225caaba
-dca10577a5d431b714726c1278d8101abd1bd8d0bd0174fff9148f8c61c241d9
-2ad360a28616cb4a0670c1bf105bfa1c4baa966be78fd2f618c28b35e2a9abaf
-cfc1090c3fb0905252c41aaed38054d177019225f56a500be560889e991201e0
-4f9b605c0d22769edc54e591e36e37e5fde707bd42c0c024454da2f639f72a9a
-562b5c1d32c6f47fc06b117d908616531a8379dce1701f7f184859612d9f84f9
-0ee31aef799812a99147a8cd30d5f8f8f0307de44f49bbf3d90bd5cd928c311c
-5fecf911d7fc8fe8e201e0d44d475f561b4d301b408d6f65a5db6599ef8381d3
-a95e98a97b23f5a86c8be3c3b94c1a308479628f41b9e93ff27ec82116f66f2f
-bd271967206523ae4c02a14a67d2b92891f190ddb0006d67c9b634c4b3356609
-31b22d23503975d81ef74f52a89ee1ffc9944c72d9cb04321ba7a8777941c162
-31cd5cd07535752ff4a71b86c0bf7d9103d52717b3b3aedd8e2ea9be2aaeeeec
-4f1a6c42f0faa6227cca208dd398c9b06ade21938c0dbba837c4bc1088da17cb
-905d9f2839cf99adb0c7ce7732689949b5d15e20c7857303620e6601e7c8bd08
-1176be46f23db465fb44236357d333f457d6e84b1a2afeb9d34b7150896aadd7
-6b984e1a49cf243e4e286cb9e7a1e08907cb45eed40888431e7b99d1ca3ee7f7
-970e6cfc968967ec84e1a7f5bd8d2fe4c45a80c12b7520ef4cc0765f3152af0b
-6ba130d8f5669f77ef09446ea83b03bdbd6ec2d42b55fc7cdc8c039b9c0ffba0
-329f17b0381e6347bbdd468af1d7777351f100488b0ba50509f3b6c6035afada
-f94ccad8220826029a4189e4e2b3c09e84b2094506b408132390ac7d4227c283
-bec4007de8fb3f1d4114a3441d617e43d24c80dbe4cd55b63811d100661ec3cb
-d7218a108581261514ca01b2c0830ba284fb764a27b4554176456677f380688e
-dc70d9d139837d603b3a8561ec8a143c8159d338b9b2ddf05ac36dd041d954c5
-ea855ad6cde9d0fb067b17c2cb75a0cbab99fde0caf06125ddca0d334f98d755
-d157eb939eb1481b282afec9579cd21f6cfd57c3f75142849b0c4b472af45e4f
-aa3c10b1a1e4e2735a5c09bd672c3e6a26b4f1870f5ffa5b7481050ed96f9f8e
-9e96bc2641db03efbac85ef32455a334042e14145fc66623f3fd86f602e1fa74
-d8ad196f2cb0c4baa5675fc93de5607b266bd730a04e19c61189c15e737ea28e
-7720ddc12a228eae25219421dd83366b5594c8534e26df586f226c0e947e150e
-9768207b6b04d41973f487d4c13533d0668ef78de0c9d9e706205d39c2b77a21
-3d3dbef5c410dca1d11fb84e499992170858168bc80f98c292a96fc13004028a
-5bf6b457e100b15b921b00a924e5c33432e1c1e7eedde794d2b8cfe4bebd5860
-8fe3d0e63b8339f0e96f2027227ee31c1ab92b1e3e7b0abaf8499ab6b85026c6
-742145c66d31726a214741ffcdaa080355998a8d3a9e2ebd9505d874c7a4400d
-f96b5b02dc3fa2c64c0c86313a91686545d11c0e99db4da90aa2f47e7fc928ce
-2f1412228c76eeb5e6038927172906f2535def9162c90958739cf1741c99a773
-44020c26d69d3af8458e446807cee0e532c34df09e1a7505b1d19b7df8999540
-2bc355733270bb8bebef982c99988d1efabf5c7c39f0e2875e7da7fa20785301
-491c808ab7a5a982b6f29ea663dff270d4f28ccbe4d41d16071739b1b1364c18
-a151f4c6fa1f7bf600e31aa79bec66db4aa0f9219efb66e1da13c9cbe9cb2fcb
-d003434c6f10cf2e1b857b8f15b525033a00f4d4765fafb7fe2fabed8404163e
-d3644e7786e76b3d4b31e63dcaf1acf8ca5f4a4dfa048b0532d5a8368f9b57ca
-d5997f06fb9e4a2e561872afd83394b3fb9031a02068e7c833f069c55c207cc1
-1fef526244636710c6663fbea67215a6227fddcf7271bd93caca78074b9e313a
-a30de48b18d8ea6abb0bf6ffd45393afb8f663d7793a0ae70ede8fdad4c4fa8c
-3da6b9661a8b6cd3f1cf93feb6689cc157256e1fb92dccabe99fbd5f1ed3158c
-a8e155be7bed702f07b45ac80377187028ce2752e983001fecf5d964c03d668b
-b381b8be6dd2c05b06053bd3e343eaf64ce6b46e6966b8658be0ca58b5e18f3b
-b8cc7678b12ae2d4b451b92b3fbba9887092da64594f5466ef09f6e0bdd6d448
-0f99be5f705462500be796f72c061c2205a182dc7c2fc2e45bb5214740b2e8b4
-a7e9bb538ef5c9ce2d62ac02f1564f7739f11447aa61c9ae552e451bb34962cc
-0548d4d273518ffa3069eef301670677cdbf
-0000000000000000000000000000000000000000000000000000000000000000
+f983ef0097ece636fb4a96c74d26ab84185f6dfa4a16a7a1c27bbe3f1156aea698df336d20b467
+b10e7f33846656653c5ac6962759d3056cbdb3190bac614b984bf5a132dc418192443014ba63de
+800d392b6fea026574bb2535fd7bb5338f35bf15a88ea328fdaa49670c7852e3d060f3c5d6b07f
+2ef6d0f22646c5d18e19a2ae3ee120390f6dd96f76dcf1e127de5e9299077a00c17c0d71e36e5b
+9d5ec58fceda57739a6a4214d4b79d6c48d2784b60c320323c7acddddf34db833cac0cf109f799
+69d114a330d372e5c978a66acc84e3fe5557f6240856a013ffaa0199444e5c5036f775eba4a5c5
+8cde66cf604b9aca2178431127b8a1ff7ed633a65c04600af5f573483112251cae134058d6a192
+3c6b565d778d9618b31789d664bb543a0e576f252e8520c2d0698c337b75c6632fc7d6cc6dce2a
+99711adacc954287032a12005fece7e81cdec1dba0b6994ed870ceadb6a7ce88f5160f973f982e
+a885133a44d9fd6a889c7bd95b099fae0af780a03f122c3899b3b962207b3c5e6d62032c3aac5f
+1f5cc4885588c2d66fa3c7fccf24f321afc5c45ca5a962109bcf239237e965151576a9637cda8e
+7c5974a902a06af3d99e7401f3efc1fdc8f96c1764ce4a628281824875552c57599329bb43ad85
+8c2307ecc91537a19a750b9fd5d314b23bef1c31878b90dc4f3094f3739a8a32e2d555fdf97ab5
+8965a08d87c6dc62dc7c9b02f303842e9b0430c301b54d97109ce6d3600d061da9d0a31fe4a95a
+3ab5f6a232a249905a8ef38f4a7d82a53077d24b8501c890687bc510047ceea19ebc65c576e718
+59738f9ffe208d6f3f3e044e799d1fde0000000000000000000000000000000000000000000000000000000000000000
 0000000000000000000000000000000000000000000000000000000000000000
 0000000000000000000000000000000000000000000000000000000000000000
 0000000000000000000000000000000000000000000000000000000000000000
@@ -1040,511 +364,120 @@ a7e9bb538ef5c9ce2d62ac02f1564f7739f11447aa61c9ae552e451bb34962cc
 0000000000000000000000000000000000000000000000000000000000000000
 cleartomark
 %%EndResource
-/F9_0 /ASFATA+LMMathSymbols9-Regular 1 1
-[ /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /similar/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/element/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/D/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/braceleft/braceright
-  /.notdef/.notdef/bar/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/braceleft/bar/braceright/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/similar/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef]
-pdfMakeFont
-%%BeginResource: font KQGTVW+LMRoman6-Regular
-%!PS-AdobeFont-1.0: LMRoman6-Regular 2.004
-%%CreationDate: 7th October 2009
-% Generated by MetaType1 (a MetaPost-based engine)
-% Copyright 2003--2009 by B. Jackowski and J.M. Nowacki (on behalf of TeX USERS GROUPS).
-% Supported by CSTUG, DANTE eV, GUST, GUTenberg, NTG, and TUG.
-% METATYPE1/Type 1 version by B. Jackowski & J. M. Nowacki
-% from GUST (http://www.gust.org.pl).
-% This work is released under the GUST Font License.
-% For the most recent version of this license see
-% This work has the LPPL maintenance status `maintained'.
-% The Current Maintainer of this work is Bogus\l{}aw Jackowski and Janusz M. Nowacki.
-% This work consists of the files listed in the MANIFEST-Latin-Modern.txt file.
-% ADL: 806 194 0
-%%EndComments
-FontDirectory/LMRoman6-Regular known{/LMRoman6-Regular findfont dup/UniqueID known{dup
-/UniqueID get 0 eq exch/FontType get 1 eq and}{pop false}ifelse
-{save true}{false}ifelse}{false}ifelse
-17 dict begin
-/FontInfo 9 dict dup begin
-/version(2.004)readonly def
-/Notice(Copyright 2003--2009 by B. Jackowski and J.M. Nowacki (on behalf of TeX USERS GROUPS).)readonly def
-/FullName(LMRoman6-Regular)readonly def
-/FamilyName(LMRoman6)readonly def
-/Weight(Normal)readonly def
-/isFixedPitch false def
-/ItalicAngle 0 def
-/UnderlinePosition -88 def
-/UnderlineThickness 31 def
-end readonly def
-/FontName /KQGTVW+LMRoman6-Regular def
+%%BeginResource: font f-2-0
+%!FontType1-1.1 f-2-0 1.0
+11 dict begin
+/FontName /f-2-0 def
+/PaintType 0 def
+/FontType 1 def
+/FontMatrix [0.001 0 0 0.001 0 0] readonly def
+/FontBBox {0 -250 440 750                                    } readonly def
+/Encoding 256 array
+0 1 255 {1 index exch /.notdef put} for
+dup 123 /braceleft put
+dup 124 /bar put
+dup 125 /braceright put
+readonly def
+currentdict end
+currentfile eexec
+f983ef0097ece636fb4a96c74d26ab84185f6dfa4a16a7a1c27bbe3f1156aea698df336d20b467
+b10e7f33846656653c5ac6962759d3056cbdb3190bac614b984bf5a132dc418192443014ba63de
+800d392b6fea026574bb2535fd7bb5338f35bf15a88ea328fdaa49670c7852e3d060f3c5d6b07f
+2ef6d0f22646c5d18e19a2ae3ee120390f6dd96f76dcf1e127de5e9299077a00c17c0d71e36e5b
+9d5ec58fceda57739a6a4214d4b79d6c48d2784b60c320323c7acddddf34db833cac0cf109f799
+69d114a330d372e5c978a66acc84e3fe5557f6240856a013ffaa0199444e5c5036f775eba4a5c5
+8cde66cf604b9aca2178431127b8a1ff7ed633a65c04600af5f573483112251ca87c5560dc92bb
+34e8205b91e6fd735b4ec0f4176689808e820e598074961f6b7d313b858a002f7e0771cc49810e
+a9bc21f596b42159e4243b2801fe6850333b77280581e7e944c8324c92ee09b09eb0f317627fc8
+2926240d4261c4448d4eba2721de5928377940fae5972603ed08168b9a7f6c02f908ad71fb0f3e
+07479381de122f85b529c3ac407fb24f4abecb1c241965c1272ee91322350e693cd66b83128dba
+da4e186ff7f275c62decc2b6f678ec82ed6693594ec27c0e855551042333d48bcb9b08a515f850
+e76aacf1ed7da74089c104dee07c5f4988a4807f84314afd99ca8e387ef3bf687e412e43423255
+84af9507fed51e164118bc70bf525d01aa9451312714ae62cebb71666819416afe2d623e38211b
+dd61870bcac2ebed9986e6e3a34de8a5a276046818f4ee40af9d392bfc68fd6019a8aac7d194fb
+c6cecc452a74742301d83c3b7e1fe94c96168361d8de5c0637b196c527cb8c2d56696bc029c062
+19a9dfdfced38c494a33dccd43ac171531088bc506150ca684cc88f08207213e7ab28ce9ea5141
+46c53b4083cce71aaade0517c48b5ae07a017f68876522e61d079a9ccef2e849acff31e09b1233
+8b097fb83e5fcb8f2be92670149b386573cd22216090a89466109ca64fcaf62a74cac9f13c7666
+c014b143fcb809314bea5d19a45a3b3f52785f865a1f988d95976c015dd54a96673fe02e344609
+9a43a4f465caaa347029e999f87907e21aba1e8ef2e82979014f02e0fa880f7a2c0edded73f028
+606738c4d51744a4466515baa41c8a1a8d332fd80be166d593c6eb75f7a5fd0484db76664b811a
+93ba00bf12984194c23b247b522f73b768667bd7d40de9c988231f74d3f60000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+cleartomark
+%%EndResource
+%%BeginResource: font f-2-1
+%!FontType1-1.1 f-2-1 1.0
+11 dict begin
+/FontName /f-2-1 def
+/PaintType 0 def
+/FontType 1 def
+/FontMatrix [0.001 0 0 0.001 0 0] readonly def
+/FontBBox {0 0 741 372                                       } readonly def
+/Encoding 256 array
+0 1 255 {1 index exch /.notdef put} for
+dup 1 /uni223C put
+readonly def
+currentdict end
+currentfile eexec
+f983ef0097ece636fb4a96c74d26ab84185f6dfa4a16a7a1c27bbe3f1156aea698df336d20b467
+b10e7f33846656653c5ac6962759d3056cbdb3190bac614b984bf5a132dc418192443014ba63de
+800d392b6fea026574bb2535fd7bb5338f35bf15a88ea328fdaa49670c7852e3d060f3c5d6b07f
+2ef6d0f22646c5d18e19a2ae3ee120390f6dd96f76dcf1e127de5e9299077a00c17c0d71e36e5b
+9d5ec58fceda57739a6a4214d4b79d6c48d2784b60c320323c7acddddf34db833cac0cf109f799
+69d114a330d372e5c978a66acc84e3fe5557f6240856a013ffaa0199444e5c5036f775eba4a5c5
+8cde66cf604b9aca2178431127b8a1ff7ed633a65c04600af5f573483112251cae134058d6a192
+3c6b565d778d9618b31789d664bb543a0e576f252e8520c2d0698c337b75c6632fc7d6cc6dce2a
+99711adacc95402536e700a11a5aa2a15ca473ef99f8e3084cbecf89eed3ef6c86cbddf01a719e
+299a7c1f2b0d35431d720ef154be39a53f3afe109bc6f7a8f9f571d55f5901ce26f6a01e8a1ab2
+4738dba783c65cd7fc1c9b281ce85bf613ee82ef9f02314be7774ef10983cd82b3297e4cb2a9ca
+d59f9bf419a979b6feb66725a5bc4a44cc6cf3a32f9faedbf7b9e21e614d0b81505e92d8d1e7ba
+f68fadd0277a2e46a7d2728dd616c38bbb6f67075ac9192b6ce44f9a4c2cd1b4636dd438b7a047
+c95fb6c826d9662d6889badf69ab6145cac488cb0ecbd8fac5f08c64815691701c134537137e0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+cleartomark
+%%EndResource
+%%BeginResource: font f-3-0
+%!FontType1-1.1 f-3-0 1.0
+11 dict begin
+/FontName /f-3-0 def
+/PaintType 0 def
+/FontType 1 def
+/FontMatrix [0.001 0 0 0.001 0 0] readonly def
+/FontBBox {0 -21 550 665                                     } readonly def
 /Encoding 256 array
 0 1 255 {1 index exch /.notdef put} for
 dup 48 /zero put
 readonly def
-/PaintType 0 def
-/FontType 1 def
-/StrokeWidth 0 def
-/FontMatrix[0.001 0 0 0.001 0 0]readonly def
-%/UniqueID 0 def
-/FontBBox{-515 -298 1647 1125}readonly def
 currentdict end
 currentfile eexec
-d9d66f633b846a97b686a97e45a3d0aa0525392eecac163e584a9104d99ad0bc
-1b1844a0e222653fa481b8809b26a46f4c483a5d7e95816ea6582584156cfede
-b994adcff4645140e3617e4d7e1b0e4541cb9f562e55829b4dd880aabe2229e9
-4a9fa259a734d29bba91ba1e2055cbea4339bcbff98d32ceff11f296225caaba
-dca10577a5d431b714726c1278d8101abd1bd8d0bd0174fff9148f8c61c241d9
-2ad360a28616cb4a0670c1bf13e7ac5e68123f9dfad1150ffe135989c22b412b
-63bec913da6144549f051416c71903e13237781a5dd70e8333f80d9f0e493687
-94a83b2f049e14761efe435983c72a913217c8946e4deb22a9db2fd68b53b9b4
-02761774e0e713eb4a4fc9c587a325c91693adbc62df65291d5eb7bd830949c3
-35df08289d902f15122c50260eee2b47e043acf386043bc0b77b47f761487099
-f3ee8b97e5f18dcae51b94317c8f4decc130cec55ee16a19c81d4d1668127c7b
-86c63787aa273cda19f2dce459a6bdced90e3c60b9f7da6a0715d2d12f8b805a
-5203a948442c2e5796d5cd20544385db0893ab62040e1e7f33167592f1944e2a
-af140eb52e80ac868a5e53b529b98c77e46244f0b9d46a2fba3e0040cf5a1d5b
-8cf20fde7c876b9af4a5f6798ed83e56e985dc30ee5a3b2d5ea30f640da2db67
-1783f69da070954570f579c316046d8a6b7eeebac73f338a8b7d40470b4468d8
-cd9ba8b731e8581c69a41fe873d6ecf58f4962ab44706743806bdb909276ee0e
-99e10a530147c9c14638387f89b169ccea629de9aebc010589ee04588a992e08
-30b37ab3df923029b8f6bf19c1c728797aeb5c0f2044753ba4c7d1437e2b9b1b
-3dae6a15672ef1f238d1ab8f873dbf5264d704fb19f5c1cfa0e5168002b3741f
-0134e79412f5b0afabbf3069460c10225e6f7bade64f07074c9d594f6f7514ca
-5b8a7750faf214600fb248ad5e8d9ff734ee44ca79a585268a06c6fd4e294257
-0f814fae80c1a7776acfe85d3159ed173f8c4ef0456171564e9a2e1c26464408
-16b747d137d37316a340fb72bc005029a06df8ba48e9aacdf832ba2745c448e7
-9225ce3a522b46e18f5733663105d638e571758c9e8d9121ee819e4a12676318
-11f0c568b81e1502a5d168139f197f7a71fe60ccb05063c6d9d8a0048e60f9c9
-5cfff69afb554b3534796218449d2bb97fe15bd1a6ff104bf67f8eba5c3c39b0
-24adac78ac4ff61d5847f0a110651c32f48c68db80f2291bb2008e75c7fe5d6d
-a654aa4124d577d7f15d0f072c365e8335c5459ac68d884e15aca3ba78223421
-2a72336d6daa37601703dacac3f06dd1f83fa50c90c89648d46f2741b3a99d5b
-30f9c2f540ca75e18b3418b41564ed71bd85ac96efc164226b9c2eea6b96662f
-16d8d0caa47078d98f848bc47519f457699ffa65ad80cf22e61904c92a4fcd68
-f8c5389bc7b4ddb5e46728ad90e833f397246ea4c44a12ef33a54d251a9ba5fd
-e6d30f9b08478df3844babf04ca767e3a772d2111082cd9bfcaae019c01bf1f6
-e94da8bca8d91896e73afc4da03a52eefd6ec22a7391465049c3fbcd1349304b
-2f9ec4d5c57518e8210fc2c61da668e21535fa1b41fcc74614129fecd357c3be
-8a037cd5a71a87d56e0b63bb3e403b2ef8c1e77099fe3ec477b523da5c966fd7
-221b1b7fa3b477c5d9ca00aa6dc57b7c497318cdb711169ee774783650f59a03
-7df825bc134b927467a32c20ac38d1f0cb9ea474cd30df727985d1d1f0cf0362
-d02534f7bd45affee4a2363aa76233947ea65f1b8a550dbc58bd7f145b7364ad
-fd3e68160ae0d42a628e9cec9e0b59788eb9b9fc1305223713165281177a7ad2
-4b7591c4260450089dcfbbbe49f32a57a4764e0c948034d90f8fb896d5153bd6
-f6d2ac9b7bbbd561f2b3c590bf9140f7bbfa9fbcd5fe24bbe088a6df3ee50851
-feea89c68e3509ff9f8361b6dca9fd280d47041722bd6712420b4b56c7f6c303
-9fc62c37db28ebbff30f651543a11127279ffe3fbd0e0093be719b29629d9ab3
-4f24117c71ec058857c29ce13701a4d4d4c96fc5035dc5af1e9b08909dabd7ea
-c66d120a3911d284dcae2018f883aa804ccffc0437c82a2ff545602010e02fd2
-8ae7f2fda0209d88b57ae69aa5ea146a5f40dea2745c6de79084042794af8485
-f01346cb8e17cd12a285205b2d5d6fbc199b88728874706381e06cab4fef345d
-361e6bfeb0f1ec0768c4b15d651fa8b720dc21de0755eee6f50abbf8f9b50806
-c8fe8dcd943daf3fb4e3a363ce18ebc6955139cdaef7e7417850981e2fc2bb60
-e3ab70fbf5503d2a6d64d19957837efa1c39730568765e65be310a747fb3abdb
-d904b66eec60ced2867442f5fe445763d9c876462297a0ef40ff882b18a11687
-8f50f7f3c3d485d93d8209c94e8875065a8d2f7d8a673aa44000aca51328c628
-017ac93638dea121647c09131af70e9ad8e790239e1c1d34fde64332db4c9ad7
-d440864cc4d39784aca3f8b9058850a3350f75ad6d546aa602fcc642ad0c59d2
-368a1cc3967df6ec4140ac4e1d0433250b7ba271234bc69d166fe6bdad5e74a5
-23cb61f6535ecc5875ec3d858e3bbc4b39c40de66dc5eb6f1998a08adeb2b51f
-d97c947f3caf4a17ca0f8be7ea6a42ba3ac5b28de4438375edae3e3567d66fe5
-afda8dbc9e21bc24df15e8660b29b60e86360c270402144bab54fc694ee1ccdb
-9282b9049df9bc1210afa140909b92a16e8ae2275e83777297529c5ed2573fdd
-10b435c268c6bb20d3a288e01e2b9173557bd09fd07d31d66fafb55b92d9f7f7
-887e49fccf051a2ef3f5a86b1d157c6b3945f5898afa302e1ac7e7711b193dd5
-2979acce3f578a0b968130eab268e561eacd360da23f52378fe5ca9d10043e0d
-df5406c0316645aa6e75b204e643d52b1c06099a4518fd0bc54c4af901907b75
-f55315ad3cca107d2129df2865142fe8d1300ad2309cf4a677aa4c9c1866f183
-af78cdec59a4699bd8b59b8a9bb23d4218042307e484efc0157825f1bac82050
-093b5bc70574dcd9b6a0297ade74569c15471ef357186d5a3c8b16a8d896569d
-2046591b5c19ac80ea9362a11aa9b3d13d06c96dde3f4c9c56e6c9f316a51c9f
-3ee6a9af7cd4f34009615c025bfd7d46f4d43e272ed4423eda32801d0e9acbe1
-fcdb7e7c02d08fb8ae2bea81f9c2737ffead2689aee3e930beff447e37e2052a
-9e884984ec754ad5ffa2a1daa2649deb39d078225def89bfe7329f2b420491ca
-f1794c18ef099c11f12c5f8a59dab86ce7477658a608cb758f210271cd71deae
-81b54335f2ac0799f32a0bafc0a4a4680bd629cee07e06df83614e2e11cba560
-62181f7e5d54a849c5f2f57d79d880e13273f7a423d64d16951a557bb1203f35
-a16209edb6024da5cf1f78c47030152b0b4add1d974400a8c2642147d4b652a8
-f1a7e48df7aae1eb3e34869ad5a9fee87cb3c125ae6cc4f3ee60ff37ac502125
-0fbd02b7d5dca774b841330a2a25aa9cdeb436ddad0590dcdc535482e11336c3
-62aa9e874f4f719293d0b0ee58be36458ab3cc02002c44cd8135ac83acf355b3
-085e56a4087ed0849be7d623321cb031f09cf2dff49e3a9a25496738ea0e3a81
-2228c2a1d208c0429066ee18cb0870b0dc25f2e34900a3997d5b146a99666d5e
-c0fad6ac9f5398b1db51531fd2bcf947e22ea79d2c8f57868e2aab61a3c1d0e3
-23eee764d9af9dd776179c1f610a95c6baf7dacad55e3df95492e74983439ab7
-5bc7a21f225f83c4666063ef638e901a58edede22ff60fab122193f8ca49a403
-53405970223332f61bf1660842463fd6e80288b1d4b191df57ae3a4492672a3b
-30bb7dfc8df26da8f6459fe6477286eb7914b7bf4a14d94594408ad11281f46b
-0d764c6cf527395c123a1c5329f2effa0034d24410fb25da53070c2bbb4411d9
-608f4ff0b2e17182083a2bf0e6ba1de5d3b93ccffd454b0717c5cc75b5ba255e
-1e7ed6c02676970ca89dd69b3df37ed819fa983e63e5097b3c418049903e3f36
-885ad45509fc347d7d032690907a7c3e858f279c4f87b0ef573affa24dfae3ca
-1c359295c7d2967195afd2d94badce1e9d01bcb6037c927f524ee70ad24f140a
-f825f8a370871fc9cc925e6b4450d61534122a2bafe84f9e953a9cc9d9b0860e
-6fc31462ce7d19968ed81aa3d7e7ff5ceac097236f55af6fbcd9af0e167742d0
-bd0e131be6f0af51ff07c966b61b01180333eccd5b3fe94019a96eb493990b04
-c3257d9affe291da3eb108f3896967a2a31a46f239d6f7bc4bdeab3579b57030
-f0e4b1f2bb015d885bf6fc74b2621802b29ca16dbad0a2bf9a151af0cfe69b0d
-f425f90df8fd6b5003d9c6c8787a337728d79651a32408dba3fde5447c987605
-106cc743110373dfd833544a0768af6483293056805f5d584c42b434eae97d37
-91abb04ca2d32cdd53f0bb71ebef1d3fab9cebfa1e7142f0c54e24b71c822123
-61760fa0a3a619baf5f4aaaf767441a835cddfecc3a63a976de6a6c17253f42f
-de32042b5d49a971f125238de14f4f908066d56d63b907649431c05218420dd3
-0b791b1d7359cedc67f92dd22938e33921da5d3f2e4484d88cef40ce313c8754
-b85ab5ec4c96743a5c20da6a81780afef209fd02965bb8288c1787636becafed
-14399a3c13196138c2d5c101c3118210759fd67200dff251db7c95c09e89ea1f
-66eadc34314619800ac8adc2206ab30653430174d252e3fa207717f1ff43dfa0
-932b65c1ff7776fc2ad3cc8496259c1c306102ca1d10405c55f6ef17ee4d8419
-8a9e10e110160d4b90cae05fb023a6e44aec660e02ad5c0e438f964712d0cf4a
-70145d467edcc0085445ca815b0fd701a99e3407ea49c7da55875a3ccd94f522
-edfcae0cbdd9c92e4592e6b82efd33741743178cf16f2d4e2880eb4a142ea2c8
-bece3e39354babbc6606b1dfdf91d076228d14814ba657945be9186686583fa8
-b733579de8aae808c897017a7771fd3ada7dee0a77b08d7963706db8abb55a63
-87e3a4c2c7e3f1538c8476110d7949ac14e89e77b4c64e6618d058d7b7a624a2
-4e9add421346f6422f76d7cd23e6b3f84d362136d36f0b0755ba39708af351c9
-1197a87c065465257fac9f7ee6ea74f7c07916c7b7569e62638fc5f5d55ca10f
-93d53c35497f93a5550cd9de284046ae1e09d56a9947dc9406de7410672590bd
-7bad05176c3402def40de082b544b4af7127ea6d5b8ff5a0735193644b86566f
-c91d67ac3f4a4a96e256fa1a3bd35f446ee3856ce3860d1254aa7843ead0b3ea
-bf78597793e07857de4855462f941de00884102bcc0f7095a3289150a301b15e
-e37dc5f4533724d785c22c645809c6b3b4bc04059c4ce22205c8f61ee2068824
-b4aae5f3d674adac988fd470a860d205ae370e3bf8733f2268afe2f77e6fa649
-cedfb38717c0d90ab406a2f62cd9027e5a7b4d110a1d87636becafed14399a3c
-13196138c2d5c101c311871c2704622aa4ba96347b69e844752017bd93018663
-fdb6255870cd61c8cf7aa8de567d174ec90945404c5b91d51541ac1f598a5843
-d1cad6c5a53fb3bdb005d9ce279029d7f6b88ea20514f3453a08f1898f30fb95
-88358955643b31245412952085c699ef4d7e65adc8ce164b8c424798c06e05f9
-bef1443cd00570b204f24ba7d6b0124b6505105669122d86e83b18d074889ebe
-0e123f94bc424e3e8b5854442c5fb9b7c287e2fa10d86ab5c6b4b22ceeb6134f
-d6f15a5a9acd38589f75c1c940c0650ed4a843732c0f5c811531dc9dbabe5b5a
-768fe14aa8b72ee4ab32a13a3dc4fae0e34e485c31fb2952dad2a6117490a17c
-ced52e42690f9808bf40c0ff302e4e863fe6393e0337bc20639e8f4c770b3ce8
-89c0627172d10dd0a2c6c063294a1c509a5a29792615890e71699cd9bfac82b5
-e134e17ae9565160895ca8d5c119c9e649899f6b7cbcbd5757c07fb38de5c5cb
-5d530cdb8376e52631a1b7707884c5430cf379e657ff3fabb6d3f28ed73b0109
-8f68dd5646d48cfd2e30464ddbd18ffdce2100bbbed8b9ced529c5b2f5aa9447
-65b7d49d7c68a5870ca8ef1ea479ac0bafb2a9b3c457cb0f90009adf7df22e72
-1b8d3b0d985cd093ac0bd5dfac3af0c425c270647b327c8cb9fb86f3270d22ef
-a230c261da2fb591a3d5c55971acd869783c493794bf12502e04fc52064e63d0
-05f2034a1d481c37d159d01bff4511cdc412a885258111779f35f0f44fbea760
-d3604f156acd003fc6ae2449b2b06cc7d54c53ea2f8c915bd95cb67d9e25f9c4
-c27688b2fff7c9ca74e8f4e4bdf74c53268e1a7eca73776ba42dacc6f9c1c424
-b7a487a48ea5b567b07aa8d634c702038c72157d3639e79466007c7baed2d2f3
-ffa02d3f4c69964f7bc8b589686f3f263bc002c8884f38f3bb6e09768da019b1
-942225bd45f6fe01cb6c10015841b66cd6bf4c764509a2a06e998bc239f96d24
-325048bacc9abda9206d0d796f2e34212a72336d6daab732b3ec3376bd946a14
-3bf39d2292437d16b4ad9357894f39eee344bafc620947a6b681f0c590d7fb9e
-51e09c85c5bcde30d15cd9a847814b10a9c5fdc801b144af82bbccc3e63b027a
-4c34483da48dd25ca2b8a0f318b7334dfaae85f18ea6508082c5b58e23aa46bf
-02af43ab380f539fc38fde31f2ae7cb47dc42357acb54c3e68a53fd4a142cb1c
-1ac5faa3cee04a891389adbb5e2c2a35a0ae33581c3e03ab9eb6611cb213854c
-b51175b088ccfbf6eeb46d7bc3b3b23956cfe35404b02ea8f5ddaf71c4bd05c9
-2aa7c03a7f8fc091f00955fa377dfa6880f5d6f64fc185a3bc3ba69bf53864a2
-37bc0486514f6952862f207136e1e16b41794793e433e0ee5e69da51d0ac505c
-9f715607a353568df3d441e21efe2b0b8a550b4264fbeb14ff75816a9550b6a8
-9d9afbe313e2aa15fe976027b15e24ec8b8568ca56640688686e1b9e4ed6ede9
-d87e71ecaf48a29201593045978f194f0502b7e610dc069791e52ce628cb5457
-ae157c5374fe3d6de742a6980c8c55a9dd737f2069baa2841830a4581ab3426b
-888f236d57db2f5a50b37fd8eb0619737ddbb167f06dc088c78888eebb74c92a
-c1a3cc8822e82dfae6d7cbdb0c2f268bb8bfff2897d515673e5ef7edc36c78e3
-0cccce4eebefa2169fa75ae50bce1ddc6ea4d637174260a2df58af4c523fc0ce
-23dd088430d43d7d6e50620550430364c88a1df224dd3ee5110eedb6da4c5ddc
-0d361a5f467481b87ed7cab30ec2b8df68a9f0b84daa951b4dc882ea2055c9c2
-8a70d205d419bc5d5ad7808efa961acf185dc1e322ee3406c35ef72cdf1a08d7
-faf7b601661b2e2b92d08e151289f0e62b8efb64c5aa3d8e7009b621dab35992
-d9a0152ef4b01166924669083fa1eea841e5ed4dbbc73231da05b8b2a0d1f6d3
-c48f6d4440488ae7c9b57b85de61ce78fd29960a8a394d15e091902c8368dfcf
-9aa0f11ea6e3e3eeaf3022cb91aa2f7760754d8ecea334ee267256720d6ce4b0
-53b1d7e3d0134f6c1fc75839d5376e904b45150cc89145a4d622516b67987197
-dd3e233670d60b90ad71db892977e32fe4d1dddf485dbab9896ae4bec89701f5
-53b823d775ae81dd5c91b731f89e0191bf23aeced19f8e9187bcc8370cbad587
-3329b24ad4a743f2cfd18b26b1128aac030369d13477e95eaa9bbc038e0530b2
-ad398a9b022b762cacdee383614d564d3eb1a4dd9d4c46b9dbc9b9fc68a2e719
-2daa0d6f9e1eea8d75d9a93a375c05ddb7df3062c786eb15a5f0dec6366d20df
-acc9a51e37b9380ac96516ff99b484797ca92e65eaa84b8478a465c11b88668d
-17b5de1b8d5a413287d9e221bf6768d98ebab45423b661222cf4987285667421
-2ebefc4a56d4a62c5d249861009b35fc4f352864d039e8b2d4e72b037798617a
-f66fab78aea057c18acf58136c94a428b207c286deefcf107f0a4307d1188289
-12d14c9792317664f111bc37a76e627ac2a9170334e4543e1b4c48129e8ea2e5
-6d8fd8c88367330901c5836918c005010956c520a7f051617c22af294b72ef9b
-b34e10042752c0b839ff9e5de53618f95b4ed5492982159489729acf9368f03d
-8099b701120ced49f055c3aafa37312f9bcc4f4dfd7397bd67d415f31d64c36e
-7fc9bf48adb04bee66877a7912e5a582cb80336ad198cef5bd22a14c556f08d8
-bc9daf2a528610e8001ddf0750125fbcf26095a320a1071176b333becb978fa7
-ae5136969f149cb186e27727e2c39a28f272127793dc4dfe03595bbf57b47b6b
-47f36194429193438a398c7747ee66624d0a4e0c9ea14d8fa65d54d15b07be8d
-da6ac960a3c9c90dcade25c9dcbd080456e2ece3ea9c9864f5210408aaf96af6
-6f3fcd94a42895e27f90e79c9ae9523aa6dbbb526995c1c0a3fb8b3bb426675e
-27d97fcb8387218cd94ef127847a48b648fd0b6360d29658a72802d8947a4232
-d64cf617a8bc2687640d21dbd55a0bc8ace6e7972cdd9318a247900c698eb3d0
-853e0a5557c1e0913b055f591f8f2e8a74b365795f75831aed2460d9a9ef2a95
-b7d987384c7d5e552e41c995d065e0b5f37a43352667cad340c0d42d850bd31a
-8b49d7dd12e47fc03b333a7f09e8d2547f6d8d16ca42529b1378ad3320efb4d2
-dd74e2fb2e5b86f89160cb448a634eeffe8706b22fd2e7357992143f65475f26
-bf0bbcaf464ee855754bc800985a57640b2b6105b2d2c996f6d57198b0fd8762
-0b527100738dd02fb92820f84dc9a924c6e60903d75cd251701b242f82e2205a
-fbf3d4bc3aaf78d9901d7508e17c81a5199a57ba3b720c1693d02e3a52f74a81
-9bd094842d0a31dbd42493d2df8a406d54e4ad284bad874d4fb7581c7082ea16
-7108bef6f7e34d94d818731dc3556b48bf53edce1499f3925dacec43096bf9d3
-5a3ff6c97a4c03d57349a144ed9d6d717dbd75d431c028e89c5355f29e7ee697
-bffeccae75c27aea6c7104cf272be4d277e12829bc46e495118969616ee7776f
-afb13c8ef8ee35119c43cd7fe068e1f016aadc734d40a0c7e8ef9ff13e29dc06
-4f3c70730b6b567a9aa1cd0daea2ade57429e440123d5273fd55a6daf28122ec
-cbcbd74ce166a88ef1032e139530f126e04969167e33e7b429516ac84a719de7
-a70642947f38b33b5d36c221be8d5693605edcf4cde45efb46a7fbfcae9a895d
-47d5ddfef08a03b8139b8eec22bee2e8a1a721e5a28dcb5d3cc5b5f8d53c676a
-e01ddfa4252a5d7186a9ce74bd431a8324e40b5916e65ab744b6fd259cc8d48d
-85f6692f09891b010353b600de2a8e1db7a520128b320f2e0f120014c1c62380
-49bf932e05c2eed82ea1183b102b4387ab3b6a4fd103175d288da1003b76c9a1
-85ee6a8152a3119c6fee9f97bbb4163f5a43a0861a9033ed76b763a8db65ccfa
-aeccac87e118b957a9e69df5e8274da59750a142c6689e24c566824c8ae99ccf
-0ea0bc1407b202f3cd1a935e6c0086c730d91093f42eb0554be826a2f95a986f
-8a6eef3cb540265026f4b11b57e008b91248d7c626a9b4e47bb26d54a79ef718
-5729fb95162847620f355dff8c14aa35a3a38930b1009e63c4d6eecab8e869c0
-1d1e1ed52be55b48962c844cabb7bed489a190d1e8539853c0d0506e19fe361f
-e6870ef2eb19dc31d08b3b506f8841c96db5842407eef346c76edb1a1853d019
-5d5e74dfad52607beffb46a920e00a5bf781176bbebd60bfc9b6e3bdf89e6ccc
-1d40f78a28ecc992859f085a05262ec2330df6987e91f6ce46bcb44e11780e84
-8dc601ce3da1551623f4584fbf0d451cacc5142cd5aac12ecea34356e46f791d
-ffb4ff1570574eac7e17c772540440ea91fe9652eae86eb7e2dc73c347153b9b
-9135a79d2898cbf6cc4c225b77a88166768942cf7e11d8ac59ae55f0f7d1b1ad
-36b4369b8114e1bdd480913e76be4f94d9f38ee46f97448ed2edd5640f536a58
-88cd81d75b60865af75fac62032e94aa7e699152ca8a979dd0407f40e90051c9
-3b8bb9806c19b7e9e550f0962a137ce362192a347b619765400d8e584a4ca5b0
-b05e30a69c32bae697c2969e09e2b257ec47b8086e763c186af4d368749ff7c0
-2f4df879199029b3c52a85e3a069d5265b78df1e8a68fd34afeed9e605286115
-20249698a92cf23c5e8f45272a01571e027bebbc9e01aa7172a8f67a678714bd
-90c887e7fe74419f816a5cce657a26e927cab2bffbf4cc1a24a8513eb6ebd834
-70905482fe174288ec9f9541b875787774be4ce97e870122a0a46ccfd6b4158b
-e06c768c73f34b0c1a553ff47aeb55e074e0a7edcef6f7111078fa6aa058a1b2
-912109796c1c7ed9476fd94ca6a05bb8c3a4ced9cb8a2f8972427a47ce65c557
-91ac67df9adfae736b2a54bda112352814fb6fab913472dab4547a50c2c29bdd
-2fb808e047bf014bbeafcc7772f7f63d27ee53773e2b1e5f5ec98d713d700f44
-28e59c4d8fda511bcf64fee45366520d713d1d90dd8d9c53c9c4bdd0f3e0eac3
-581921bba4c2dfb31d17a60124ee8da6cbda94196d7c79400f322e752b75d29d
-4a5c6f7445c5a0556a316e34520c69050ed2476275d5384cc384430a2282a489
-8259f8d91f2a22af9e5dedf038f2fdbc3e20d463bc757af978b588d1e4902cbb
-38af4dfa01b0aee3aba7af04c8c6971ce1be6d51d46599d8c2ddfe94a2105fc2
-d898df5dc5995e8dd698b46fb83704eccfd2a6e34496a866d0c83e5b5c5c1331
-150cee1b942e6a555049252b35e96149490129546000672dd480c23948fbffce
-c3e9374e5d2dbf46839b74411b7b4a3385da035e9ee81724a19abb7da3f28bda
-d01bc664d35ce925f6f04405595bd5a8a009f4892cbe46b808969d5297401f7e
-cc7509b4399402062b66c5abbe84d7a5b8293a52908d4e4216283297e4f39327
-1203840f037b4146f2bab25a95e1b0429a0f9dca30723d2fa6cb6868ab239b55
-60e23d6bb679838cd6d59fcf4042849b0c4b472af45ecac8c709e28262c17c0f
-e1646767b2d94549a80ed3563868a3de6e265309f8628fa48eeb200bbbc5ca50
-8a4d744580c7795f7b3d063dc69eee370423883ba857c54f7b3ebc20098c6212
-dfaa3adb410396d179da4c1e7f5c7be4eff59d55b381ed8170d6c204ae486801
-2441e36cceb83971e3268925e473f7e75e5fca9c45f47acba52fac5337e9c92a
-7c28e1adba19bf43b26dd53d90d015838f8040dce919a3ad39bc9a2589b4b60a
-5055543fb599415c638471e3f0b4bc379c73f746f550bf0657b5dc660728c942
-a87295109a91f5776a7f1428c5cc1e86f6821160698242c7566fbff983a4df9f
-1234b69484c237e2d1e2e64c0d48329329af97f6576a0fa938b0a6615694d1a8
-3741d4f258c06b01bfb8e94dcd2fb69d65d8d970c3c755e6f464e2380291d65a
-20ebe7346738cc89dc5a220e4699c15d3972b2f0681977a77cd77eeddcf5d5fc
-b463d7ec135192132945cc923882d94f90edeac8a3a8dca72e26c987f09af3c4
-a9ea77fdc984efcb4556ae25fd1c98c243367b2619cf5478c103af60d5e05063
-de4a025fa5007db8f3314cf7dab8e2f2ac97c7a8fd33d6de81f4add3e77bfe2a
-f010f273c4efe61f9f8e88832737186037f9e5ab161b8a220e0193d6fd1729f6
-ac863145cb3876a239e92b6f7c3a4f4156b59a0a3ed243df5fc4465a19dcf6c4
-1ef3b024dde5db602a670ca6e94c8bccf83db0ac7b39632f0d44069a1aeba592
-baba2db6f3d663808c2bb6b3be5b62faf50abaccc9b5c71d0890a63667cc5ae7
-66518f978ec55c6cf62652f79150a2d35bd4580dac8dfcb09c9b2f0e0c1f683d
-af8038c03c57418377255201ae91f48b7fc6e0aa56d0136c16c2109c87627a1c
-fea2a6707d6b09ae13ab2aaea8a45e9a29bbcf83e95f0c65b2d60169538f820e
-d3643461c090498aa7064cd84dc256855a3dfcca8c666155a090bb954ba3546b
-b6dd46e8206c04b7c5285aa995bb4c89ecda3a07157e9bea93937c58c1343f93
-de971536e174784d21ca938b31d8127b9b6462c898a1c03d6b904264a92a74fd
-b2b29ecd6cf81a54a36382179506fc97731f1b39a4924822b5265773a5e86a17
-a41f26db5368db7c6022bcc5a3a6599e8440dc37d853338bbe92c9474310f30c
-c0e33018119b0b5bfd2bf4004b8822875fe5d7bc788eabd2a7459b0fe262eda1
-72a99bdb57a5a346307e3bd497d7f1e2f51b557feb6aa32e84f25ee296212167
-ade22b5728f5f9b1e60889d97fac2c7318a93cf7cc2822a913f10b226b6b3502
-746636481d87070cde5eb05da5c62e83934c9095647db2619576a07e6f3cc5e3
-b553e8d513719b4467ff2ebb5c748935836307f6d868f16ea1af0d72d7ebfd84
-02278c70d65c679337469a9eb4d699114a950d536c1c44746579957e65509c06
-8096353108c24171429fa99a086b51ace37a02d4b91f9e7a09327beb82bec7bb
-8f1c1d8540fa065e4de78ae4c4991c4113c42430fa02f1e90315965d9823c35b
-00cce9c4f13cbd9d331f2084c125eadccfcfb62238dc3bc945c80493b3ababb9
-11186600ac62fefff4f7754e39fa1300cb89c57b1eba597184f5e0582c2db209
-479f0e7f85e67fc314037c7e13f3d146873cb848f7b16c9b43cbdecaa960d129
-95838cfb34935d47f55aca000646b1dba9ecbad801177b0efa572abf4ee6f29d
-00c325fc89dcde3716c5b0a87bc7ed856a77e3aeeb9912b64a5027a271890b36
-bd310d1a184c084913958d22575e85f8e8d4045f576d9c446dd56eceea07228f
-0b0dd14607138cdff18a27e32fc0c1e0fbe416fa1e1dcf959b81115627bbff30
-e18a42c47dd0fa1ee3521c98714ec451ab5f18ac249e8d39b75f2dbdcf84d5bf
-3ae6795b23af56ad8be92d6fb9c6ea7fce6a387a1572b379e2b0f9f79399a63e
-af1486d8b4c3ea3e0655e47ba098a227de741a6168d96fcabeaaa6d87458ccf2
-5f198aa55dbc4f8afb243e55ff97236f55af6fbcd9af0e167742d0bd0e131bec
-9809c11fca46dc38197b4c4ec375faa5f614c0f5ff6b2f3ceca97fd68be71aa7
-3987d570ce2ddf953c6ec97e120e1fddf6b44a2552c20e9c17f1f3478d685f97
-2cdfdd1cb498d32c9487ce5089f7ed4d8217f1f0db37e3fb2270cd8e5870230e
-9da69abc80788f2f72cee5f5594e4e8a8d4dc7d81815e0260d9f69d2e42819e1
-44c777275e2f2594df545e359f2932db2764780688c794121e4c3bdb8d1ffb7b
-94c354409d0de2babbe2d7eb6b950a98b2c2465d8b2e2ff21241f38a49661542
-85c49e1046ba80439367406b8ce651196d0884211d48dfb521fd15331b556b5d
-84723a0d6b9998821a9350d76cba16b7a86496b0785beea5daff02758fb7059b
-d3600c7881088cc0147eb51b3b89d7a218954721cabdd00a51a9d83d24a74710
-b5fe7a5efd43baa7d48bcb87b1bbeceb0b630d6d0c997140e4a5b6c8c04e68d1
-5fd03379057ee574a1592b696189f016b1feabc10785feef0f4b11c7658a59cb
-21d974b5722eb226454ed2621a96f3414d8b6efd08ccb0ef3daec24b4b105ead
-1d89ee81f7216aaab067235901597a08e6ee8d270015a2c4dc01cb803f2d05c4
-51514439970bd2c42a98d7a5d999219feb6e61d1ffcf627c0348224493f2f2a1
-b0d13fddf7e6129d47ae0428b20e18e10f4334b48ea578982d5feb53407bc291
-92867a15843edb2db97b20aa7d44f776816a160c72924e4113632dba9cde22bf
-421c982054831b13c0ccd75cfe65e1071bf0f85c86f68cb548ac66a1f21dd103
-f59f2fd46684c1684f5fafa68fdd22ad422869e28828137c706b0cc544bac474
-c4781b457edb416ceff6b6cb9ad4f9a371ed999028f67f64aa534a2af512c1f2
-bc5bee9f218015157f6be7d74a4e73c9b32ea493e60787af090ecb75dce07d87
-e21f13fa431b7b117e787afd9b6f938d17831150ae4ee25938a4d87bd8aee6df
-7cbe80059c2a83b08c6e6a9a22e5ee37ab81456edc2766e58c7e0919f96124e3
-d6208850466a1fe663624fc26e88758ac01c1c98b56824712c6bb5dbf0d3698f
-b728652f3a6571cefaaa7ee33ffea6b639498953b52390d8e594b9e7bed1d13e
-534aeadaecd20d18649f1c1eb7535779a5bab5d82b422346ad121679bf791a68
-09164532d7ce3126709ff083b86e7eb78d5035fa46f719b503ce4b2e2d3463b4
-68ea893365491418d3f7beb8183ea2211316c0caaf127e30074b1ea5b2c3e56a
-3aa42584181ddaa2c44c5a7e3cf176dea49494fe31586b454ccfde1cb0f17f31
-b2701321f8d9a86d225fe24670c9b44536f724f83c7a7563d090fa93d8b5bfdd
-664b7470201e0b68633eb54de3215cd1b5c04258f1ade67d3af7f5940e561fdf
-3ec104ab6ef99a303c46b5d481aaa4e0464f52f36dc07abad3f725a7708f8790
-ec4b4a1be90c3436ec6c1a358168848ea6901adf99aae5f6d4a30e73c8888ad4
-4c29c75fc575e5270dfde6584b55c3949ff9cb12318e20b680a50e700b9a05b0
-5f25f724ccc2fcf1a0b58cb89c444f4564c1ecbc4ca21e08b76ebd1d860a54d8
-e656ecea88768396efec282c1be71a0be95cc782ffa77f2824e6051a7f871a46
-4775b8627aa0cab0e8d157f6bed3c1d0fe8a4f802753bffc06960f2391fa6b63
-f2e6a01890368ea8f0d42e7a93b6ec3c83d46b10eab91c83a0c09316fb0a6ff8
-81ef3cf53196a536a97d54e9eb5d2927f8dd71c97eb8fd9c28d4e2cd7fc0ddc6
-8a26e11d7a9e290bf2211adadf1135c30435787d2c5d4e00a09f155bfdf971b5
-a4d0ac102c2cea0a7253875dae598decd3c4c26e19284730baec36e4387a9aa9
-2597ea9d1ad450057586164c355880dd260f8b962183036cee800d650fe2cd2e
-74c038665eca680a63f99043cd9ef07f9d957ab251d62164ba463dc0714686e5
-508481b52d49c5508f0adaffa72527a156f7c471cf4b33496f8d1a112381c573
-c14103789f6faa26fa15ee87e37c799ec63b8fd94ff5d9a72d8dc565d4ec2468
-d6f8158f4177aef0b44d466103bdae0d6df3697ff03ef87abef7310f51ae03a0
-f69ba3a5a4b36e62f6aadf260e7895453d2f151439b2ce1c5d8b76218de43da4
-2334d41bda602b025cd7197fb2ede22202b8a17630d41b7e889703a53677964a
-d1ae18797e6afde5ce9750886c816496a254984e08e607269086c7d6d1baaded
-e43e477e2bd01b33cd5242b5037208b1cbc9ebf18103447074efa448e002852a
-4462771ecb673d09949f54fef7fd67f6b5e1772f6385cc9aa8c7c3f9f0beea3d
-102b9c651364b7b87784c67e58ab7f8de615cb09e909aa836c2b4f58e7e0a4cd
-33f1b71ea3c7c787e612affbfdbb75e53940825d8697b33cc8c54e71e075f169
-3efa5483db7debb6d2220d6b6b3e6330059159c189615897a97eb497cfb451bb
-4c05b524702b8a8b07ac946d02e3b7d57d8aeb1cb809a4598a0c9c494449c69b
-415b8a30c5bcc1a675a7c1f25dc095fca2071be8c67ef945078dcdd901074a7a
-21293979c77a24d5fc81e9b9c3fa269c8553905a0d81aceb05434845636bbc2b
-8f77cd1ca62fd7e5af7951e96dd89c6bedd2a467c58639dc0e0728caffe3c5b6
-a3b4a0a8a32b801e4af89319f6b0b5f32883144d56858db077eadff45b230623
-dd994111a1e8b4bff9eab5e6e85359ecc07a0bb1c59b638e677a4fc26f9d9a17
-f28132b8bd89a3b3c4c135eee52000473eb5e85af7f296fae911fe9faaededf8
-7704921ccfa16f0dcd60f522ee900da8858177266b06b756baceb5fcd36a0f15
-3536dad78af97243ca1bb277be9f492e4d13c3295c2234f3cc6854ed27383501
-47c2a6074b263dfb6fe58624564dabac8ae8ca083f74813a6baa4f7cf2cc57a8
-4cfba77156ecfcf5a26bdfd810cbf197d55ce63f12950167935869ec0e79bb87
-dabca7d280dfab8b0b3acc533b21fd461641c4fb0dfdc4caa2849e39805efa48
-e9bc80f485b7054999e0185c979b400c493522a4b260c55a31aa1939d0287301
-15ab53a1067bad45e3f4249aacd8ae81cec8190320bfbe9db96ac5af66ff278d
-296fb8094df33e7e363122863bcfcb15bb5c340a21b4537a9834c0b57f6b0404
-398bc82285f06f1773baeb6fc8cd2eac6f0799c903d18c621410b9e35e4e061e
-d9980fd99d0ec0bcdb65eacfbae4dab04841bcbda07c5b6cba1d68b91a79a645
-5acad8340cddb4dab92ae722c326065e48f4ec7fbf2e1158f0540b7793757530
-af7ad352563063a1a6b764f66ce61d11cf7551df3da72de6c083e4fdf42a5452
-0864e06191cdf9e259707ea00c3bf24a9f25549196089f79e7494db407cfb55c
-a9534511d08883de4ecd76dfef5d2616577639c8107f0c02c44ea6960180786f
-9261d70e7ee6b325691b0bb1cbf198ec9c64b9689ad5a4315ae0f672bec298ec
-aaac0ab3727e59f1642789a1765f02944b8e689d5b3eefda76e57e0a60e1ed9e
-fd4ba27631bb1fcfac5142e793f5c403c5a91ae20f1a22bbbc1b1166547b3068
-06f0b6f107f10f868f5484ea21898dc1de852e6bd09e6cc49c38f2c2f487ca8b
-c0696574f4d97784bcd075e7208f7bf88ebc67bfd892e35e6940e94893e1cdfd
-279547f9ebf34de46c25ec04eb599fadf1fb85e56461fa31d9ed5813be0fdd6d
-704ebf12819db3a790d521a76e0393aaad155659591f21dc0446a249375c2bcc
-e37694d9df2b1ac96380f50e484a18749b4b10f526de12d88c31036d6900d5d8
-fd1ee5a172d0792811cf61b3714077b9f3fa13b1c5e2de5b1c88fadf22976279
-f1b8285f5eebdf887363a5684bc68e8477e5cc1e500a3f795462be64ac92644e
-edd4dd9074727f4fbd3c035baebd18239dad5e92215c2adfaf9c4ed4eb6497e5
-ffc3f42f921d984e79e112fda41f34b777da717440229035a4bfebfd6d37ce42
-6dcff82529c7ce1504213ebd9fdae57cd482a24c33f6e8ffbeb84ff65d8adddc
-0995b117009e9ea4fddc02011ca24a56da1ca78a8ad61511f8dc678bf43d83cb
-a8eb5034dacdea2ae6c8d0c0cbaf7a73bf883dd295dd61cd011408b69c1ebc55
-a5aaf402d6ceca4a60e4285f8f95b998d08c95132383c7f8125436cde540b3e4
-d26fa3129b31af7034155870747fca1150ff64b719550bb45f5926e5ecb3811d
-95422be5d90f0e736bb7657cf2a4fc9c3c140bd64ab6cdc615ef85c7747cfd61
-efd84e2f7caace7fe0771e71be78e2ab1a89214db807ef6ad45233fa1cfc8f0b
-7c147eece12c88dcecc3a88a0633b81768859338f8d6bec3b63c5e9999c06b34
-a79e0d131d233cb876dec31843ea7a77d900709af60d09b87e6267d0118beb3b
-c5d10bcad79538bf753aadbd6ed7be07c01a80a6a317218dd1d5ea6436a0224d
-41c842816a59f027c5e709015324c4f33870be5c171e4daae3b96b8c7ae5766f
-ad6a19f8f0894c659a61f005c6fce1a0e9700362c1b721340e3c283ef9bdda94
-48283e6e547dffafa5f5b64579051cb9421de1dd7bc5d109b52b7093d785f439
-3c14ee180161a5ba285a634784b5c38bf0ce1d0963ce99ceb47b682220859c95
-7d0b8dd0236afbccf1de7752e40a1f0068e431eb425fa04dd315ae10fd3a72cb
-dde3ac2916750cf10c2510688d9dca5c19dacfc81e5e9f5cac7dd2a7a9362e8e
-dd114145042751e6a5dafd97118c9f81d2559750b2fc25423470b9d3b0c902a7
-d952d8e492633a10e2f8c3ea53645e2e7fb17fa52f6950c20211c2692ad681a4
-2b64a8416af31f516695cc2f5da0fe327504eba2cc4a176b1ee20a0a0709d6c9
-e30ac4fb02f557f2eda8fd8e3ee8bfb0b49a2ac41080db9f3d8ed49b289adf85
-84d5db0e5c30e5a42db22dd8e13a29f907adb825abf7986db2b81b6baf0e2287
-7388980da220197be732df415ea8334cc2f26cf23323ef301095c6e99efbbb32
-986c3c0ad8ea8b2a01cf36dac1a90f491152fefb0d73fcceac871356daf0cb20
-5917dfd1a8f1216eb43454a33c2377d779da1f0de6fc09910a13b23860d75ce7
-491eebdc06bf2865c58437568cd734efbfa8702148514f60dcde4ed63ceeb367
-f9f821bc41a7feb9bf2aabe8a7ff57542d61cc0dc9510c95183e2d5def063454
-8e872165b8f9bd9f4c10b1ca1196bc062e04a4e5bdc058431aa3614941e5a2f4
-73a7fb099d3d51ef85be0b5cb468847e6f2806fdc4b192cf6530b8ffa0cfaa2b
-cb8faa7baff6d7a718cf5b89ce505a8bf1bd7240594784dba4a078799d08c8ba
-6318dfd495a3a35cf506520d6f9c1cb57e1ca0313f667360ff48673c8af8ec7d
-3a808eefeb8069d8a6bdfa633ead07643cb2c30ce907623303add6052feef481
-ab03494bf75e70dd28d091234019d2e2248560c04a4271358133833a505f8549
-afe87d9e1fb63b895e17c0834d098e20114903155f14a3d27477386b661f8872
-455394437c3a7b477ac27f75850cfed5bdb2f075386e38aec5e8546e530dd792
-843e0d7f4f38ecc398d6b8f0b408a5b60ed6edc56857f05d41112f42cb9955d7
-96f9c3a7c06483a7fe49e9118c94f79adb280e5cc3835e4e42117d866ed4d240
-e2ea767cc9dadc195e944c67735cd118a878a8b1402116797149c20fd36b3158
-3a25efbd028aef75f0f20b0c305c92fe7b5799fcca94bde3182dfe2aff6be57e
-0827e470d7a1547ecc7faac1bdf36cf7fc11a7338f380927e5f20f65e61032e5
-3bd00cf3eb88b3f10988657c17162ba1a99670464fc59801746d4b60c32fe86d
-15e6d7c8b374dd4ac964b2d7e5430e4bbb27ac19c9a5e1cdcd8281564806615e
-4aab5edb62c5076046e98fe1b7c6884418c2e63614c86a5657a6f516a21ba12e
-05c70b6412c4e4378d0ea7db19bae8a38b7f60558b4c47fe961eed2a60c6c7aa
-f4c713abb3bf00c649b981e30cd562db316843a053f82cd8e6d7ead84b4f8405
-ec3002a3f4becedb9ecdcdf9312f10982381ddef1fa6fc5624ccaf849e6b6879
-f8acf46ae99859dfe8438d5b8c71d2eb776cf2220e4278937457d1394c3551db
-7c69c67d9f08fb6b47e3a34e8c393d47fa9e290824def94aeb99ce2f4b04be28
-94be6109e991f85b9e5df2dfe90f0717c051536b9b09524d42a033fb29cdc717
-007fdc65e1504b71d787b8abaf047f7975eb8a53b85c2945c891eeed585f8945
-2ce7e8563a89903b9cc708ac29fb85738daebe2f8813556e9650467b3c8bd906
-62d0076ffb93ed6f592d61cc0dc9510c95d412d23d0768390c4e96b6ef266ca2
-6cc81145c03769ec3c358029c297c62ed40f1785482b2f32d892aaa863784853
-8283f565d7cd7f5cb9b846d3cdea2675896da3386deab34c8f5bf6b1f819cf68
-66353f400da0137e36f2bf9f7dd28335e316d8e6fdb0a5db0a08c4dd
-0000000000000000000000000000000000000000000000000000000000000000
+f983ef0097ece636fb4a96c74d26ab84185f6dfa4a16a7a1c27bbe3f1156aea698df336d20b467
+b10e7f33846656653c5ac6962759d3056cbdb3190bac614b984bf5a132dc418192443014ba63de
+800d392b6fea026574bb2535fd7bb5338f35bf15a88ea328fdaa49670c7852e3d060f3c5d6b07f
+2ef6d0f22646c5d18e19a2ae3ee120390f6dd96f76dcf1e127de5e9299077a00c17c0d71e36e5b
+9d5ec58fceda57739a6a4214d4b79d6c48d2784b60c320323c7acddddf34db833cac0cf109f799
+69d114a330d372e5c978a66acc84e3fe5557f6240856a013ffaa0199444e5c5036f775eba4a5c5
+8cde66cf604b9aca2178431127b8a1ff7ed633a65c04600af5f573483112251cae134058d6a192
+3c6b565d778d9618b31789d664bb543a0e576f252e8520c2d0698c337b75c6632fc7d6cc6dce2a
+99711ad5ff6a36948267d5704b9867c833ed3e07385c65e6050c45578455c22049b12bdb3dbc74
+10cb8f97833d52c1d400fd3612226d9713b295623dcf5f00880484e23e58ba82bba3a40e858cdb
+8e462ba9289e93589c6bef413d55f14a323451b82c8f8f130235bc04b72fa2f4cfd84b18588661
+d6812e633b6e13c649f6a7a1aed715d3e669b542578df8a6bd6ca7f57c7fe8847ee75ca71030cf
+ae7f51eb11d7a7ea9b32af78a053c8e8b3aabeeca6bb75cad1aebefa903ff98aa34d571ece834a
+73f1687e1b5e20b2fb783be1280ddb7ec167a40868ed57c4101d27e89d8c7a8b6a40e9a2aedae9
+910000000000000000000000000000000000000000000000000000000000000000
 0000000000000000000000000000000000000000000000000000000000000000
 0000000000000000000000000000000000000000000000000000000000000000
 0000000000000000000000000000000000000000000000000000000000000000
@@ -1554,129 +487,39 @@ f8acf46ae99859dfe8438d5b8c71d2eb776cf2220e4278937457d1394c3551db
 0000000000000000000000000000000000000000000000000000000000000000
 cleartomark
 %%EndResource
-/F10_0 /KQGTVW+LMRoman6-Regular 1 1
-[ /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /parenleft/parenright/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /zero/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef]
-pdfMakeFont
-%%BeginResource: font YDJBUF+LMRoman9-Regular
-%!PS-AdobeFont-1.0: LMRoman9-Regular 2.004
-%%CreationDate: 7th October 2009
-% Generated by MetaType1 (a MetaPost-based engine)
-% Copyright 2003--2009 by B. Jackowski and J.M. Nowacki (on behalf of TeX USERS GROUPS).
-% Supported by CSTUG, DANTE eV, GUST, GUTenberg, NTG, and TUG.
-% METATYPE1/Type 1 version by B. Jackowski & J. M. Nowacki
-% from GUST (http://www.gust.org.pl).
-% This work is released under the GUST Font License.
-% For the most recent version of this license see
-% This work has the LPPL maintenance status `maintained'.
-% The Current Maintainer of this work is Bogus\l{}aw Jackowski and Janusz M. Nowacki.
-% This work consists of the files listed in the MANIFEST-Latin-Modern.txt file.
-% ADL: 806 194 0
-%%EndComments
-FontDirectory/LMRoman9-Regular known{/LMRoman9-Regular findfont dup/UniqueID known{dup
-/UniqueID get 0 eq exch/FontType get 1 eq and}{pop false}ifelse
-{save true}{false}ifelse}{false}ifelse
-17 dict begin
-/FontInfo 9 dict dup begin
-/version(2.004)readonly def
-/Notice(Copyright 2003--2009 by B. Jackowski and J.M. Nowacki (on behalf of TeX USERS GROUPS).)readonly def
-/FullName(LMRoman9-Regular)readonly def
-/FamilyName(LMRoman9)readonly def
-/Weight(Normal)readonly def
-/isFixedPitch false def
-/ItalicAngle 0 def
-/UnderlinePosition -131 def
-/UnderlineThickness 38 def
-end readonly def
-/FontName /YDJBUF+LMRoman9-Regular def
+%%BeginResource: font f-4-0
+%!FontType1-1.1 f-4-0 1.0
+11 dict begin
+/FontName /f-4-0 def
+/PaintType 0 def
+/FontType 1 def
+/FontMatrix [0.001 0 0 0.001 0 0] readonly def
+/FontBBox {0 -249 340 750                                    } readonly def
 /Encoding 256 array
 0 1 255 {1 index exch /.notdef put} for
 dup 40 /parenleft put
 dup 41 /parenright put
 readonly def
-/PaintType 0 def
-/FontType 1 def
-/StrokeWidth 0 def
-/FontMatrix[0.001 0 0 0.001 0 0]readonly def
-%/UniqueID 0 def
-/FontBBox{-443 -292 1454 1128}readonly def
 currentdict end
 currentfile eexec
-d9d66f633b846a97b686a97e45a3d0aa0525392eecac163e584a9104d99ad0bc
-1b1844a0e222653fa481b8809b26a46f4c483a5d7e95816ea6582584156cfede
-b994adcff4645140e3617e4d7e1b0e4541cb9f562e55829b4dd880aabe2229e9
-4a9fa259a734d29bba91ba1e2055cbea4339bcbff98d32ceff11f296225caaba
-dca10577a5d431b714726c1278d8101abd1bd8d0bd0174fff9148f8c61c241d9
-2ad360a28616cb4a0670c1bf13e4018ca53ffc8b28e49b3af8134528f971deda
-55e9075b8973bd0b1c001d7f241caa67472027935c0a16779ac34d17950388cf
-0e0191a473be7581a249d043279e83ea19b511d1d8fa3933f37c594054db8297
-45ecdbc2e8976b243a996d477a529b8667bb3fb7783d0b773b952a4520909ba1
-eb4ab2fa4d38cd9b2cf575f8e0fdb2e85a6d59cb0afee208f8b5d960088a941e
-6116fd75187cca25a83c18b7d36238d683dd1bdbc6a88423abb03de1e80733f5
-eb2a5806f5fe4b1adbe6c1d86f980e374e8a548591f37ada6411f46a0df302df
-bc030fe18bc9ae64f74ed6727bea55018bd56bc16bdb2d1d7238756ac4ac1f97
-2793b7460ea635b857cd13cce722d93cff930116f50bfb864aa6b5cfab471c5e
-621630b6a5ea55fee07590dc85728540b113e52ceaad4112cdab2327118dfdc5
-955b8cc380f1355107729559d8312ef337d6d2572276de8c0e5edf6d0937e67c
-7c25f5096ae8ad1b52978f02336a9abb54bc5f84b558d35bc54dfaa00d145a6e
-734d580d84e97b88854c491011807439e930ef66c618dfaa7289a65e0b852115
-3d3218fdbe42e7d93e411c417a453ee676dbb88945e5335ef02771e119407a7e
-04a329dd88ebe730d59cbcc7615377c1c6400640c26526c0a03395986cc3ca89
-7453f7e6c4251d81ed29e82f7052c7f8ded9c0aa224861f102875e94718a4408
-d823fdaacbafd47660527816a0ed5875d8df3eae713e38fbc5d74e10d5529af6
-84c4b2bdb673b5985a8ae2871f758c0b8e59d849cb1a7afe0651acb97f7a5980
-896f5b17979ff104c4d97e05e803eb92d60a8bb1e79692c384fea60b7ee3a158
-56c67caedefb99732c9630c988b23d892b53c23ee9fcddd95e1e790cf9265d08
-a0dce99b83fd1f717581b25b4fb468e7469de0b761d0df672e738bd2f2fa5f05
-7295764127aac2dbe5cef9311ff48353cb8fd62e27c4e3a05da549b40b6c0ad3
-da4b590e9e7311fce86c774f9cd8c7309dc35e1f4a5d686008d0813a7eb7450a
-a2bcc63839e4a4e8078c0ad6a7e2d2cfe05f885e3ac77cda780767a82eb1697d
-ce77d9ba1e41a5db483fcb8e97f39b43e92436fb593da7c108db95aaaa8bc466
-e46df594e5d193829c953857b6b20a947fc1900fe9575612bac2a6d31f3e2c68
-734ef5fcc930df9bd30a5814c8fbce7286243399df4b1c8ce906471dcbd684d9
-2fe8f33372d9875d1ef44fbb8ea3200e3f692d650e4d40a630783a6f2ad9aa43
-ac0031c461fd64bdcfe86a393bb350cadc4ea91c9f5f277c98c269786eecf0f4
-7aaf33e4588550d681d3b9cee1d6c3b3d8fcae4b42c50d8e1d5714b5cc33378b
-61516ac4fa427f3bb907d538fe07d625f751c649ca84c55dd7f61ed33c885877
-92b0363f74c0e32383159b8c2b02e785a7e07b13805f31ca92e8867f8f71c7b9
-b11547f35b08a7a93652e4198be9943f42afb4e19a95c7172f9d14d5a3bd9fca
-701b4eb0c8b11ef98ae70a5fd4b4cdfb6fb69446a286dbb95d7522d6aa651a1a
-77fd3daf3d106a36fd6e39b00827f7e3b2b3b07149b0e04e820387a7c8b42ef4
-6110d834fe1a4acb2f494204885f1b96e18b0df1e054a4b63ba2d48a77f9ff64
-3ccbb8b6a4cafc02bf13f716e24c5f25d13de7396f59592e472c7e8e3e8bdec9
-45ec16bc41fcf763e3cde7768ea384bde4e74e2495156683c9045aba78acb67b
-0bbf26746d6159dfed27de71f3b25113663b90c61de1335b603e74896eb26f
-0000000000000000000000000000000000000000000000000000000000000000
+f983ef0097ece636fb4a96c74d26ab84185f6dfa4a16a7a1c27bbe3f1156aea698df336d20b467
+b10e7f33846656653c5ac6962759d3056cbdb3190bac614b984bf5a132dc418192443014ba63de
+800d392b6fea026574bb2535fd7bb5338f35bf15a88ea328fdaa49670c7852e3d060f3c5d6b07f
+2ef6d0f22646c5d18e19a2ae3ee120390f6dd96f76dcf1e127de5e9299077a00c17c0d71e36e5b
+9d5ec58fceda57739a6a4214d4b79d6c48d2784b60c320323c7acddddf34db833cac0cf109f799
+69d114a330d372e5c978a66acc84e3fe5557f6240856a013ffaa0199444e5c5036f775eba4a5c5
+8cde66cf604b9aca2178431127b8a1ff7ed633a65c04600af5f573483112251ca90bc9cf8825c7
+41412dda705317b7cb229dd377ff3d18e94daa9e3775f4bac0137bfe9fba4d6b483d953979112a
+bf427c6b946b8c00cda0b6591c0bc87482d711094c0c8b3fe79a749448e35e3a5d8fde9ae23c28
+a7853ddddd0bce0dffa7c6a51893eb2458e0c6f44f2c76d847a2a3b9fec658415e25af56c1fa2f
+f0f39ba56b5493d2a9087b8bf5389147141724b7c58fc52a2600c4655822da96d88f72fb6db4d4
+cfa0fae99c88194c20d7be612440c0e2198ba563e0991799b024fc6fe892e4c24767d956ee4912
+156b631e18d0e70ee48d5506ce3917aac68d3db907fdb43e6bd1964c4690938fb1bb79561a57a6
+4437b5d01da0a1049209df219b55af7e5436f4adacf311f575c56a67b158d41828bb749d49160b
+ab5ccdea37ca043243bb3299a39af8a28535106a05aca2e347041bf257de3d5ce04572bd9b94f7
+6234b40ba357236e5685d0bef5a3feac99820761ea1e29db4191f12c759fd6b06ecbb121383fe7
+f5da7a1c95a022997079307d54602857e645856fcad355f1edfe8d16c8d7eff48c01717bbba6fa
+dff8520000000000000000000000000000000000000000000000000000000000000000
 0000000000000000000000000000000000000000000000000000000000000000
 0000000000000000000000000000000000000000000000000000000000000000
 0000000000000000000000000000000000000000000000000000000000000000
@@ -1686,143 +529,37 @@ b11547f35b08a7a93652e4198be9943f42afb4e19a95c7172f9d14d5a3bd9fca
 0000000000000000000000000000000000000000000000000000000000000000
 cleartomark
 %%EndResource
-/F11_0 /YDJBUF+LMRoman9-Regular 1 1
-[ /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /parenleft/parenright/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /zero/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef]
-pdfMakeFont
-%%BeginResource: font OQSIJR+LMMathItalic6-Regular
-%!PS-AdobeFont-1.0: LMMathItalic6-Regular 1.200
-%%CreationDate: 16th September 2009
-% Generated by MetaType1 (a MetaPost-based engine)
-% Copyright 2003--2009 by B. Jackowski and J.M. Nowacki (on behalf of TeX USERS GROUPS).
-% Supported by CSTUG, DANTE eV, GUST, GUTenberg, NTG, and TUG.
-% METATYPE1/Type 1 version by B. Jackowski & J. M. Nowacki
-% from GUST (http://www.gust.org.pl).
-% This work is released under the GUST Font License.
-% For the most recent version of this license see
-% This work has the LPPL maintenance status `maintained'.
-% The Current Maintainer of this work is Bogus\l{}aw Jackowski and Janusz M. Nowacki.
-% This work consists of the files listed in the MANIFEST-Latin-Modern.txt file.
-% ADL: 417 117 0
-%%EndComments
-FontDirectory/LMMathItalic6-Regular known{/LMMathItalic6-Regular findfont dup/UniqueID known{dup
-/UniqueID get 0 eq exch/FontType get 1 eq and}{pop false}ifelse
-{save true}{false}ifelse}{false}ifelse
-17 dict begin
-/FontInfo 9 dict dup begin
-/version(2.003)readonly def
-/Notice(Copyright 2003--2009 by B. Jackowski and J.M. Nowacki (on behalf of TeX USERS GROUPS).)readonly def
-/FullName(LMMathItalic6-Regular)readonly def
-/FamilyName(LMMathItalic6)readonly def
-/Weight(Normal)readonly def
-/isFixedPitch false def
-/ItalicAngle -14.0362 def
-/UnderlinePosition -88 def
-/UnderlineThickness 31 def
-end readonly def
-/FontName /OQSIJR+LMMathItalic6-Regular def
+%%BeginResource: font f-5-0
+%!FontType1-1.1 f-5-0 1.0
+11 dict begin
+/FontName /f-5-0 def
+/PaintType 0 def
+/FontType 1 def
+/FontMatrix [0.001 0 0 0.001 0 0] readonly def
+/FontBBox {0 -9 613 695                                      } readonly def
 /Encoding 256 array
 0 1 255 {1 index exch /.notdef put} for
 dup 100 /d put
 readonly def
-/PaintType 0 def
-/FontType 1 def
-/StrokeWidth 0 def
-/FontMatrix[0.001 0 0 0.001 0 0]readonly def
-%/UniqueID 0 def
-/FontBBox{0 -250 1241 750}readonly def
 currentdict end
 currentfile eexec
-d9d66f633b846a97b686a97e45a3d0aa0525392eecac163e584a9104d99ad0bc
-1b1844a0e222653fa481b8809b26a46f4c483a5d7e95816ea6582584156cfede
-b994adcff4645140e3617e4d7e1b0e4541cb9f562e55829b4dd880aabe2229e9
-4a9fa259a734d29bba91ba1e2055cbea4339bcbff98d32ceff11f296225caaba
-dca10577a5d431b714726c1278d8101abd1bd8d0bd0174fff9148f8c61c241d9
-2ad360a28616cb4a0670c1bf13e7ac5e68123f9dfad1150819714667093abc1e
-ae2adb86a92edb8860ba65c926367bf8fab5cdd2870c4aae2b39538243dd06ab
-ac3f1dab2bbccd33baa90fc33130e1723595d32ccd11943bc3e719ff32db8933
-a43c6e33162b65403a3f10a1cfbb9c6efed4fecda364f17597d60f298578a3f4
-1c207d322ff2a75b07e2715df2e396be7ad113e9a4707a44200a15f1431f9e64
-6f74a5028622f1ccb472247a2d3c92d19c0af82a97aa93420b2252c089999f87
-e9b99ce919915a7841e47f18ea2729dbfb8d0f265978077327d4885a16b99026
-3af09eba03d665f320b724646224778f5207197edecd6ba321b46a9c7b1be014
-c7aa72e7ad74def4ccfd1905f237af725d38159039e347bb692eb0bb42d933b4
-a4f5113867999a3bdd6e56036dd46f7bad9445e0eb69d6bcf844741cd349792d
-3f6a794164344b7301c4bd8c500c92214eab1bd409fe0d61470e69c69e668d73
-f1418a89939e9ad8ae9f3eb718a13741d72f79b4e51defb2029f4979e0c7f79f
-8178ad7dfc03558964bf7fa8302240fa1b7cac01375924c41d0200c60452ae3c
-2cd5f7eb6bfa476372518118daadc1d6e053e534830eec37a0160a24fa76b86d
-3fd75b97e83d4b1e1216c901748e31b5ac51d15bc8b8eb18d83ce35525239f0c
-0ff52411e08d5893c09162bfa0ea49e1290193d19157a30a5f21797106802635
-1f19bfeca6b40461144e82a051fedbcfa7b096e34a7eec13f93b74652d2ef4a7
-08522eb97a15eabb2af74ce73f5b8935f65dc93ea24e129bf18d5f8b4e890b81
-105d0673055dac2775314ac07c1d99428076035b0ea20a382b61a8b4548bcff6
-0f0a48e059e7497260326ad89ad9815b1f9b36430ab8527d61c5efb8aa5b6b83
-2b5053d7c25089efd48a2e023c219158420d77bfe7cb795628865715fae6edb8
-89f423f0b97db7ac2927f97ec4acc2e9f4bce46ee66b37a2f169e33177ed4408
-5f93fde909fa829de0ae5d9db45e63a5989d79dfacb4a332e4fdd8cc925e6b44
-50d615349758a22dff4e7bc0b9e1dd1a98b1de92d88dd77e01d15210568759d8
-b715642efac42251bd54dece76faedd3b1cb9767c6cbe208d7e12fb821061ffd
-363ce13ca8990dcf9de18d9cd69bddb4707f7b2c827516c1a6b49352dbee6d4a
-863d81138795f521c6a95dec14bbb3e4ef069977e88971c070fbae2c25a71045
-89ef38810aac9a32fb888f23c3803c635d1ce704c2de46a879bae54b4e5f84d1
-8147590e054b70e3f30cba5da44bb1f9672f22a7dc5e0ba2e0cb796a0c94f24d
-a5320b988a4fc14509391102da1bd33fa0e857dd0cec3d6aabb8b056713a382c
-415d586e9627eac802b79ab003e8d2e59305202e8975d7a451590ec3031fee6d
-78fe621164aa0abdd41aaec4571af1433c73a65bb723f09fc85a75a3684f32d3
-1145559aca4d26c28195a1f4c4cc623b30b076d4861e80675e775eb811699792
-290062325bd588d00d8a6a0197bbd6f4e0797a9901190897c68cb4165d6103ab
-d445c5661cccba123b2c56bca4f1724fd3c64e1b66c0f214c13d06a414bb9d43
-4502efad841f0ddac1ab91fa941bf214b5b5ac3e4d781de2c5a1d799c37eb497
-5bb75c1a20fc3a54b30b97e23cd3030b8255f7c59fcf8d016980245effdaf624
-b52685c42b4bd48c11201f35d99c0f144261391b4ede0bce9b255d18b359da66
-f71a25aa4516f5233c789c3e74bbfbf6485130574fa10115dea01ba7890b3a11
-23170d993f727acdcfacfb9186b958f27131247a30e011aa02de1844939154f0
-f711792e9c047684a76fd23c7ea5a737cd70b9cbceb4e9ed005db4b4aa7f0a2d
-13acab1d2ab96e547439fd6636485328f382567fbfb835b72f954cd1e75678e5
-7de1f7e7f31f709a4b71156ae7addc10e603c130570142d6849bc5b3d0445b30
-d984fbaf9b191c0f12ba04d7aad47d978d9e27b27a5e810da3288642a6a64360
-6966ea4a9e1ba41b6ae24ab2022b640cee00ea98cafc7491019d57b942b0cc36
-438603996a77ab84ef282429d430ce352dde8a4f9ea109cc0c1eda31bd03651e
-abd41bcdb1d351afa5abc146d249d059312c2eb6d76a926ab84d70d3e18be1a9
-97f68e65e20660d0e8967f9829d6b850e68712328facf5e47e6fa7685c322ccf
-0cff6b8fe0641ec8ca26eacec8518671b8d6440a28a8778fb0b89f2455a8380c
-b2a143a1b4dc97d1647805f43a93a150e6b31264b0216752efd1c703d2eb1043
-0c964e371cfee52583d6a07e6c677cc216a2c74ee34c704ba71f9d99080eb2e6
-a88bb0e424521d09c783a9b5c01d5c029cc028d49f9031b4f86fa43c55064cb4
-d53e2228dda1c5cfa4e8e250f266d82fa71edfc66859122b22d704b803493691
-2c28826a1b549b0b1dde98b01745b688
-0000000000000000000000000000000000000000000000000000000000000000
+f983ef0097ece636fb4a96c74d26ab84185f6dfa4a16a7a1c27bbe3f1156aea698df336d20b467
+b10e7f33846656653c5ac6962759d3056cbdb3190bac614b984bf5a132dc418192443014ba63de
+800d392b6fea026574bb2535fd7bb5338f35bf15a88ea328fdaa49670c7852e3d060f3c5d6b07f
+2ef6d0f22646c5d18e19a2ae3ee120390f6dd96f76dcf1e127de5e9299077a00c17c0d71e36e5b
+9d5ec58fceda57739a6a4214d4b79d6c48d2784b60c320323c7acddddf34db833cac0cf109f799
+69d114a330d372e5c978a66acc84e3fe5557f6240856a013ffaa0199444e5c5036f775eba4a5c5
+8cde66cf604b9aca2178431127b8a1ff7ed633a65c04600af5f573483112251cae134058d6a192
+3c6b565d778d9618b31789d664bb543a0e576f252e8520c2d0698c337b75c6632fc7d6cc6dce2a
+99711acbaab450199db64d82d53435c767d495c5f72d9e29f1b90d653a85ddc532359186eb962d
+8b311f0693bbefd424dea0c5507c7e50eb9bab71ee0d05a4f9bc902b4da4d9c2a1824516cb39ec
+6f936ce3b7b0ea61aff066fcc9c9b4c5b9bf4db1236ff8864c27962032ad1b209061dbdf49cd8e
+277153b8038b37867db546fae70219a5664a573cfe9253e54619212a05bf6b20db81aa2cf75680
+19da6eab466efdf8f2e520ccd6ee4a80df7675a26f51ce30f9cdefd91171a11126ca4d32764e71
+0e8b97e0f73fd426a7c65308c9820d60ad127b1b83bb3ca17723cef315d5bc4eafeea2039a8e70
+05eedb0ad472c8a7297b6f4219952a158194d6e9115d09170aa29003ee14a13099a987ea2028fa
+e68ce92975172e91f8b7e39458fe9487963700d329416d18213e5aace50acc592696a9688f5547
+a0b0be8f04c708dd9eb1328f82c73967ffe0310000000000000000000000000000000000000000000000000000000000000000
 0000000000000000000000000000000000000000000000000000000000000000
 0000000000000000000000000000000000000000000000000000000000000000
 0000000000000000000000000000000000000000000000000000000000000000
@@ -1832,131 +569,36 @@ d53e2228dda1c5cfa4e8e250f266d82fa71edfc66859122b22d704b803493691
 0000000000000000000000000000000000000000000000000000000000000000
 cleartomark
 %%EndResource
-/F12_0 /OQSIJR+LMMathItalic6-Regular 1 1
-[ /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/pi/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/comma/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/D/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/R/.notdef/.notdef/U/.notdef/.notdef
-  /X/Y/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/d/.notdef/f/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/u/.notdef/.notdef
-  /x/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef]
-pdfMakeFont
-%%BeginResource: font JXTKMW+LMMathSymbols6-Regular
-%!PS-AdobeFont-1.0: LMMathSymbols6-Regular 1.200
-%%CreationDate: 16th September 2009
-% Generated by MetaType1 (a MetaPost-based engine)
-% Copyright 2003--2009 by B. Jackowski and J.M. Nowacki (on behalf of TeX USERS GROUPS).
-% Supported by CSTUG, DANTE eV, GUST, GUTenberg, NTG, and TUG.
-% METATYPE1/Type 1 version by B. Jackowski & J. M. Nowacki
-% from GUST (http://www.gust.org.pl).
-% This work is released under the GUST Font License.
-% For the most recent version of this license see
-% This work has the LPPL maintenance status `maintained'.
-% The Current Maintainer of this work is Bogus\l{}aw Jackowski and Janusz M. Nowacki.
-% This work consists of the files listed in the MANIFEST-Latin-Modern.txt file.
-% ADL: 417 117 0
-%%EndComments
-FontDirectory/LMMathSymbols6-Regular known{/LMMathSymbols6-Regular findfont dup/UniqueID known{dup
-/UniqueID get 0 eq exch/FontType get 1 eq and}{pop false}ifelse
-{save true}{false}ifelse}{false}ifelse
-17 dict begin
-/FontInfo 9 dict dup begin
-/version(2.003)readonly def
-/Notice(Copyright 2003--2009 by B. Jackowski and J.M. Nowacki (on behalf of TeX USERS GROUPS).)readonly def
-/FullName(LMMathSymbols6-Regular)readonly def
-/FamilyName(LMMathSymbols6)readonly def
-/Weight(Normal)readonly def
-/isFixedPitch false def
-/ItalicAngle -14.0362 def
-/UnderlinePosition -88 def
-/UnderlineThickness 31 def
-end readonly def
-/FontName /JXTKMW+LMMathSymbols6-Regular def
+%%BeginResource: font f-6-0
+%!FontType1-1.1 f-6-0 1.0
+11 dict begin
+/FontName /f-6-0 def
+/PaintType 0 def
+/FontType 1 def
+/FontMatrix [0.001 0 0 0.001 0 0] readonly def
+/FontBBox {0 0 927 683                                       } readonly def
 /Encoding 256 array
 0 1 255 {1 index exch /.notdef put} for
 dup 68 /D put
-dup 207 /element put
 readonly def
-/PaintType 0 def
-/FontType 1 def
-/StrokeWidth 0 def
-/FontMatrix[0.001 0 0 0.001 0 0]readonly def
-%/UniqueID 0 def
-/FontBBox{-4 -948 1329 786}readonly def
 currentdict end
 currentfile eexec
-d9d66f633b846a97b686a97e45a3d0aa0525392eecac163e584a9104d99ad0bc
-1b1844a0e222653fa481b8809b26a46f4c483a5d7e95816ea6582584156cfede
-b994adcff4645140e3617e4d7e1b0e4541cb9f562e55829b4dd880aabe2229e9
-4a9fa259a734d29bba91ba1e2055cbea4339bcbff98d32ceff11f296225caaba
-dca10577a5d431b714726c1278d8101abd1bd8d0bd0174fff9148f8c61c241d9
-2ad360a28616cb4a0670c1bf105bfa1c4baa966be78fd2f618c28b35e2a9abaf
-cfc1090c3fb0905252c41aaed38054d177019225f56a500be560889e991201e0
-4f9b605c0d22769edc54e591e36e37e5fde707bd42c0c024454da2f639f72a9a
-562b5c1d32c6f47fc06b117d908616531a8379dce1701f7f184859612d9f84f9
-0ee31aef799812a99147a8cd30d5f8f8f1e34d6494bb6367fa2b172011486ef5
-844f5b89dbd01f38e82689cb16e2bb46a5e39043e718382c77b554ce0f5bda45
-b555f543b5a4669091df58b79ab8a54b63c4d96c02c4b32021405d3a086d8a06
-2e73a4a478789c6e51c058fdfa980ecb2f964ea385acfc9a15416bfd38dd998d
-35255414babb9c6dd923b8e866eb22731b625eb76647e680b79edd64b5b6d9b0
-ade8f024b2ce77fe9d87c1a1286ed288d3fc51ced96f6009f87e505a8b9d4288
-4ab9134b8325bef5bf60359bd06c20186fa72eed84622454b0848bb74a51c541
-e9f8468308e20e4d41fe78074abbefb80e7b5b58641f660ccefe5a36c7e1dcc2
-862b5005575bf1d4a7845f976d9a52a7e2a33558953a65ceb6601b904a42e75b
-92cf31d9b57842ca62cc666700c974d6c7b88c4e3d1a1b143dae1e2ddf725758
-e2e6eb357406df364d2720e373dce143cad7fec1812eedffdeae20d75039850b
-0314c68931a618291ad30a299ffd982858215e9cb25ffe9a6a805efee2b01b62
-8a682db0c011615552f03db40513901ce59accfd6c2d6f05e2b6c8aac7ee97d8
-80be1af192de2ad3600cfe96d7f2280ff1d7ab28635b3ffe975fdc6329dec300
-1f56a4424dea4a64d855b319abd08b73e84f536bd6331778706987d7ab15dd1a
-4bd7c272b4a0b383c6a680b6ab91af0a3442aa8d1f163221902d87f9923fa77e
-3346f09de23c25d4ca5909b956fa16229bcbc3ff36ef6933f33d529cf2847ea6
-d3a482caa539acaaedb0299025b307ca410fba6d82b4733763da07d521e34dd1
-6523917f436b78ab481b669a0fc3045629580338f4299ba3791ce905acdc0521
-a97b1b4cf963efaf9a4b6076068ba5ea2291546cbab47266b4a1084be1f19ad4
-a0bbf8f63251495d697c3f27431322487428769535a695ee6e68e20acef6c80d
-3cfaf1d64328e1f2adc486385b04884308aeed7edb2a5ee1898351f145848c92
-e12bf63f2aa0563c5bfc76753bfd29d216409731ff8c1b0cf112c10d76c07dee
-e0f91c844331114f6bb6eb3fd6ca7d7019e9927fee493b192021902305408b5c
-24a6633202d1391d3af07a3041907e717b0da32cc116e403ef64cbc8ea339187
-daa73d8afa22f0e8e8f2b966731b7f45edb2d6dc5d6362c1b76cabe0cd5236cf
-657f7930d9f6627ccbb8f19e23dcbaaf55d61d64b2963de6263ad23a73422b7f
-f78ba8e2aec7614e09ef543d17d828559588e63dc00a5bb03a83e4f0efc5cab3
-c5271d105955569a024711aff1feb12fa0768f313d7a9376f3a5a74c108d10e6
-d67d9d4d4452b4b9702dba8482f8d11e685d052144fd1d72809ba1be891ba9d0
-9c08aca6ceca969d998013f7bda54af3882b04186c43ad9e2cac69168e260207
-544bf0ac6de1e00b2e333f835534c5a3aee785cf54b51739739b60e40b7e11c7
-f97b2f0ce46025f0503e3679c5a1cbbdb92fc5684c819e32b7c873a1c9cde8b2
-1c102c11ba01c61be87b09877d088d8759e3832d62354190448dc6d0b2d73338
-8d3f4e87991b18a7de2858e79e0f0723d0e17265a77e7c302d0e86fdd0b3804a
-3a04a6b6b890d10ec2334760a7ee55f5567bfe179e8d3c2cc7f8304d78c2fb32
-d6357dc58673f28881
-0000000000000000000000000000000000000000000000000000000000000000
+f983ef0097ece636fb4a96c74d26ab84185f6dfa4a16a7a1c27bbe3f1156aea698df336d20b467
+b10e7f33846656653c5ac6962759d3056cbdb3190bac614b984bf5a132dc418192443014ba63de
+800d392b6fea026574bb2535fd7bb5338f35bf15a88ea328fdaa49670c7852e3d060f3c5d6b07f
+2ef6d0f22646c5d18e19a2ae3ee120390f6dd96f76dcf1e127de5e9299077a00c17c0d71e36e5b
+9d5ec58fceda57739a6a4214d4b79d6c48d2784b60c320323c7acddddf34db833cac0cf109f799
+69d114a330d372e5c978a66acc84e3fe5557f6240856a013ffaa0199444e5c5036f775eba4a5c5
+8cde66cf604b9aca2178431127b8a1ff7ed633a65c04600af5f573483112251cae134058d6a192
+3c6b565d778d9618b31789d664bb543a0e576f252e8520c2d0698c337b75c6632fc7d6cc6dce2a
+99711aeb78b0a0772d7410bd44bab276161926491eeac7bcfc97f4f8129429ab1202d9bdec4013
+eb71f3d5483ae128e2c297c159545a0d80177c52ae57e7526a7c01d26b90b8af197d1dcf48d680
+b2697048453372f34b14074df9bc9581d1bdee282ad6d316f2c9080d59d8a55c669cea7f45bc6e
+ce43a89200c0027d07c6d69ef8515f61d851cb272aa06fe8f72e406aadd847be18d6a7efe8cba1
+77109c9799b68c1b3694f6e9a1c920602c1dafdbc4ffbc9c55b7a09e3f83856aebfb3e7e8189fa
+5e3dc387d3e23eadfaecb64910a5211fae93428db79591724bb4645ffd78070459c5e1503dda31
+0ef4687d1ca263ffef67c083f06d49974d103b0df579f77d5a765c74fd4397f25561bd8af04d2c
+430000000000000000000000000000000000000000000000000000000000000000
 0000000000000000000000000000000000000000000000000000000000000000
 0000000000000000000000000000000000000000000000000000000000000000
 0000000000000000000000000000000000000000000000000000000000000000
@@ -1966,143 +608,35 @@ d6357dc58673f28881
 0000000000000000000000000000000000000000000000000000000000000000
 cleartomark
 %%EndResource
-/F13_0 /JXTKMW+LMMathSymbols6-Regular 1 1
-[ /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /similar/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/element/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/D/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/braceleft/braceright
-  /.notdef/.notdef/bar/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/element
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef]
-pdfMakeFont
-%%BeginResource: font GIUTLX+LMMathItalic8-Regular
-%!PS-AdobeFont-1.0: LMMathItalic8-Regular 1.200
-%%CreationDate: 16th September 2009
-% Generated by MetaType1 (a MetaPost-based engine)
-% Copyright 2003--2009 by B. Jackowski and J.M. Nowacki (on behalf of TeX USERS GROUPS).
-% Supported by CSTUG, DANTE eV, GUST, GUTenberg, NTG, and TUG.
-% METATYPE1/Type 1 version by B. Jackowski & J. M. Nowacki
-% from GUST (http://www.gust.org.pl).
-% This work is released under the GUST Font License.
-% For the most recent version of this license see
-% This work has the LPPL maintenance status `maintained'.
-% The Current Maintainer of this work is Bogus\l{}aw Jackowski and Janusz M. Nowacki.
-% This work consists of the files listed in the MANIFEST-Latin-Modern.txt file.
-% ADL: 556 156 0
-%%EndComments
-FontDirectory/LMMathItalic8-Regular known{/LMMathItalic8-Regular findfont dup/UniqueID known{dup
-/UniqueID get 0 eq exch/FontType get 1 eq and}{pop false}ifelse
-{save true}{false}ifelse}{false}ifelse
-17 dict begin
-/FontInfo 9 dict dup begin
-/version(2.003)readonly def
-/Notice(Copyright 2003--2009 by B. Jackowski and J.M. Nowacki (on behalf of TeX USERS GROUPS).)readonly def
-/FullName(LMMathItalic8-Regular)readonly def
-/FamilyName(LMMathItalic8)readonly def
-/Weight(Normal)readonly def
-/isFixedPitch false def
-/ItalicAngle -14.0362 def
-/UnderlinePosition -117 def
-/UnderlineThickness 36 def
-end readonly def
-/FontName /GIUTLX+LMMathItalic8-Regular def
+%%BeginResource: font f-6-1
+%!FontType1-1.1 f-6-1 1.0
+11 dict begin
+/FontName /f-6-1 def
+/PaintType 0 def
+/FontType 1 def
+/FontMatrix [0.001 0 0 0.001 0 0] readonly def
+/FontBBox {0 -89 707 589                                     } readonly def
 /Encoding 256 array
 0 1 255 {1 index exch /.notdef put} for
-dup 222 /pi put
+dup 1 /uni2208 put
 readonly def
-/PaintType 0 def
-/FontType 1 def
-/StrokeWidth 0 def
-/FontMatrix[0.001 0 0 0.001 0 0]readonly def
-%/UniqueID 0 def
-/FontBBox{-24 -250 1110 750}readonly def
 currentdict end
 currentfile eexec
-d9d66f633b846a97b686a97e45a3d0aa0525392eecac163e584a9104d99ad0bc
-1b1844a0e222653fa481b8809b26a46f4c483a5d7e95816ea6582584156cfede
-b994adcff4645140e3617e4d7e1b0e4541cb9f562e55829b4dd880aabe2229e9
-4a9fa259a734d29bba91ba1e2055cbea4339bcbff98d32ceff11f296225caaba
-dca10577a5d431b714726c1278d8101abd1bd8d0bd0174fff9148f8c61c241d9
-2ad360a28616cb4a0670c1bf13e7ac5e68123f9dfad1150819714667093abc1e
-ae2adb86a92edb8860ba65c926367bf8fab5cdd2870c4aae2b39538243dd06ab
-ac3f1dab2bbccd33baa90fc33130e1723595d32ccd11943bc3e719ff32db8933
-a43c6e33162b65403a3f10a1cfbb9c6efed4fecda364f17597d60f298578a3f4
-1c207d322ff2a75b07e2715df2e396be7ad112356772a65c14d49d03c7d456e5
-1a27c2ed815b30e268b02fb1d2e769067adaf25f28640307e3a89f0b04f44a1e
-1392a44b8aad82ced1539b6a9cebf441eb81775c7ee4cc12313f31fe710dd429
-4b1955df2bf7a88e1ec21da22a63bf63e89c913ec01ee10a0601d6fb239df59d
-2cee7667f4cc4baf660b24f635f981638f40e8ccf07f21f5b5fe3b5c115d1000
-0e4b2adaf7b1c53935eb7414421db49a59f82d98d08351cb0bf0c06de836cfd5
-42d68d51aad4069871f257ab7733f8eabd731ff9b0e3ad64000bcdbbebe26f88
-c96730b45c14458f42927e24318a97b48235e5fe200db40706e9b41af7ca33c5
-67bf7766bd396006c5364d1e736b256538e5d163cda75c4f419620d5be5ddeb1
-f7d7a55b5acea2b2eb4b78997398c7d38b3d7b5774d980c087236acc7346f518
-7607a19e85c83e2c6ed4f3fa8c15b65fc3d117bc5e3ffe33a5b7a69f7f7159ca
-667d96b5d03e4c5e55fcb1f4e2148b4b8da87567988f07ca181fa6a3c3c30a33
-80ac6f4e92903c47bf489a2376ac02b00b8cd01de080c96a452d52b4b56f9520
-b85062f15c4828813d3694bb4bd3512541c82005c9aa5c065476148a4e47dbd4
-580cb1add206d19e7d653e2690fd48b252bfecdb2c64c96f7477b2e5ea0593a9
-84841e96f931f01b2b61c26e8450d5f2b37b51ec364bc2a1233fd108dffe0f00
-ae57465adb0191b38d14e89413fccb77a9fcae09f59a3f5c352570f7390be91d
-178255e10c02cfb7b679daf86eb351bdebb8a7d4dbb9c65715a1355fc8d2c355
-bb452d44afdf7e25676f3d6a6325fbc87d9d0e635ac2ee5069d7f11d65e7b61e
-cadc94ccce89fb906ffa6e784e7d58d0f717817f3007fd7a87f53ab40e03103a
-5a994ef4a4b82a4cd3af4410331b1a4f64e4bc682c4552abbb7a7af1ba2be1da
-62d42f448933911c81895dad7d74b8182db648fc01de11c0f21f65dbb6b481d0
-5c69088a0e19a14aaa9644cd1d850c6aa826b223e36e496b79b2c7384bd18b38
-17c4b95c493f0df9044517835c5a18b6edaca49fe842bcad47d03cbaf47c14b4
-b93bad310343816bdae9e45a690a776e288beed7010adb1076b23257f9484960
-9b14c8d1f96356661f43f7ecb1cf1480cdfa710290a6bca196798f6c6054f05f
-09ca349f60f4c7d65fa9cbaf21dc1bfc18242eeba6a5ae45421b52aa33b201cd
-60d01e56d959600e3ddbb1e00f77a025329de55458ee17551d5f34bbf7fbe754
-c780fb8f73146ecb5a245a39a7fd55d42e3fffe439d20ef38ea4183819335015
-cf65817532ee73d71316f0ac637f85d3a9743aff92ab12e18f4e797053166fb0
-db325f71e119426b403551c0bffafce6b05e537144ca3f6e7e9586fc9cccbe1b
-ff77d3834607e33f7301ac5b13c3896ccc8c2ea7e6a19a68b64eaf236a3468c0
-f9453189a1d67cc8572030668fc456b3334f76e5910578dcd4a83c7689fa12a1
-1f62529180060272b7edc9492c1fde14151a57d02371497ba21ea208a185d6b8
-2c973f1c438c704eaba8a055f8a2e33e28344a7a9ec8f2cd1bf58c6c51f6431d
-e0f8feb6c3091afbcaeec0fb3f3a46c68a322971f6a0b8c2fa887bfd5f3b2c23
-fcea72934fb0f37723c0c4bfa4dfe3fd4ae99f5a8595ea8735a065390aafdba1
-37d3b30ae2d428b27933780412d792988a989c16915e134a47a4a117a55b66ad
-f5e352ef520af90041d351b8449401b5333312f37da8be2b7352b7bea2628d87
-4ba2a9924dd9a403b1f7b8c03f8834825060097f70b3b928e4eaacf4c2cf4e3b
-389616752fd84bad4064ade754d1bb6dc727234307f31d7a7eb0ea75695f6354
-5f63fc8632bd6d34637dcce4848d2b85b6851ac5470a33d9abeeea2f5d5dc613
-c8d2d5bc6fd512b57dc0fda3836f20faa0fe733e0268eeedf396d911fdf63e67
-4f0fe7678c65a4947bfef27ea50598f28878628baab6ab4f70ea6a65247b037c
-ea626ede4b52ed3284d50e0a229868f59b1d93496020a42272d48907255c66c7
-2b37acf505453dd211ab49afc4cb5a3399792f10cf6f298ed60b6dc247785041
-1cb24cecbd557c6216ab7a9ca8e105de4fdae1cd7b840570bca9a5c082d70053
-d76780593c266e0be203f79152338691e9e01a81a77afabbabdf37c4c2640997
-818637aff272e40dc217268713dbabd16c6a1b7bc0a67fa5e28f8cfc8a067e2c
-e58dd14a6ab6ed9963bc32ca7995
-0000000000000000000000000000000000000000000000000000000000000000
+f983ef0097ece636fb4a96c74d26ab84185f6dfa4a16a7a1c27bbe3f1156aea698df336d20b467
+b10e7f33846656653c5ac6962759d3056cbdb3190bac614b984bf5a132dc418192443014ba63de
+800d392b6fea026574bb2535fd7bb5338f35bf15a88ea328fdaa49670c7852e3d060f3c5d6b07f
+2ef6d0f22646c5d18e19a2ae3ee120390f6dd96f76dcf1e127de5e9299077a00c17c0d71e36e5b
+9d5ec58fceda57739a6a4214d4b79d6c48d2784b60c320323c7acddddf34db833cac0cf109f799
+69d114a330d372e5c978a66acc84e3fe5557f6240856a013ffaa0199444e5c5036f775eba4a5c5
+8cde66cf604b9aca2178431127b8a1ff7ed633a65c04600af5f573483112251cae134058d6a192
+3c6b565d778d9618b31789d664bb543a0e576f252e8520c2d0698c337b75c6632fc7d6cc6dce2a
+99711adacc95402535ee0b5a846a3a800ac4c443525df3ec106f689085aca9a39f06b54df9befd
+a0f481a76b9ce39d30ec8106caf89e86b150f28644feb8d95f35d1bfcae97a523695c06087d540
+bb2de26bfac69790018835975454fa00f129065c4733a9dcec14a883dc5cc6f2574c8cd41b40ee
+974f80eb92a9065652619238afe4ccb15ac9216834bd3146aee1b9d74866334b472965ebd483b9
+c564bccc8a6c3c58acfb138590b52bed9ceb9d6d7430a07a28c14107659374509ee24e200fe32b
+b235a80d20f4b3fa31d62b9f846a6c05216125bff436e19e5797363a0fd7ec1e24715c2cadb0fc
+e5193f9fb15b17e502681ba4fc10adf0977e0000000000000000000000000000000000000000000000000000000000000000
 0000000000000000000000000000000000000000000000000000000000000000
 0000000000000000000000000000000000000000000000000000000000000000
 0000000000000000000000000000000000000000000000000000000000000000
@@ -2112,1329 +646,392 @@ e58dd14a6ab6ed9963bc32ca7995
 0000000000000000000000000000000000000000000000000000000000000000
 cleartomark
 %%EndResource
-/F14_0 /GIUTLX+LMMathItalic8-Regular 1 1
-[ /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/pi/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/comma/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/D/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/R/.notdef/.notdef/U/.notdef/.notdef
-  /X/Y/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/d/.notdef/f/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/u/.notdef/.notdef
-  /x/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/pi/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef
-  /.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef/.notdef]
-pdfMakeFont
+%%BeginResource: font f-7-1
+%!FontType1-1.1 f-7-1 1.0
+11 dict begin
+/FontName /f-7-1 def
+/PaintType 0 def
+/FontType 1 def
+/FontMatrix [0.001 0 0 0.001 0 0] readonly def
+/FontBBox {0 -10 604 431                                     } readonly def
+/Encoding 256 array
+0 1 255 {1 index exch /.notdef put} for
+dup 1 /uni03C0 put
+readonly def
+currentdict end
+currentfile eexec
+f983ef0097ece636fb4a96c74d26ab84185f6dfa4a16a7a1c27bbe3f1156aea698df336d20b467
+b10e7f33846656653c5ac6962759d3056cbdb3190bac614b984bf5a132dc418192443014ba63de
+800d392b6fea026574bb2535fd7bb5338f35bf15a88ea328fdaa49670c7852e3d060f3c5d6b07f
+2ef6d0f22646c5d18e19a2ae3ee120390f6dd96f76dcf1e127de5e9299077a00c17c0d71e36e5b
+9d5ec58fceda57739a6a4214d4b79d6c48d2784b60c320323c7acddddf34db833cac0cf109f799
+69d114a330d372e5c978a66acc84e3fe5557f6240856a013ffaa0199444e5c5036f775eba4a5c5
+8cde66cf604b9aca2178431127b8a1ff7ed633a65c04600af5f573483112251cae134058d6a192
+3c6b565d778d9618b31789d664bb543a0e576f252e8520c2d0698c337b75c6632fc7d6cc6dce2a
+99711adacc954287032a12005e314327b11c6ad9295ea3bc0199f158a981bbb23b1ae0262fff4a
+6ebb7039ec18ecf91d2ac9b413200f63175478be70ca805678e9dc2bb94c4aadf937534eb92172
+1e44d35957adafc8a9e25bf7c302640db3046d3b38c54aef43e0ad08e2dd7fb5e6fd68b8ec7976
+ecbb01b93bf103ba3fe5142a05ac0624c309daa56744e7cd7626041c7a4dac9b874399991114da
+48d531e51c31cff339c84fc5f4faff55db92219dc73735af067d3c2b695571addeb9b28cad3a18
+219bd97c9fd53903288c97f7e91004e6070aaafe84278087d7b50fa07c9d658af20cc033e27baa
+d766279a773cedd5cb33ee4b503b4bdda3011c92a92635114d9f4b6ad7805110ec4569578d0d4f
+7bd8171e04b1b4e915e5d94c8dbda0be72e9563883be0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+cleartomark
+%%EndResource
 %%EndSetup
-pdfStartPage
+%%Page: 1 1
+%%BeginPageSetup
+%%PageBoundingBox: 3 4 353 152
 %%EndPageSetup
-[] 0 d
-1 i
-0 j
+q 3 4 350 148 rectclip
+1 0 0 -1 0 155 cm q
+1 g
+52.93 67.391 m 11.668 67.391 l 10.57 67.391 9.684 68.281 9.684 69.379 c
+ 9.684 88.477 l 9.684 89.574 10.57 90.465 11.668 90.465 c 52.93 90.465 l
+ 54.027 90.465 54.914 89.574 54.914 88.477 c 54.914 69.379 l 54.914 68.281
+ 54.027 67.391 52.93 67.391 c h
+52.93 67.391 m f
+0 g
+0.39743 w
 0 J
-10 M
-1 w
-/DeviceGray {} cs
-[0] sc
-/DeviceGray {} CS
-[0] SC
-false op
-false OP
-{} settransfer
-0 0 357.045 154.584 re
-W
-q
-/DeviceGray {} cs
-[0] sc
-/DeviceGray {} CS
-[0] SC
-/DeviceGray {} cs
-[0] sc
-/DeviceGray {} CS
-[0] SC
-/DeviceGray {} cs
-[0] sc
-/DeviceGray {} CS
-[0] SC
-/DeviceGray {} cs
-[0] sc
-/DeviceGray {} CS
-[0] SC
-/DeviceGray {} cs
-[0] sc
-/DeviceGray {} CS
-[0] SC
-[1 0 0 1 32.383 75.444] cm
-q
-/DeviceGray {} CS
-[0] SC
-/DeviceGray {} cs
-[0] sc
-0.3985 w
-q
-Q
-q
-q
-/DeviceGray {} cs
-[1] sc
-q
-/DeviceGray {} cs
-[1] sc
-20.68498 11.56804 m
--20.68498 11.56804 l
--21.78545 11.56804 -22.67754 10.67596 -22.67754 9.57549 c
--22.67754 -9.57549 l
--22.67754 -10.67596 -21.78545 -11.56804 -20.68498 -11.56804 c
-20.68498 -11.56804 l
-21.78545 -11.56804 22.67754 -10.67596 22.67754 -9.57549 c
-22.67754 9.57549 l
-22.67754 10.67596 21.78545 11.56804 20.68498 11.56804 c
-h
-f
-20.68498 11.56804 m
--20.68498 11.56804 l
--21.78545 11.56804 -22.67754 10.67596 -22.67754 9.57549 c
--22.67754 -9.57549 l
--22.67754 -10.67596 -21.78545 -11.56804 -20.68498 -11.56804 c
-20.68498 -11.56804 l
-21.78545 -11.56804 22.67754 -10.67596 22.67754 -9.57549 c
-22.67754 9.57549 l
-22.67754 10.67596 21.78545 11.56804 20.68498 11.56804 c
-h
-S
-Q
-q
-[1 0 0 1 -19.608 -8.513] cm
-[1 0 0 1 0 0] cm
-q
-/DeviceGray {} CS
-[0] SC
-/DeviceGray {} cs
-[0] sc
-[1 0 0 1 -12.775 -66.931] cm
-[1 0 0 1 0 0] Tm
-0 0 Td
-12.775 77.89 Td
-/F7_0 8.249 Tf
-(Co)
-[5.955778
-0
-4.586444
-0] Tj
-15 TJm
-(v)
-[4.1245
-0] Tj
-25 TJm
-(ar)
-[4.586444
-0
-2.746917
-0] Tj
--15 TJm
-(iates)
-[1.831278
-0
-4.586444
-0
-2.293222
-0
-4.586444
-0
-4.1245
-0] Tj
-28.226 66.931 Td
-/F8_0 8.9664 Tf
-(X)
-[7.612474
-0] Tj
-[1 0 0 1 12.775 66.931] cm
-Q
-[1 0 0 1 19.608 8.513] cm
-Q
-Q
-q
-[2.98883 2.98883] 0 d
-/DeviceGray {} cs
-[1] sc
-q
-[2.98883 2.98883] 0 d
-/DeviceGray {} cs
-[1] sc
-26.2065 73.88345 m
--26.2065 73.88345 l
--27.30698 73.88345 -28.19905 72.99136 -28.19905 71.8909 c
--28.19905 52.83488 l
--28.19905 51.7344 -27.30698 50.84233 -26.2065 50.84233 c
-26.2065 50.84233 l
-27.30698 50.84233 28.19905 51.7344 28.19905 52.83488 c
-28.19905 71.8909 l
-28.19905 72.99136 27.30698 73.88345 26.2065 73.88345 c
-h
-f
-26.2065 73.88345 m
--26.2065 73.88345 l
--27.30698 73.88345 -28.19905 72.99136 -28.19905 71.8909 c
--28.19905 52.83488 l
--28.19905 51.7344 -27.30698 50.84233 -26.2065 50.84233 c
-26.2065 50.84233 l
-27.30698 50.84233 28.19905 51.7344 28.19905 52.83488 c
-28.19905 71.8909 l
-28.19905 72.99136 27.30698 73.88345 26.2065 73.88345 c
-h
-S
-Q
-q
-[1 0 0 1 -25.144 53.992] cm
-[1 0 0 1 0 0] cm
-q
-/DeviceGray {} CS
-[0] SC
-/DeviceGray {} cs
-[0] sc
-[1 0 0 1 -7.239 -129.436] cm
-[1 0 0 1 0 0] Tm
-0 0 Td
-10.837 140.394 Td
-/F7_0 8.249 Tf
-(Unrecorded)
-[5.955778
-0
-4.586444
-0
-2.746917
-0
-4.586444
-0
-4.1245
-0
-4.586444
-0
-2.746917
-0
-4.586444
-0
-4.586444
-0
-4.586444
-0] Tj
-7.239 129.436 Td
-/F7_0 8.249 Tf
-(inf)
-[1.831278
-0
-4.586444
-0
-2.293222
-0] Tj
-30 TJm
-(or)
-[4.586444
-0
-2.746917
-0] Tj
--25 TJm
-(mation)
-[6.871417
-0
-4.586444
-0
-2.293222
-0
-1.831278
-0
-4.586444
-0
-4.586444
-0] Tj
-/F8_0 8.9664 Tf
--256 TJm
-(U)
-[6.26841
-0] Tj
-[1 0 0 1 7.239 129.436] cm
-Q
-[1 0 0 1 25.144 -53.992] cm
-Q
-Q
-q
-/DeviceGray {} cs
-[1] sc
-q
-/DeviceGray {} cs
-[1] sc
-124.1398 12.71878 m
-68.61813 12.71878 l
-67.51767 12.71878 66.62558 11.82669 66.62558 10.72623 c
-66.62558 -10.72623 l
-66.62558 -11.82669 67.51767 -12.71878 68.61813 -12.71878 c
-124.1398 -12.71878 l
-125.24028 -12.71878 126.13235 -11.82669 126.13235 -10.72623 c
-126.13235 10.72623 l
-126.13235 11.82669 125.24028 12.71878 124.1398 12.71878 c
-h
-f
-124.1398 12.71878 m
-68.61813 12.71878 l
-67.51767 12.71878 66.62558 11.82669 66.62558 10.72623 c
-66.62558 -10.72623 l
-66.62558 -11.82669 67.51767 -12.71878 68.61813 -12.71878 c
-124.1398 -12.71878 l
-125.24028 -12.71878 126.13235 -11.82669 126.13235 -10.72623 c
-126.13235 10.72623 l
-126.13235 11.82669 125.24028 12.71878 124.1398 12.71878 c
-h
-S
-Q
-q
-[1 0 0 1 69.68 -7.422] cm
-[1 0 0 1 0 0] cm
-q
-/DeviceGray {} CS
-[0] SC
-/DeviceGray {} cs
-[0] sc
-[1 0 0 1 -102.063 -68.022] cm
-[1 0 0 1 0 0] Tm
-0 0 Td
-107.873 78.981 Td
-/F7_0 8.249 Tf
-(Decision)
-[5.955778
-0
-4.586444
-0
-4.1245
-0
-1.831278
-0
-4.1245
-0
-1.831278
-0
-4.586444
-0
-4.586444
-0] Tj
-/F8_0 8.9664 Tf
--256 TJm
-(D)
-[7.599024
-0] Tj
-102.063 68.022 Td
-/F9_0 8.9664 Tf
-(\030)
-[7.16774
-0] Tj
-/F8_0 8.9664 Tf
--285 TJm
-(\031)
-[5.274036
-0] Tj
-117.064 67.026 Td
-/F10_0 5.9776 Tf
-(0)
-[3.652911
-0] Tj
-121.215 68.022 Td
-/F11_0 8.9664 Tf
-(\()
-[3.58387
-0] Tj
-/F8_0 8.9664 Tf
-(d)
-[4.774608
-0] Tj
-/F9_0 8.9664 Tf
--286 TJm
-(j)
-[2.559907
-0] Tj
-/F8_0 8.9664 Tf
--285 TJm
-(x;)
-[5.223825
-0
-2.559907
-0] Tj
--171 TJm
-(u)
-[5.302729
-0] Tj
-/F11_0 8.9664 Tf
-(\))
-[3.58387
-0] Tj
-[1 0 0 1 102.063 68.022] cm
-Q
-[1 0 0 1 -69.68 7.422] cm
-Q
-Q
-q
-[2.98883 2.98883] 0 d
-/DeviceGray {} cs
-[1] sc
-q
-[2.98883 2.98883] 0 d
-/DeviceGray {} cs
-[1] sc
-223.0201 74.95686 m
-151.1581 74.95686 l
-150.05763 74.95686 149.16554 74.06477 149.16554 72.96431 c
-149.16554 51.76147 l
-149.16554 50.661 150.05763 49.76892 151.1581 49.76892 c
-223.0201 49.76892 l
-224.12057 49.76892 225.01265 50.661 225.01265 51.76147 c
-225.01265 72.96431 l
-225.01265 74.06477 224.12057 74.95686 223.0201 74.95686 c
-h
-f
-223.0201 74.95686 m
-151.1581 74.95686 l
-150.05763 74.95686 149.16554 74.06477 149.16554 72.96431 c
-149.16554 51.76147 l
-149.16554 50.661 150.05763 49.76892 151.1581 49.76892 c
-223.0201 49.76892 l
-224.12057 49.76892 225.01265 50.661 225.01265 51.76147 c
-225.01265 72.96431 l
-225.01265 74.06477 224.12057 74.95686 223.0201 74.95686 c
-h
-S
-Q
-q
-[1 0 0 1 152.219 55.065] cm
-[1 0 0 1 0 0] cm
-q
-/DeviceGray {} CS
-[0] SC
-/DeviceGray {} cs
-[0] sc
-[1 0 0 1 -184.602 -130.509] cm
-[1 0 0 1 0 0] Tm
-0 0 Td
-184.602 141.468 Td
-/F7_0 8.249 Tf
-(P)
-[5.502083
-0] Tj
-50 TJm
-(otential)
-[4.586444
-0
-2.293222
-0
-4.586444
-0
-4.586444
-0
-2.293222
-0
-1.831278
-0
-4.586444
-0
-1.831278
-0] Tj
--278 TJm
-(outcomes)
-[4.586444
-0
-4.586444
-0
-2.293222
-0
-4.1245
-0
-4.586444
-0
-6.871417
-0
-4.586444
-0
-4.1245
-0] Tj
-197.563 130.509 Td
-/F9_0 8.9664 Tf
-(f)
-[4.607833
-0] Tj
-/F8_0 8.9664 Tf
-(Y)
-[5.348458
-0] Tj
-/F11_0 8.9664 Tf
--228 TJm
-(\()
-[3.58387
-0] Tj
-/F8_0 8.9664 Tf
-(d)
-[4.774608
-0] Tj
-/F11_0 8.9664 Tf
-(\))
-[3.58387
-0] Tj
-/F9_0 8.9664 Tf
-(g)
-[4.607833
-0] Tj
-226.117 129.446 Td
-/F12_0 5.9776 Tf
-(d)
-[3.840608
-0] Tj
-/F13_0 5.9776 Tf
-(2D)
-[4.981134
-0
-5.745669
-0] Tj
-[1 0 0 1 184.602 130.509] cm
-Q
-[1 0 0 1 -152.219 -55.065] cm
-Q
-Q
-q
-/DeviceGray {} cs
-[1] sc
-q
-/DeviceGray {} cs
-[1] sc
-210.40735 11.61545 m
-163.77084 11.61545 l
-162.67038 11.61545 161.77829 10.72336 161.77829 9.6229 c
-161.77829 -9.6229 l
-161.77829 -10.72336 162.67038 -11.61545 163.77084 -11.61545 c
-210.40735 -11.61545 l
-211.50783 -11.61545 212.3999 -10.72336 212.3999 -9.6229 c
-212.3999 9.6229 l
-212.3999 10.72336 211.50783 11.61545 210.40735 11.61545 c
-h
-f
-210.40735 11.61545 m
-163.77084 11.61545 l
-162.67038 11.61545 161.77829 10.72336 161.77829 9.6229 c
-161.77829 -9.6229 l
-161.77829 -10.72336 162.67038 -11.61545 163.77084 -11.61545 c
-210.40735 -11.61545 l
-211.50783 -11.61545 212.3999 -10.72336 212.3999 -9.6229 c
-212.3999 9.6229 l
-212.3999 10.72336 211.50783 11.61545 210.40735 11.61545 c
-h
-S
-Q
-q
-[1 0 0 1 164.831 -8.465] cm
-[1 0 0 1 0 0] cm
-q
-/DeviceGray {} CS
-[0] SC
-/DeviceGray {} cs
-[0] sc
-[1 0 0 1 -197.214 -66.979] cm
-[1 0 0 1 0 0] Tm
-0 0 Td
-197.214 77.937 Td
-/F7_0 8.249 Tf
-(Obser)
-[6.417722
-0
-4.586444
-0
-4.1245
-0
-4.586444
-0
-2.746917
-0] Tj
--30 TJm
-(v)
-[4.1245
-0] Tj
-25 TJm
-(ation)
-[4.586444
-0
-2.293222
-0
-1.831278
-0
-4.586444
-0
-4.586444
-0] Tj
-199.219 66.979 Td
-/F7_0 8.249 Tf
-(indicator)
-[1.831278
-0
-4.586444
-0
-4.586444
-0
-1.831278
-0
-4.1245
-0
-4.586444
-0
-2.293222
-0
-4.586444
-0
-2.746917
-0] Tj
-/F8_0 8.9664 Tf
--256 TJm
-(R)
-[6.972273
-0] Tj
-[1 0 0 1 197.214 66.979] cm
-Q
-[1 0 0 1 -164.831 8.465] cm
-Q
-Q
-q
-/DeviceGray {} cs
-[1] sc
-q
-/DeviceGray {} cs
-[1] sc
-318.48972 12.59396 m
-259.78502 12.59396 l
-258.68456 12.59396 257.79247 11.70189 257.79247 10.60141 c
-257.79247 -10.60141 l
-257.79247 -11.70189 258.68456 -12.59396 259.78502 -12.59396 c
-318.48972 -12.59396 l
-319.59018 -12.59396 320.48227 -11.70189 320.48227 -10.60141 c
-320.48227 10.60141 l
-320.48227 11.70189 319.59018 12.59396 318.48972 12.59396 c
-h
-f
-318.48972 12.59396 m
-259.78502 12.59396 l
-258.68456 12.59396 257.79247 11.70189 257.79247 10.60141 c
-257.79247 -10.60141 l
-257.79247 -11.70189 258.68456 -12.59396 259.78502 -12.59396 c
-318.48972 -12.59396 l
-319.59018 -12.59396 320.48227 -11.70189 320.48227 -10.60141 c
-320.48227 10.60141 l
-320.48227 11.70189 319.59018 12.59396 318.48972 12.59396 c
-h
-S
-Q
-q
-[1 0 0 1 260.844 -7.297] cm
-[1 0 0 1 0 0] cm
-q
-/DeviceGray {} CS
-[0] SC
-/DeviceGray {} cs
-[0] sc
-[1 0 0 1 -293.227 -68.147] cm
-[1 0 0 1 0 0] Tm
-0 0 Td
-294.464 79.106 Td
-/F7_0 8.249 Tf
-(Recorded)
-[5.955778
-0
-4.586444
-0
-4.1245
-0
-4.586444
-0
-2.746917
-0
-4.586444
-0
-4.586444
-0
-4.586444
-0] Tj
--278 TJm
-(data)
-[4.586444
-0
-4.586444
-0
-2.293222
-0
-4.586444
-0] Tj
-293.227 68.147 Td
-/F11_0 8.9664 Tf
-(\()
-[3.58387
-0] Tj
-/F8_0 8.9664 Tf
-(X)
-[7.612474
-0] Tj
--21 TJm
-(;)
-[2.559907
-0] Tj
--171 TJm
-(D)
-[7.599024
-0] Tj
--29 TJm
-(;)
-[2.559907
-0] Tj
--171 TJm
-(R)
-[6.972273
-0] Tj
--7 TJm
-(;)
-[2.559907
-0] Tj
--172 TJm
-(R)
-[6.972273
-0] Tj
--7 TJm
-(Y)
-[5.348458
-0] Tj
-/F11_0 8.9664 Tf
--228 TJm
-(\))
-[3.58387
-0] Tj
-[1 0 0 1 293.227 68.147] cm
-Q
-[1 0 0 1 -260.844 7.297] cm
-Q
-Q
-q
-/DeviceGray {} cs
-[1] sc
-/DeviceGray {} cs
-[0.96] sc
-q
-/DeviceGray {} cs
-[1] sc
-/DeviceGray {} cs
-[0.96] sc
-254.14359 -47.79614 m
-120.03462 -47.79614 l
-118.93414 -47.79614 118.04207 -48.68822 118.04207 -49.7887 c
-118.04207 -69.26823 l
-118.04207 -70.3687 118.93414 -71.26079 120.03462 -71.26079 c
-254.14359 -71.26079 l
-255.24405 -71.26079 256.13614 -70.3687 256.13614 -69.26823 c
-256.13614 -49.7887 l
-256.13614 -48.68822 255.24405 -47.79614 254.14359 -47.79614 c
-h
-f
-254.14359 -47.79614 m
-120.03462 -47.79614 l
-118.93414 -47.79614 118.04207 -48.68822 118.04207 -49.7887 c
-118.04207 -69.26823 l
-118.04207 -70.3687 118.93414 -71.26079 120.03462 -71.26079 c
-254.14359 -71.26079 l
-255.24405 -71.26079 256.13614 -70.3687 256.13614 -69.26823 c
-256.13614 -49.7887 l
-256.13614 -48.68822 255.24405 -47.79614 254.14359 -47.79614 c
-h
-S
-Q
-q
-[1 0 0 1 121.095 -68.036] cm
-[1 0 0 1 0 0] cm
-q
-/DeviceGray {} CS
-[0] SC
-/DeviceGray {} cs
-[0] sc
-[1 0 0 1 -153.478 -7.408] cm
-[1 0 0 1 0 0] Tm
-0 0 Td
-174.608 18.367 Td
-/F7_0 8.249 Tf
-(Ne)
-[5.955778
-0
-4.586444
-0] Tj
-20 TJm
-(w)
-[5.955778
-0] Tj
--278 TJm
-(model)
-[6.871417
-0
-4.586444
-0
-4.586444
-0
-4.586444
-0
-1.831278
-0] Tj
-/F8_0 8.9664 Tf
--256 TJm
-(f)
-[4.47244
-0] Tj
-/F7_0 8.249 Tf
--396 TJm
-(or)
-[4.586444
-0
-2.746917
-0] Tj
--278 TJm
-(policy)
-[4.586444
-0
-4.586444
-0
-1.831278
-0
-1.831278
-0
-4.1245
-0
-4.1245
-0] Tj
-/F8_0 8.9664 Tf
--256 TJm
-(\031)
-[5.274036
-0] Tj
-153.478 7.408 Td
-/F7_0 8.249 Tf
-(tr)
-[2.293222
-0
-2.746917
-0] Tj
-10 TJm
-(ained)
-[4.586444
-0
-1.831278
-0
-4.586444
-0
-4.586444
-0
-4.586444
-0] Tj
--278 TJm
-(/)
-[2.293222
-0] Tj
--278 TJm
-(e)
-[4.586444
-0] Tj
-30 TJm
-(v)
-[4.1245
-0] Tj
-25 TJm
-(aluated)
-[4.586444
-0
-1.831278
-0
-4.586444
-0
-4.586444
-0
-2.293222
-0
-4.586444
-0
-4.586444
-0] Tj
--278 TJm
-(on)
-[4.586444
-0
-4.586444
-0] Tj
--278 TJm
-(recorded)
-[2.746917
-0
-4.586444
-0
-4.1245
-0
-4.586444
-0
-2.746917
-0
-4.586444
-0
-4.586444
-0
-4.586444
-0] Tj
--278 TJm
-(data)
-[4.586444
-0
-4.586444
-0
-2.293222
-0
-4.586444
-0] Tj
-[1 0 0 1 153.478 7.408] cm
-Q
-[1 0 0 1 -121.095 68.036] cm
-Q
-Q
-q
-0.79701 w
-22.87679 0 m
-60.58856 0 l
-S
-q
-[1 0 0 1 60.58856 0] cm
-q
-[] 0 d
 0 j
-4.19469 0 m
-3.67955 0.12816 1.41522 0.85442 0 1.64478 c
-0 -1.64478 l
-1.41522 -0.85442 3.67955 -0.12816 4.19469 0 c
+[] 0.0 d
+10 M q 1 0 0 -1 0 0 cm
+52.93 -67.391 m 11.668 -67.391 l 10.57 -67.391 9.684 -68.281 9.684 -69.379
+ c 9.684 -88.477 l 9.684 -89.574 10.57 -90.465 11.668 -90.465 c 52.93 -90.465
+ l 54.027 -90.465 54.914 -89.574 54.914 -88.477 c 54.914 -69.379 l 54.914
+ -68.281 54.027 -67.391 52.93 -67.391 c h
+52.93 -67.391 m S Q
+BT
+8.226861 0 0 -8.226861 12.743626 76.488163 Tm
+/f-0-0 1 Tf
+[(Co)15(v)25(ar)-15(iates)]TJ
+8.942335 0 0 -8.942335 28.153158 87.417751 Tm
+/f-1-0 1 Tf
+(X)Tj
+ET
+1 g
+58.434 5.242 m 6.164 5.242 l 5.066 5.242 4.176 6.133 4.176 7.23 c 4.176
+ 26.234 l 4.176 27.332 5.066 28.223 6.164 28.223 c 58.434 28.223 l 59.531
+ 28.223 60.422 27.332 60.422 26.234 c 60.422 7.23 l 60.422 6.133 59.531 
+5.242 58.434 5.242 c h
+58.434 5.242 m f
+0 g
+[ 2.980808 2.980808] 0 d
+q 1 0 0 -1 0 0 cm
+58.434 -5.242 m 6.164 -5.242 l 5.066 -5.242 4.176 -6.133 4.176 -7.23 c 
+4.176 -26.234 l 4.176 -27.332 5.066 -28.223 6.164 -28.223 c 58.434 -28.223
+ l 59.531 -28.223 60.422 -27.332 60.422 -26.234 c 60.422 -7.23 l 60.422 
+-6.133 59.531 -5.242 58.434 -5.242 c h
+58.434 -5.242 m S Q
+BT
+8.226861 0 0 -8.226861 10.810828 14.151916 Tm
+/f-0-0 1 Tf
+(Unrecorded)Tj
+-0.436174 -1.328403 Td
+[(inf)30(or)-25(mation)]TJ
+8.942335 0 0 -8.942335 50.160641 25.080506 Tm
+/f-1-0 1 Tf
+(U)Tj
+ET
+1 g
+156.105 66.242 m 100.734 66.242 l 99.637 66.242 98.746 67.133 98.746 68.23
+ c 98.746 89.625 l 98.746 90.723 99.637 91.613 100.734 91.613 c 156.105 
+91.613 l 157.203 91.613 158.094 90.723 158.094 89.625 c 158.094 68.23 l 
+158.094 67.133 157.203 66.242 156.105 66.242 c h
+156.105 66.242 m f
+0 g
+[] 0.0 d
+q 1 0 0 -1 0 0 cm
+156.105 -66.242 m 100.734 -66.242 l 99.637 -66.242 98.746 -67.133 98.746
+ -68.23 c 98.746 -89.625 l 98.746 -90.723 99.637 -91.613 100.734 -91.613
+ c 156.105 -91.613 l 157.203 -91.613 158.094 -90.723 158.094 -89.625 c 158.094
+ -68.23 l 158.094 -67.133 157.203 -66.242 156.105 -66.242 c h
+156.105 -66.242 m S Q
+BT
+8.226861 0 0 -8.226861 107.586396 75.400091 Tm
+/f-0-0 1 Tf
+(Decision)Tj
+8.942335 0 0 -8.942335 141.417418 75.400091 Tm
+/f-1-0 1 Tf
+(D)Tj
+/f-2-1 1 Tf
+-4.431217 -1.22223 Td
+<01>Tj
+/f-1-1 1 Tf
+[<>-285<01>]TJ
+5.961557 0 0 -5.961557 116.752728 87.323006 Tm
+/f-3-0 1 Tf
+(0)Tj
+8.942335 0 0 -8.942335 120.892587 86.329679 Tm
+/f-4-0 1 Tf
+(\()Tj
+/f-1-0 1 Tf
+(d)Tj
+/f-2-0 1 Tf
+[()-285(|)]TJ
+/f-1-0 1 Tf
+[()-286(x,)-171(u)]TJ
+/f-4-0 1 Tf
+(\))Tj
+ET
+1 g
+254.719 4.172 m 183.051 4.172 l 181.953 4.172 181.062 5.062 181.062 6.16
+ c 181.062 27.305 l 181.062 28.402 181.953 29.293 183.051 29.293 c 254.719
+ 29.293 l 255.816 29.293 256.707 28.402 256.707 27.305 c 256.707 6.16 l 
+256.707 5.062 255.816 4.172 254.719 4.172 c h
+254.719 4.172 m f
+0 g
+[ 2.980808 2.980808] 0 d
+q 1 0 0 -1 0 0 cm
+254.719 -4.172 m 183.051 -4.172 l 181.953 -4.172 181.063 -5.063 181.063
+ -6.16 c 181.063 -27.305 l 181.063 -28.402 181.953 -29.293 183.051 -29.293
+ c 254.719 -29.293 l 255.816 -29.293 256.707 -28.402 256.707 -27.305 c 256.707
+ -6.16 l 256.707 -5.063 255.816 -4.172 254.719 -4.172 c h
+254.719 -4.172 m S Q
+BT
+8.226861 0 0 -8.226861 184.109465 13.080798 Tm
+/f-0-0 1 Tf
+[(P)50(otential)-278(outcomes)]TJ
+8.942335 0 0 -8.942335 197.035679 24.010386 Tm
+/f-2-0 1 Tf
+({)Tj
+/f-1-0 1 Tf
+(Y)Tj
+/f-4-0 1 Tf
+[()-227(\()]TJ
+/f-1-0 1 Tf
+(d)Tj
+/f-4-0 1 Tf
+(\))Tj
+/f-2-0 1 Tf
+(})Tj
+5.961557 0 0 -5.961557 225.513044 25.070533 Tm
+/f-5-0 1 Tf
+(d)Tj
+/f-6-1 1 Tf
+<01>Tj
+/f-6-0 1 Tf
+(D)Tj
+ET
+1 g
+242.141 67.344 m 195.629 67.344 l 194.531 67.344 193.645 68.234 193.645
+ 69.332 c 193.645 88.523 l 193.645 89.621 194.531 90.512 195.629 90.512 
+c 242.141 90.512 l 243.238 90.512 244.129 89.621 244.129 88.523 c 244.129
+ 69.332 l 244.129 68.234 243.238 67.344 242.141 67.344 c h
+242.141 67.344 m f
+0 g
+[] 0.0 d
+q 1 0 0 -1 0 0 cm
+242.141 -67.344 m 195.629 -67.344 l 194.531 -67.344 193.645 -68.234 193.645
+ -69.332 c 193.645 -88.523 l 193.645 -89.621 194.531 -90.512 195.629 -90.512
+ c 242.141 -90.512 l 243.238 -90.512 244.129 -89.621 244.129 -88.523 c 244.129
+ -69.332 l 244.129 -68.234 243.238 -67.344 242.141 -67.344 c h
+242.141 -67.344 m S Q
+BT
+8.226861 0 0 -8.226861 196.687616 76.441289 Tm
+/f-0-0 1 Tf
+[(Obser)-30(v)25(ation)]TJ
+0.24306 -1.328403 Td
+(indicator)Tj
+8.942335 0 0 -8.942335 232.065779 87.369879 Tm
+/f-1-0 1 Tf
+(R)Tj
+ET
+1 g
+349.934 66.367 m 291.387 66.367 l 290.289 66.367 289.398 67.258 289.398
+ 68.355 c 289.398 89.5 l 289.398 90.598 290.289 91.488 291.387 91.488 c 
+349.934 91.488 l 351.031 91.488 351.922 90.598 351.922 89.5 c 351.922 68.355
+ l 351.922 67.258 351.031 66.367 349.934 66.367 c h
+349.934 66.367 m f
+0 g
+q 1 0 0 -1 0 0 cm
+349.934 -66.367 m 291.387 -66.367 l 290.289 -66.367 289.398 -67.258 289.398
+ -68.355 c 289.398 -89.5 l 289.398 -90.598 290.289 -91.488 291.387 -91.488
+ c 349.934 -91.488 l 351.031 -91.488 351.922 -90.598 351.922 -89.5 c 351.922
+ -68.355 l 351.922 -67.258 351.031 -66.367 349.934 -66.367 c h
+349.934 -66.367 m S Q
+BT
+8.226861 0 0 -8.226861 293.67661 75.275427 Tm
+/f-0-0 1 Tf
+[(Recorded)-278(data)]TJ
+8.942335 0 0 -8.942335 292.442929 86.205014 Tm
+/f-4-0 1 Tf
+(\()Tj
+/f-1-0 1 Tf
+[(X)-21(,)-171(D)-29(,)-171(R)-7(,)-172(R)-7(Y)]TJ
+/f-4-0 1 Tf
+[()-227(\))]TJ
+ET
+0.959991 g
+285.762 126.594 m 152.012 126.594 l 150.914 126.594 150.023 127.484 150.023
+ 128.582 c 150.023 148.012 l 150.023 149.109 150.914 149.996 152.012 149.996
+ c 285.762 149.996 l 286.859 149.996 287.746 149.109 287.746 148.012 c 287.746
+ 128.582 l 287.746 127.484 286.859 126.594 285.762 126.594 c h
+285.762 126.594 m f
+0 g
+q 1 0 0 -1 0 0 cm
+285.762 -126.594 m 152.012 -126.594 l 150.914 -126.594 150.023 -127.484
+ 150.023 -128.582 c 150.023 -148.012 l 150.023 -149.109 150.914 -149.996
+ 152.012 -149.996 c 285.762 -149.996 l 286.859 -149.996 287.746 -149.109
+ 287.746 -148.012 c 287.746 -128.582 l 287.746 -127.484 286.859 -126.594
+ 285.762 -126.594 c h
+285.762 -126.594 m S Q
+BT
+8.226861 0 0 -8.226861 174.142288 135.851411 Tm
+/f-0-0 1 Tf
+[(Ne)20(w)-278(model)]TJ
+8.942335 0 0 -8.942335 217.409519 135.851411 Tm
+/f-1-0 1 Tf
+(f)Tj
+8.226861 0 0 -8.226861 225.127793 135.851411 Tm
+/f-0-0 1 Tf
+[(or)-278(policy)]TJ
+8.942335 0 0 -8.942335 258.045633 135.851411 Tm
+/f-1-1 1 Tf
+<01>Tj
+8.226861 0 0 -8.226861 153.068998 146.780999 Tm
+/f-0-0 1 Tf
+[(tr)10(ained)-278(/)-278(e)30(v)25(aluated)-278(on)-278(recorded)-278(da\
+ta)]TJ
+ET
+0.794871 w
+q 1 0 0 -1 0 0 cm
+55.113 -78.926 m 92.727 -78.926 l S Q
+96.91 78.926 m 96.395 78.801 94.137 78.074 92.727 77.289 c 92.727 80.566
+ l 94.137 79.781 96.395 79.055 96.91 78.926 c h
+96.91 78.926 m f
+q 1 0 0 -1 0 0 cm
+96.91 -78.926 m 96.395 -78.801 94.137 -78.074 92.727 -77.289 c 92.727 -80.566
+ l 94.137 -79.781 96.395 -79.055 96.91 -78.926 c h
+96.91 -78.926 m S Q
+[ 2.980808 2.980808] 0 d
+q 1 0 0 -1 0 0 cm
+50.359 -28.422 m 103.641 -62.883 l S Q
+107.152 65.152 m 106.789 64.77 105.285 62.934 104.531 61.504 c 102.746 
+64.258 l 104.359 64.363 106.652 64.984 107.152 65.152 c h
+107.152 65.152 m f
+0.667397 w
+[] 0.0 d
+q 1 0.646821 0.646821 -1 0 0 cm
+105.257 2.93 m 104.826 3.034 102.929 3.643 101.745 4.307 c 101.743 1.551
+ l 102.928 2.213 104.828 2.821 105.257 2.93 c h
+105.257 2.93 m S Q
+0.794871 w
+[ 2.980808 2.980808] 0 d
+q 1 0 0 -1 0 0 cm
+60.621 -16.73 m 175.043 -16.73 l S Q
+179.227 16.73 m 178.715 16.605 176.453 15.879 175.043 15.09 c 175.043 18.371
+ l 176.453 17.586 178.715 16.859 179.227 16.73 c h
+179.227 16.73 m f
+[] 0.0 d
+q 1 0 0 -1 0 0 cm
+179.227 -16.73 m 178.715 -16.605 176.453 -15.879 175.043 -15.09 c 175.043
+ -18.371 l 176.453 -17.586 178.715 -16.859 179.227 -16.73 c h
+179.227 -16.73 m S Q
+q 1 0 0 -1 0 0 cm
+53.961 -67.191 m 99.723 -41.348 129.027 -30.996 175.121 -23.316 c S Q
+179.25 22.629 m 178.723 22.586 176.375 22.242 174.852 21.695 c 175.391 
+24.934 l 176.656 23.922 178.762 22.84 179.25 22.629 c h
+179.25 22.629 m f
+0.784029 w
+q 1 -0.166572 -0.166572 -1 0 0 cm
+170.743 -51.07 m 170.237 -50.943 168.008 -50.228 166.615 -49.449 c 166.614
+ -52.687 l 168.01 -51.908 170.234 -51.196 170.743 -51.07 c h
+170.743 -51.07 m S Q
+0.794871 w
+q 1 0 0 -1 0 0 cm
+158.293 -78.926 m 187.621 -78.926 l S Q
+191.805 78.926 m 191.293 78.801 189.035 78.074 187.621 77.289 c 187.621
+ 80.566 l 189.035 79.781 191.293 79.055 191.805 78.926 c h
+191.805 78.926 m f
+q 1 0 0 -1 0 0 cm
+191.805 -78.926 m 191.293 -78.801 189.035 -78.074 187.621 -77.289 c 187.621
+ -80.566 l 189.035 -79.781 191.293 -79.055 191.805 -78.926 c h
+191.805 -78.926 m S Q
+q 1 0 0 -1 0 0 cm
+244.328 -78.926 m 283.379 -78.926 l S Q
+287.562 78.926 m 287.047 78.801 284.789 78.074 283.379 77.289 c 283.379
+ 80.566 l 284.789 79.781 287.047 79.055 287.562 78.926 c h
+287.562 78.926 m f
+q 1 0 0 -1 0 0 cm
+287.563 -78.926 m 287.047 -78.801 284.789 -78.074 283.379 -77.289 c 283.379
+ -80.566 l 284.789 -79.781 287.047 -79.055 287.563 -78.926 c h
+287.563 -78.926 m S Q
+[ 2.980808 2.980808] 0 d
+q 1 0 0 -1 0 0 cm
+218.887 -29.492 m 218.887 -61.324 l S Q
+218.887 65.508 m 219.016 64.992 219.738 62.734 220.527 61.324 c 217.246
+ 61.324 l 218.035 62.734 218.758 64.992 218.887 65.508 c h
+218.887 65.508 m f
+[] 0.0 d
+q 0 1 1 0 0 0 cm
+65.508 218.887 m 64.992 219.016 62.734 219.738 61.324 220.527 c 61.324 
+217.246 l 62.734 218.035 64.992 218.758 65.508 218.887 c h
+65.508 218.887 m S Q
+BT
+6.398681 0 0 -6.398681 222.327616 50.124111 Tm
+/f-0-0 1 Tf
+[(A3,)-278(A5)]TJ
+ET
+q 1 0 0 -1 0 0 cm
+256.906 -16.73 m 320.66 -16.73 l 320.66 -60.348 l S Q
+320.66 64.531 m 320.789 64.016 321.512 61.758 322.301 60.348 c 319.02 60.348
+ l 319.809 61.758 320.531 64.016 320.66 64.531 c h
+320.66 64.531 m f
+q 0 1 1 0 0 0 cm
+64.531 320.66 m 64.016 320.789 61.758 321.512 60.348 322.301 c 60.348 319.02
+ l 61.758 319.809 64.016 320.531 64.531 320.66 c h
+64.531 320.66 m S Q
+q 1 0 0 -1 0 0 cm
+320.66 -91.688 m 320.66 -138.297 l 293.77 -138.297 l S Q
+289.586 138.297 m 290.098 138.426 292.355 139.148 293.77 139.938 c 293.77
+ 136.656 l 292.355 137.445 290.098 138.168 289.586 138.297 c h
+289.586 138.297 m f
+q -1 0 0 1 0 0 cm
+-289.586 138.297 m -290.098 138.426 -292.355 139.148 -293.77 139.938 c 
+-293.77 136.656 l -292.355 137.445 -290.098 138.168 -289.586 138.297 c h
+-289.586 138.297 m S Q
+[ 0.794871 1.987202] 0 d
+q 1 0 0 -1 0 0 cm
+149.824 -138.297 m 128.418 -138.297 l 128.418 -97.633 l S Q
+128.418 93.449 m 128.293 93.965 127.566 96.223 126.777 97.633 c 130.059
+ 97.633 l 129.27 96.223 128.547 93.965 128.418 93.449 c h
+128.418 93.449 m f
+[] 0.0 d
+q 0 -1 -1 0 0 0 cm
+-93.449 -128.418 m -93.965 -128.293 -96.223 -127.566 -97.633 -126.777 c
+ -97.633 -130.059 l -96.223 -129.27 -93.965 -128.547 -93.449 -128.418 c 
 h
-f
-4.19469 0 m
-3.67955 0.12816 1.41522 0.85442 0 1.64478 c
-0 -1.64478 l
-1.41522 -0.85442 3.67955 -0.12816 4.19469 0 c
-h
-S
-Q
-Q
-Q
-q
-0.79701 w
-[2.98883 2.98883] 0 d
-18.10976 50.64307 m
-71.53171 16.08846 l
-S
-q
-[0.83963 -0.54309 0.54309 0.83963 71.53171 16.08847] cm
-q
-[] 0 d
-0 j
-4.19469 0 m
-3.67955 0.12816 1.41522 0.85442 0 1.64478 c
-0 -1.64478 l
-1.41522 -0.85442 3.67955 -0.12816 4.19469 0 c
-h
-f
-4.19469 0 m
-3.67955 0.12816 1.41522 0.85442 0 1.64478 c
-0 -1.64478 l
-1.41522 -0.85442 3.67955 -0.12816 4.19469 0 c
-h
-S
-Q
-Q
-Q
-q
-0.79701 w
-[2.98883 2.98883] 0 d
-28.3983 62.36288 m
-143.12852 62.36288 l
-S
-q
-[1 0 0 1 143.12852 62.36288] cm
-q
-[] 0 d
-0 j
-4.19469 0 m
-3.67955 0.12816 1.41522 0.85442 0 1.64478 c
-0 -1.64478 l
-1.41522 -0.85442 3.67955 -0.12816 4.19469 0 c
-h
-f
-4.19469 0 m
-3.67955 0.12816 1.41522 0.85442 0 1.64478 c
-0 -1.64478 l
-1.41522 -0.85442 3.67955 -0.12816 4.19469 0 c
-h
-S
-Q
-Q
-Q
-q
-0.79701 w
-21.722 11.7673 m
-67.60472 37.68178 96.98744 48.06215 143.20816 55.76231 c
-S
-q
-[0.98636 0.1643 -0.1643 0.98636 143.20816 55.76231] cm
-q
-[] 0 d
-0 j
-4.19469 0 m
-3.67955 0.12816 1.41522 0.85442 0 1.64478 c
-0 -1.64478 l
-1.41522 -0.85442 3.67955 -0.12816 4.19469 0 c
-h
-f
-4.19469 0 m
-3.67955 0.12816 1.41522 0.85442 0 1.64478 c
-0 -1.64478 l
-1.41522 -0.85442 3.67955 -0.12816 4.19469 0 c
-h
-S
-Q
-Q
-Q
-q
-0.79701 w
-126.3316 0 m
-155.74127 0 l
-S
-q
-[1 0 0 1 155.74127 0] cm
-q
-[] 0 d
-0 j
-4.19469 0 m
-3.67955 0.12816 1.41522 0.85442 0 1.64478 c
-0 -1.64478 l
-1.41522 -0.85442 3.67955 -0.12816 4.19469 0 c
-h
-f
-4.19469 0 m
-3.67955 0.12816 1.41522 0.85442 0 1.64478 c
-0 -1.64478 l
-1.41522 -0.85442 3.67955 -0.12816 4.19469 0 c
-h
-S
-Q
-Q
-Q
-q
-0.79701 w
-212.59915 0 m
-251.75545 0 l
-S
-q
-[1 0 0 1 251.75545 0] cm
-q
-[] 0 d
-0 j
-4.19469 0 m
-3.67955 0.12816 1.41522 0.85442 0 1.64478 c
-0 -1.64478 l
-1.41522 -0.85442 3.67955 -0.12816 4.19469 0 c
-h
-f
-4.19469 0 m
-3.67955 0.12816 1.41522 0.85442 0 1.64478 c
-0 -1.64478 l
-1.41522 -0.85442 3.67955 -0.12816 4.19469 0 c
-h
-S
-Q
-Q
-Q
-q
-0.79701 w
-[2.98883 2.98883] 0 d
-187.0891 49.56966 m
-187.0891 17.65247 l
-S
-q
-[0 -1 1 0 187.0891 17.65247] cm
-q
-[] 0 d
-0 j
-4.19469 0 m
-3.67955 0.12816 1.41522 0.85442 0 1.64478 c
-0 -1.64478 l
-1.41522 -0.85442 3.67955 -0.12816 4.19469 0 c
-h
-f
-4.19469 0 m
-3.67955 0.12816 1.41522 0.85442 0 1.64478 c
-0 -1.64478 l
-1.41522 -0.85442 3.67955 -0.12816 4.19469 0 c
-h
-S
-Q
-Q
-q
-q
-[1 0 0 1 190.54 28.881] cm
-[1 0 0 1 0 0] cm
-q
-/DeviceGray {} CS
-[0] SC
-/DeviceGray {} cs
-[0] sc
-[1 0 0 1 -222.923 -104.325] cm
-[1 0 0 1 0 0] Tm
-0 0 Td
-222.923 104.325 Td
-/F7_0 6.4159 Tf
-(A3,)
-[4.279405
-0
-3.56724
-0
-1.78362
-0] Tj
--278 TJm
-(A5)
-[4.279405
-0
-3.56724
-0] Tj
-[1 0 0 1 222.923 104.325] cm
-Q
-[1 0 0 1 -190.54 -28.881] cm
-Q
-Q
-Q
-q
-0.79701 w
-225.2119 62.36288 m
-289.13736 62.36288 l
-289.13736 18.631 l
-S
-q
-[0 -1 1 0 289.13736 18.631] cm
-q
-[] 0 d
-0 j
-4.19469 0 m
-3.67955 0.12816 1.41522 0.85442 0 1.64478 c
-0 -1.64478 l
-1.41522 -0.85442 3.67955 -0.12816 4.19469 0 c
-h
-f
-4.19469 0 m
-3.67955 0.12816 1.41522 0.85442 0 1.64478 c
-0 -1.64478 l
-1.41522 -0.85442 3.67955 -0.12816 4.19469 0 c
-h
-S
-Q
-Q
-Q
-q
-0.79701 w
-289.13736 -12.79321 m
-289.13736 -59.52846 l
-262.17316 -59.52846 l
-S
-q
-[-1 0 0 -1 262.17316 -59.52846] cm
-q
-[] 0 d
-0 j
-4.19469 0 m
-3.67955 0.12816 1.41522 0.85442 0 1.64478 c
-0 -1.64478 l
-1.41522 -0.85442 3.67955 -0.12816 4.19469 0 c
-h
-f
-4.19469 0 m
-3.67955 0.12816 1.41522 0.85442 0 1.64478 c
-0 -1.64478 l
-1.41522 -0.85442 3.67955 -0.12816 4.19469 0 c
-h
-S
-Q
-Q
-Q
-q
-0.79701 w
-[0.79701 1.99255] 0 d
-117.8428 -59.52846 m
-96.37897 -59.52846 l
-96.37897 -18.7558 l
-S
-q
-[0 1 -1 0 96.37897 -18.7558] cm
-q
-[] 0 d
-0 j
-4.19469 0 m
-3.67955 0.12816 1.41522 0.85442 0 1.64478 c
-0 -1.64478 l
-1.41522 -0.85442 3.67955 -0.12816 4.19469 0 c
-h
-f
-4.19469 0 m
-3.67955 0.12816 1.41522 0.85442 0 1.64478 c
-0 -1.64478 l
-1.41522 -0.85442 3.67955 -0.12816 4.19469 0 c
-h
-S
-Q
-Q
-Q
-q
-q
-[1 0 0 1 2.931 -56.397] cm
-[1 0 0 1 0 0] cm
-q
-/DeviceGray {} CS
-[0] SC
-/DeviceGray {} cs
-[0] sc
-[1 0 0 1 -35.314 -19.047] cm
-[1 0 0 1 0 0] Tm
-0 0 Td
-35.314 28.511 Td
-/F7_0 7.3325 Tf
-(deplo)
-[4.07687
-0
-4.07687
-0
-4.07687
-0
-1.627815
-0
-4.07687
-0] Tj
-30 TJm
-(yment:)
-[3.66625
-0
-6.107973
-0
-4.07687
-0
-4.07687
-0
-2.038435
-0
-2.038435
-0] Tj
-/F14_0 7.9701 Tf
--316 TJm
-(\031)
-[4.862558
-0] Tj
-/F7_0 7.3325 Tf
--318 TJm
-(be)
-[4.07687
-0
-4.07687
-0] Tj
-1 TJm
-(comes)
-[3.66625
-0
-4.07687
-0
-6.107973
-0
-4.07687
-0
-3.66625
-0] Tj
-56.442 19.047 Td
-/F7_0 7.3325 Tf
-(the)
-[2.038435
-0
-4.07687
-0
-4.07687
-0] Tj
--278 TJm
-(ne)
-[4.07687
-0
-4.07687
-0] Tj
-30 TJm
-(xt)
-[3.66625
-0
-2.038435
-0] Tj
-/F14_0 7.9701 Tf
--256 TJm
-(\031)
-[4.862558
-0] Tj
-89.212 17.94 Td
-/F10_0 5.9776 Tf
-(0)
-[3.652911
-0] Tj
-[1 0 0 1 35.314 19.047] cm
-Q
-[1 0 0 1 -2.931 56.397] cm
-Q
-Q
-Q
-Q
-/DeviceGray {} cs
-[0] sc
-/DeviceGray {} CS
-[0] SC
-/DeviceGray {} cs
-[0] sc
-/DeviceGray {} CS
-[0] SC
-/DeviceGray {} cs
-[0] sc
-/DeviceGray {} CS
-[0] SC
-/DeviceGray {} cs
-[0] sc
-/DeviceGray {} CS
-[0] SC
-Q
+-93.449 -128.418 m S Q
+BT
+7.312821 0 0 -7.312821 35.222135 125.734636 Tm
+/f-0-0 1 Tf
+[(deplo)30(yment:)]TJ
+7.948709 0 0 -7.948709 77.347476 125.734636 Tm
+/f-7-1 1 Tf
+<01>Tj
+7.312821 0 0 -7.312821 84.52246 125.734636 Tm
+/f-0-0 1 Tf
+[(becomes)]TJ
+-3.860211 -1.290692 Td
+[(the)-278(ne)30(xt)]TJ
+7.948709 0 0 -7.948709 84.12793 135.173236 Tm
+/f-7-1 1 Tf
+<01>Tj
+5.961557 0 0 -5.961557 88.975479 136.277265 Tm
+/f-3-0 1 Tf
+(0)Tj
+ET
+Q Q
 showpage
-%%PageTrailer
-pdfEndPage
 %%Trailer
 end
-%%DocumentSuppliedResources:
-%%+ font IFREKV+NimbusSanL-Regu
-%%+ font GPXKTG+LMMathItalic9-Regular
-%%+ font ASFATA+LMMathSymbols9-Regular
-%%+ font KQGTVW+LMRoman6-Regular
-%%+ font YDJBUF+LMRoman9-Regular
-%%+ font OQSIJR+LMMathItalic6-Regular
-%%+ font JXTKMW+LMMathSymbols6-Regular
-%%+ font GIUTLX+LMMathItalic8-Regular
 %%EOF

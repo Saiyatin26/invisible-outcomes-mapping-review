@@ -1,0 +1,14 @@
+{
+ "excluded on title": 414,
+ "excluded on abstract": 705,
+ "excluded on abstractE1": 586,
+ "ineligible by classifier": 1454,
+ "included": 442,
+ "excluded on abstractE4": 32,
+ "excluded on abstractE5": 53,
+ "excluded on abstractE3b": 20,
+ "included (audit sample)": 1,
+ "excluded on abstractDUP": 11,
+ "excluded on abstractE3a": 3,
+ "reinstated from v10.1 exclusions": 5
+}
