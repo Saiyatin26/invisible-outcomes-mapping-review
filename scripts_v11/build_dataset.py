@@ -14,7 +14,10 @@ REINSTATE={2475:'A3',2084:'A3',951:'A3',2099:'A3',2117:'A3'}   # v10.1 title-sta
 VERSIONS={4483:4490,4406:4397,5172:981,5618:2635,5666:3340,5750:2286,5757:1361,5825:4051,5886:5885,5963:4204,5974:2669}   # other version of a study already counted (same authors, same abstract or method)
 REMOVE={**{k:'DUP' for k in VERSIONS},4674:'E1',4511:'E1',4902:'E3b',5495:'E3b',5738:'E3b',5739:'E3b',5743:'E3b',5747:'E3b',5758:'E3b',5764:'E3b',5775:'E3b',5776:'E3b',5972:'E3b',6004:'E3b',5755:'E3b',5989:'E3a',3918:'E3b',4505:'E3b',4765:'E3b',4797:'E3b',4812:'E3b',4832:'E3b',4840:'E3b',4860:'E3a',5781:'E3a',4882:'E4',3735:'E1',3738:'E1',3739:'E1',3742:'E1',3894:'E5',4037:'E5'}      # second look: no decision-dependent missingness / sequential RL
 ADD={3430:'A3',3554:'A3',4222:'A5'}                                      # already accepted through the citation route in v10.1
-D={**TITLE,**ABS,**ADD}; D={i:m for i,m in D.items() if i not in REMOVE}; D.update(REINSTATE)
+# Second look, 19 Dec 2026: all title- and abstract-stage exclusions (and classifier exclusions) whose abstract names a selective-observation
+# term were read again against the written rules (scripts/scan_excluded.py). AI-assisted, not human-checked. These 22 had been excluded in error.
+SECOND={3232:'A1',3009:'A1',3841:'A2',3851:'A2',4171:'A2',3642:'A2',5687:'A2',3941:'A2',3919:'A2',3654:'A2',5642:'A2',5646:'A2',3951:'A2',3963:'A2',3862:'A2',3493:'A3',5711:'A3',5830:'A3',3462:'A3',3662:'A3',5854:'A4',5477:'A4'}
+D={**TITLE,**ABS,**ADD,**SECOND}; D={i:m for i,m in D.items() if i not in REMOVE}; D.update(REINSTATE)
 FULL={'A1':'A1 one-sided censoring','A2':'A2 partial (bandit) feedback','A3':'A3 exposure/self-selection MNAR','A4':'A4 treatment-masked outcomes','A5':'A5 dynamic feedback loops'}
 ex={int(r['sid']):r for r in csv.DictReader(open('../review_data/extraction_v8.csv',encoding='utf-8'))}
 rows=[]; used=set()
@@ -47,6 +50,7 @@ for i,r in read.items():
         st='excluded on abstract'; re_=REMOVE.get(i) or ('E4' if not w['abstract'] else 'E5' if seq.search(txt(i)) and re.search('off-policy|offline|policy eval',txt(i),re.I) else 'E1')
     else: st,re_='excluded on title',''
     if i in aud and i in D and not r['read']: st='included (audit sample)'
+    if i in SECOND: st='included (second look)'
     flow[st]+=1; flow[st+re_]+=re_!=''; S.append([i,w['title'],w['year'],'; '.join(w['dbs']),r['score'],st,re_])
 csv.writer(open('../data/screening_v11.csv','w',newline='',encoding='utf-8')).writerows([['work','title','year','databases','classifier_score','decision','reason']]+S)
 json.dump(agree,open('../data/coder_agreement.json','w'),indent=1); flow['reinstated from v10.1 exclusions']=len(REINSTATE); json.dump(flow,open('../data/flow_v11.json','w'),indent=1)

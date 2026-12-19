@@ -1,0 +1,2637 @@
+[
+ {
+  "key": "agarwal2017effective",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Effective Evaluation Using Logged Bandit Feedback from Multiple Loggers",
+  "year_ok": true,
+  "years": [
+   2017
+  ]
+ },
+ {
+  "key": "agarwal2019addressing",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Addressing Trust Bias for Unbiased Learning-to-Rank",
+  "year_ok": true,
+  "years": [
+   2019
+  ]
+ },
+ {
+  "key": "agarwal2019estimating",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Estimating Position Bias without Intrusive Interventions",
+  "year_ok": true,
+  "years": [
+   2019
+  ]
+ },
+ {
+  "key": "ai2018unbiased",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Unbiased Learning to Rank with Unbiased Propensity Estimation",
+  "year_ok": true,
+  "years": [
+   2018
+  ]
+ },
+ {
+  "key": "ai2018unbiasedb",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Unbiased Learning to Rank",
+  "year_ok": true,
+  "years": [
+   2018
+  ]
+ },
+ {
+  "key": "aminian2022semi",
+  "preprint": true,
+  "sim": 1.0,
+  "cr_title": "Semi-supervised Batch Learning From Logged Data",
+  "year_ok": true,
+  "years": [
+   2022
+  ],
+  "published": [],
+  "search_error": null
+ },
+ {
+  "key": "amrani2026reject",
+  "preprint": true,
+  "sim": 1.0,
+  "cr_title": "Reject Inference in P2P Lending Credit Scoring: A Semi-Supervised Logistic–CEM Approach",
+  "year_ok": true,
+  "years": [
+   2026
+  ],
+  "published": [],
+  "search_error": null
+ },
+ {
+  "key": "anderson2013modified",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Modified logistic regression using the EM algorithm for reject inference",
+  "year_ok": true,
+  "years": [
+   2013
+  ]
+ },
+ {
+  "key": "anderson2026mapping",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Mapping the research landscape on reject inference: a systematic literature review and topic modeling approach",
+  "year_ok": true,
+  "years": [
+   2026
+  ]
+ },
+ {
+  "key": "anderson2022monte",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "A Monte Carlo simulation framework for reject inference",
+  "year_ok": true,
+  "years": [
+   2022,
+   2023
+  ]
+ },
+ {
+  "key": "arnold2018racial",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Racial Bias in Bail Decisions*",
+  "year_ok": true,
+  "years": [
+   2018
+  ]
+ },
+ {
+  "key": "arnold2022measuring",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Measuring Racial Discrimination in Bail Decisions",
+  "year_ok": true,
+  "years": [
+   2022
+  ]
+ },
+ {
+  "key": "bai2024intope",
+  "preprint": true,
+  "sim": 1.0,
+  "cr_title": "IntOPE: Off-Policy Evaluation in the Presence of Interference",
+  "year_ok": true,
+  "years": [
+   2024
+  ],
+  "published": [],
+  "search_error": null
+ },
+ {
+  "key": "banasik2007reject",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Reject inference, augmentation, and sample selection",
+  "year_ok": true,
+  "years": [
+   2007
+  ]
+ },
+ {
+  "key": "banasik2003sample",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Sample selection bias in credit scoring models",
+  "year_ok": true,
+  "years": [
+   2003,
+   2017
+  ]
+ },
+ {
+  "key": "barakova2013sample",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Sample selection bias in acquisition credit scoring models: an evaluation of the supplemental-data approach",
+  "year_ok": true,
+  "years": [
+   2013
+  ]
+ },
+ {
+  "key": "bareinboim2014recovering",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Recovering from Selection Bias in Causal and Statistical Inference",
+  "year_ok": true,
+  "years": [
+   2014
+  ]
+ },
+ {
+  "key": "bechavod2019equal",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Equal Opportunity in Online Classification with Partial Feedback",
+  "year_ok": true,
+  "years": [
+   2019
+  ]
+ },
+ {
+  "key": "begg1983assessment",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Assessment of Diagnostic Tests When Disease Verification is Subject to Selection Bias",
+  "year_ok": true,
+  "years": [
+   1983
+  ]
+ },
+ {
+  "key": "benmichael2025ai",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Does AI help humans make better decisions? A statistical evaluation framework for experimental and observational studies",
+  "year_ok": true,
+  "years": [
+   2025
+  ]
+ },
+ {
+  "key": "felicioni2024automated",
+  "preprint": true,
+  "sim": 1.0,
+  "cr_title": "Automated Off-Policy Estimator Selection via Supervised Learning",
+  "year_ok": true,
+  "years": [
+   2024
+  ],
+  "published": [],
+  "search_error": null
+ },
+ {
+  "key": "beygelzimer2009offset",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "The offset tree for learning with partial labels",
+  "year_ok": true,
+  "years": [
+   2009
+  ]
+ },
+ {
+  "key": "bottou2013counterfactual",
+  "preprint": false,
+  "sim": 0.7,
+  "cr_title": "Counterfactual Reasoning and Learning Systems",
+  "year_ok": false,
+  "years": [
+   2012
+  ]
+ },
+ {
+  "key": "boyer2025estimating",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Estimating and Evaluating Counterfactual Prediction Models",
+  "year_ok": true,
+  "years": [
+   2025
+  ]
+ },
+ {
+  "key": "boyes1989econometric",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "An econometric analysis of the bank credit scoring problem",
+  "year_ok": true,
+  "years": [
+   1989
+  ]
+ },
+ {
+  "key": "buchholz2022off",
+  "preprint": true,
+  "sim": 1.0,
+  "cr_title": "Off-policy evaluation for learning-to-rank via interpolating the item-position model and the position-based model",
+  "year_ok": true,
+  "years": [
+   2022
+  ],
+  "published": [],
+  "search_error": null
+ },
+ {
+  "key": "bucker2013reject",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Reject inference in consumer credit scoring with nonignorable missing data",
+  "year_ok": true,
+  "years": [
+   2013
+  ]
+ },
+ {
+  "key": "calabrese2024sample",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Sample selection bias in non-traditional lending: A copula-based approach for imbalanced data",
+  "year_ok": true,
+  "years": [
+   2024
+  ]
+ },
+ {
+  "key": "carraro2021sampling",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "A sampling approach to Debiasing the offline evaluation of recommender systems",
+  "year_ok": true,
+  "years": [
+   2021,
+   2022
+  ]
+ },
+ {
+  "key": "chaney2018algorithmic",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "How algorithmic confounding in recommendation systems increases homogeneity and decreases utility",
+  "year_ok": true,
+  "years": [
+   2018
+  ]
+ },
+ {
+  "key": "chapelle2014modeling",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Modeling delayed feedback in display advertising",
+  "year_ok": true,
+  "years": [
+   2014
+  ]
+ },
+ {
+  "key": "chapman2022data",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "A Data-driven analysis of the interplay between Criminological theory and predictive policing algorithms",
+  "year_ok": true,
+  "years": [
+   2022
+  ]
+ },
+ {
+  "key": "chen2021autodebias",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "AutoDebias: Learning to Debias for Recommendation",
+  "year_ok": true,
+  "years": [
+   2021
+  ]
+ },
+ {
+  "key": "chen2021bias",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Bias Issues and Solutions in Recommender System",
+  "year_ok": true,
+  "years": [
+   2021
+  ]
+ },
+ {
+  "key": "chen2023bias",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Bias and Debias in Recommender System: A Survey and Future Directions",
+  "year_ok": true,
+  "years": [
+   2023
+  ]
+ },
+ {
+  "key": "chen2024novel",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "A Novel Shadow Variable Catcher for Addressing Selection Bias in Recommendation Systems",
+  "year_ok": true,
+  "years": [
+   2024
+  ]
+ },
+ {
+  "key": "chen2025learning",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Learning with Selectively Labeled Data from Multiple Decision-makers",
+  "year_ok": false,
+  "years": [
+   2023
+  ]
+ },
+ {
+  "key": "cheng2022heterogeneity",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Heterogeneity in Algorithm-Assisted Decision-Making: A Case Study in Child Abuse Hotline Screening",
+  "year_ok": true,
+  "years": [
+   2022
+  ]
+ },
+ {
+  "key": "cheongsee2016prediction",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Prediction models in obstetrics: understanding the treatment paradox and potential solutions to the threat it poses",
+  "year_ok": true,
+  "years": [
+   2016
+  ]
+ },
+ {
+  "key": "chien2023algorithmic",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Algorithmic Censoring in Dynamic Learning Systems",
+  "year_ok": true,
+  "years": [
+   2023
+  ]
+ },
+ {
+  "key": "choi2026amortized",
+  "preprint": true,
+  "sim": 1.0,
+  "cr_title": "Amortized Off-Policy Evaluation for LLMs",
+  "year_ok": true,
+  "years": [
+   2026
+  ],
+  "published": [],
+  "search_error": null
+ },
+ {
+  "key": "cief2024pessimistic",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Pessimistic Off-Policy Optimization for Learning to Rank",
+  "year_ok": true,
+  "years": [
+   2024
+  ]
+ },
+ {
+  "key": "coston2020runtime",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Counterfactual Predictions under Runtime Confounding",
+  "year_ok": true,
+  "years": [
+   2020
+  ]
+ },
+ {
+  "key": "coston2020counterfactual",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Counterfactual risk assessments, evaluation, and fairness",
+  "year_ok": true,
+  "years": [
+   2020
+  ]
+ },
+ {
+  "key": "coston2021characterizing",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Characterizing Fairness Over the Set of Good Models Under Selective Labels",
+  "year_ok": true,
+  "years": [
+   2021
+  ]
+ },
+ {
+  "key": "crook2004reject",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Does reject inference really improve the performance of application scoring models?",
+  "year_ok": true,
+  "years": [
+   2004
+  ]
+ },
+ {
+  "key": "dai2022generalized",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "A Generalized Doubly Robust Learning Framework for Debiasing Post-Click Conversion Rate Prediction",
+  "year_ok": true,
+  "years": [
+   2022
+  ]
+ },
+ {
+  "key": "devericourt2026your",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Is Your Machine Better Than You? You May Never Know",
+  "year_ok": true,
+  "years": [
+   2026
+  ]
+ },
+ {
+  "key": "dearteaga2025leveraging",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Leveraging Expert Consistency to Improve Algorithmic Decision Support",
+  "year_ok": true,
+  "years": [
+   2025
+  ]
+ },
+ {
+  "key": "dearteaga2018learning",
+  "preprint": true,
+  "sim": 1.0,
+  "cr_title": "Learning under selective labels in the presence of expert consistency",
+  "year_ok": true,
+  "years": [
+   2018
+  ],
+  "published": [],
+  "search_error": null
+ },
+ {
+  "key": "dickerman2020counterfactual",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Counterfactual prediction is not only for causal inference",
+  "year_ok": true,
+  "years": [
+   2020
+  ]
+ },
+ {
+  "key": "dickerman2022predicting",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Predicting counterfactual risks under hypothetical treatment strategies: an application to HIV",
+  "year_ok": true,
+  "years": [
+   2022
+  ]
+ },
+ {
+  "key": "ding2022addressing",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Addressing Unmeasured Confounder for Recommendation with Sensitivity Analysis",
+  "year_ok": true,
+  "years": [
+   2022
+  ]
+ },
+ {
+  "key": "dobbie2018effects",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "The Effects of Pre-Trial Detention on Conviction, Future Crime, and Employment: Evidence from Randomly Assigned Judges",
+  "year_ok": true,
+  "years": [
+   2018
+  ]
+ },
+ {
+  "key": "douglas2026logging",
+  "preprint": true,
+  "sim": 1.0,
+  "cr_title": "Logging Policy Design for Off-Policy Evaluation",
+  "year_ok": true,
+  "years": [
+   2026
+  ],
+  "published": [],
+  "search_error": null
+ },
+ {
+  "key": "dudik2014doubly",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Doubly Robust Policy Evaluation and Optimization",
+  "year_ok": true,
+  "years": [
+   2014
+  ]
+ },
+ {
+  "key": "ehrhardt2021reject",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Reject inference methods in credit scoring",
+  "year_ok": true,
+  "years": [
+   2021
+  ]
+ },
+ {
+  "key": "elkan2008learning",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Learning classifiers from only positive and unlabeled data",
+  "year_ok": true,
+  "years": [
+   2008
+  ]
+ },
+ {
+  "key": "ensign2018runaway",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Runaway Feedback Loops in Predictive Policing",
+  "year_ok": false,
+  "years": [
+   2017
+  ]
+ },
+ {
+  "key": "faury2020distributionally",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Distributionally Robust Counterfactual Risk Minimization",
+  "year_ok": true,
+  "years": [
+   2020
+  ]
+ },
+ {
+  "key": "feelders1999credit",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Credit scoring and reject inference with mixture models",
+  "year_ok": true,
+  "years": [
+   1999
+  ]
+ },
+ {
+  "key": "felicioni2022off",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Off-Policy Evaluation with Deficient Support Using Side Information",
+  "year_ok": true,
+  "years": [
+   2022
+  ]
+ },
+ {
+  "key": "fybish2026predictions",
+  "preprint": true,
+  "sim": 1.0,
+  "cr_title": "When Predictions Shape Reality: A Socio-Technical Synthesis of Performative Predictions in Machine Learning",
+  "year_ok": true,
+  "years": [
+   2026
+  ],
+  "published": [],
+  "search_error": null
+ },
+ {
+  "key": "gao2022kuairand",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "KuaiRand: An Unbiased Sequential Recommendation Dataset with Randomly Exposed Videos",
+  "year_ok": true,
+  "years": [
+   2022
+  ]
+ },
+ {
+  "key": "gao2022kuairec",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "KuaiRec",
+  "year_ok": true,
+  "years": [
+   2022
+  ]
+ },
+ {
+  "key": "gao2024causal",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Causal Inference in Recommender Systems: A Survey and Future Directions",
+  "year_ok": true,
+  "years": [
+   2024
+  ]
+ },
+ {
+  "key": "ge2026review",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "A Review of Causal Decision Making",
+  "year_ok": true,
+  "years": [
+   2026
+  ]
+ },
+ {
+  "key": "gohar2025long",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Long-Term Fairness Inquiries and Pursuits in Machine Learning: A Survey of Notions, Methods, and Challenges",
+  "year_ok": false,
+  "years": [
+   2024
+  ]
+ },
+ {
+  "key": "guerdan2023counterfactual",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Counterfactual Prediction Under Outcome Measurement Error",
+  "year_ok": true,
+  "years": [
+   2023
+  ]
+ },
+ {
+  "key": "guerdan2023ground",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Ground(less) Truth: A Causal Framework for Proxy Labels in Human-Algorithm Decision-Making",
+  "year_ok": true,
+  "years": [
+   2023
+  ]
+ },
+ {
+  "key": "guo2021enhanced",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Enhanced Doubly Robust Learning for Debiasing Post-Click Conversion Rate Estimation",
+  "year_ok": true,
+  "years": [
+   2021
+  ]
+ },
+ {
+  "key": "guo2024automated",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Automated Paper Screening for Clinical Reviews Using Large Language Models: Data Analysis Study",
+  "year_ok": true,
+  "years": [
+   2024
+  ]
+ },
+ {
+  "key": "gupta2024unbiased",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Unbiased Learning to Rank: On Recent Advances and Practical Applications",
+  "year_ok": true,
+  "years": [
+   2024
+  ]
+ },
+ {
+  "key": "hager2024unbiased",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Unbiased Learning to Rank Meets Reality: Lessons from Baidu's Large-Scale Search Dataset",
+  "year_ok": true,
+  "years": [
+   2024
+  ]
+ },
+ {
+  "key": "hager2025unidentified",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Unidentified and Confounded? Understanding Two-Tower Models for Unbiased Learning to Rank",
+  "year_ok": true,
+  "years": [
+   2025
+  ]
+ },
+ {
+  "key": "hand2014selection",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Selection bias in credit scorecard evaluation",
+  "year_ok": true,
+  "years": [
+   2014,
+   2017
+  ]
+ },
+ {
+  "key": "hand1993reject",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Can reject inference ever work?",
+  "year_ok": true,
+  "years": [
+   1993
+  ]
+ },
+ {
+  "key": "hardt2025performative",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Performative Prediction: Past and Future",
+  "year_ok": true,
+  "years": [
+   2025
+  ]
+ },
+ {
+  "key": "heckman1979sample",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Sample Selection Bias as a Specification Error",
+  "year_ok": true,
+  "years": [
+   1979
+  ]
+ },
+ {
+  "key": "helmbold2000apple",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Apple tasting",
+  "year_ok": true,
+  "years": [
+   2000
+  ]
+ },
+ {
+  "key": "hernan2016using",
+  "preprint": false,
+  "sim": 0.96,
+  "cr_title": "Using Big Data to Emulate a Target Trial When a Randomized Trial Is Not Available: Table 1.",
+  "year_ok": true,
+  "years": [
+   2016
+  ]
+ },
+ {
+  "key": "horvitz1952generalization",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "A Generalization of Sampling Without Replacement from a Finite Universe",
+  "year_ok": true,
+  "years": [
+   1952,
+   2012
+  ]
+ },
+ {
+  "key": "hu2023inclusive",
+  "preprint": true,
+  "sim": 1.0,
+  "cr_title": "Inclusive FinTech Lending via Contrastive Learning and Domain Adaptation",
+  "year_ok": true,
+  "years": [
+   2023
+  ],
+  "published": [],
+  "search_error": null
+ },
+ {
+  "key": "hu2025uncertainty",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Uncertainty Calibration for Counterfactual Propensity Estimation in Recommendation",
+  "year_ok": true,
+  "years": [
+   2025
+  ]
+ },
+ {
+  "key": "huang2026causal",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Causal Recommendation under Confounder Observability: A Short Survey",
+  "year_ok": true,
+  "years": [
+   2026
+  ]
+ },
+ {
+  "key": "ionides2008truncated",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Truncated Importance Sampling",
+  "year_ok": true,
+  "years": [
+   2008
+  ]
+ },
+ {
+  "key": "jadidinejad2021simpsons",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "The Simpson’s Paradox in the Offline Evaluation of Recommendation Systems",
+  "year_ok": true,
+  "years": [
+   2021,
+   2022
+  ]
+ },
+ {
+  "key": "jeong2026label",
+  "preprint": true,
+  "sim": 1.0,
+  "cr_title": "The Label Is Not the Disease: Recognition Delay in Diagnosis Codes and Its Cost to EHR Case Finding",
+  "year_ok": true,
+  "years": [
+   2026
+  ],
+  "published": [],
+  "search_error": null
+ },
+ {
+  "key": "jeunen2023pessimistic",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Pessimistic Decision-Making for Recommender Systems",
+  "year_ok": true,
+  "years": [
+   2023
+  ]
+ },
+ {
+  "key": "jeunen2023offline",
+  "preprint": true,
+  "sim": 1.0,
+  "cr_title": "Offline Recommender System Evaluation under Unobserved Confounding",
+  "year_ok": true,
+  "years": [
+   2023
+  ],
+  "published": [],
+  "search_error": null
+ },
+ {
+  "key": "jeunen2019overview",
+  "preprint": true,
+  "sim": 1.0,
+  "cr_title": "Learning from Bandit Feedback: An Overview of the State-of-the-art",
+  "year_ok": true,
+  "years": [
+   2019
+  ],
+  "published": [],
+  "search_error": null
+ },
+ {
+  "key": "jiang2019degenerate",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Degenerate Feedback Loops in Recommender Systems",
+  "year_ok": true,
+  "years": [
+   2019
+  ]
+ },
+ {
+  "key": "jiao2026causal",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Causal Inference for Recommender Systems: Methods, Challenges, and Applications",
+  "year_ok": true,
+  "years": [
+   2026
+  ]
+ },
+ {
+  "key": "joachims2016counterfactual",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Counterfactual Evaluation and Learning for Search, Recommendation and Ad Placement",
+  "year_ok": true,
+  "years": [
+   2016
+  ]
+ },
+ {
+  "key": "joachims2017unbiased",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Unbiased Learning-to-Rank with Biased Feedback",
+  "year_ok": true,
+  "years": [
+   2017
+  ]
+ },
+ {
+  "key": "joanes1993reject",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Reject inference applied to logistic regression for credit scoring",
+  "year_ok": true,
+  "years": [
+   1993
+  ]
+ },
+ {
+  "key": "kallus2018confounding",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Confounding-Robust Policy Improvement",
+  "year_ok": true,
+  "years": [
+   2018
+  ]
+ },
+ {
+  "key": "kallus2018residual",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Residual Unfairness in Fair Machine Learning from Prejudiced Data",
+  "year_ok": true,
+  "years": [
+   2018
+  ]
+ },
+ {
+  "key": "kang2021graph",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "A graph-based semi-supervised reject inference framework considering imbalanced data distribution for consumer credit scoring",
+  "year_ok": true,
+  "years": [
+   2021
+  ]
+ },
+ {
+  "key": "karlan2011microcredit",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Microcredit in Theory and Practice: Using Randomized Credit Scoring for Impact Evaluation",
+  "year_ok": true,
+  "years": [
+   2011
+  ]
+ },
+ {
+  "key": "karlan2016data",
+  "preprint": false,
+  "sim": 0.96,
+  "cr_title": "Microcredit in Theory and Practice: Using Randomized Credit Scoring for Impact Evaluation",
+  "year_ok": true,
+  "years": [
+   2016
+  ]
+ },
+ {
+  "key": "kato2023automatic",
+  "preprint": true,
+  "sim": 1.0,
+  "cr_title": "Automatic Debiased Learning from Positive, Unlabeled, and Exposure Data",
+  "year_ok": true,
+  "years": [
+   2023
+  ],
+  "published": [],
+  "search_error": null
+ },
+ {
+  "key": "kehrenberg2026dissecting",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Dissecting Performative Prediction: A Comprehensive Survey",
+  "year_ok": true,
+  "years": [
+   2026
+  ]
+ },
+ {
+  "key": "khan2024off",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Off-policy evaluation beyond overlap: partial identification through smoothness",
+  "year_ok": false,
+  "years": [
+   2023
+  ]
+ },
+ {
+  "key": "khraisha2024can",
+  "preprint": false,
+  "sim": 0.9,
+  "cr_title": "Can large language models replace humans in systematic reviews? Evaluating\n                    <scp>GPT</scp>\n                    ‐4's efficacy in screening and extracting data from peer‐reviewed and grey literature in multiple languages",
+  "year_ok": true,
+  "years": [
+   2024
+  ]
+ },
+ {
+  "key": "kilbertus2020fair",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Fair Decisions Despite Imperfect Predictions",
+  "year_ok": false,
+  "years": [
+   2019
+  ]
+ },
+ {
+  "key": "kitchenham2011using",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Using mapping studies as the basis for further research – A participant-observer case study",
+  "year_ok": true,
+  "years": [
+   2011
+  ]
+ },
+ {
+  "key": "kleinberg2017human",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Human Decisions and Machine Predictions",
+  "year_ok": true,
+  "years": [
+   2017,
+   2018
+  ]
+ },
+ {
+  "key": "korovaitceva2026revisiting",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Revisiting IPS-based Algorithms for Off-Policy Evaluation of Contextual Bandits",
+  "year_ok": true,
+  "years": [
+   2026
+  ]
+ },
+ {
+  "key": "kozodoi2020shallow",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Shallow Self-learning for Reject Inference in Credit Scoring",
+  "year_ok": true,
+  "years": [
+   2020
+  ]
+ },
+ {
+  "key": "kozodoi2025fighting",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Fighting sampling bias: A framework for training and evaluating credit scoring models",
+  "year_ok": true,
+  "years": [
+   2025
+  ]
+ },
+ {
+  "key": "kube2023fair",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Fair and Efficient Allocation of Scarce Resources Based on Predicted Outcomes: Implications for Homeless Service Delivery",
+  "year_ok": true,
+  "years": [
+   2023
+  ]
+ },
+ {
+  "key": "lakkaraju2017selective",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "The Selective Labels Problem",
+  "year_ok": true,
+  "years": [
+   2017
+  ]
+ },
+ {
+  "key": "langford2008exploration",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Exploration scavenging",
+  "year_ok": true,
+  "years": [
+   2008
+  ]
+ },
+ {
+  "key": "lee2021framework",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Framework for the treatment and reporting of missing data in observational studies: The Treatment And Reporting of Missing data in Observational Studies framework",
+  "year_ok": true,
+  "years": [
+   2021
+  ]
+ },
+ {
+  "key": "lee2022off",
+  "preprint": true,
+  "sim": 1.0,
+  "cr_title": "Off-Policy Evaluation in Embedded Spaces",
+  "year_ok": true,
+  "years": [
+   2022
+  ],
+  "published": [],
+  "search_error": null
+ },
+ {
+  "key": "lee2026offline",
+  "preprint": true,
+  "sim": 1.0,
+  "cr_title": "When Offline Evaluation Misleads: A Diagnostic Protocol for Reward and Policy Selection in Delayed-Feedback Contextual Bandits",
+  "year_ok": true,
+  "years": [
+   2026
+  ],
+  "published": [],
+  "search_error": null
+ },
+ {
+  "key": "lefortier2016large",
+  "preprint": true,
+  "sim": 1.0,
+  "cr_title": "Large-scale Validation of Counterfactual Learning Methods: A Test-Bed",
+  "year_ok": true,
+  "years": [
+   2016
+  ],
+  "published": [],
+  "search_error": null
+ },
+ {
+  "key": "li2026you",
+  "preprint": true,
+  "sim": 1.0,
+  "cr_title": "When Can You Trust Offline Evaluation of Equal-Cost Top-k Allocation? A Controlled, Reproducible Benchmark and Practitioner's Guide",
+  "year_ok": true,
+  "years": [
+   2026
+  ],
+  "published": [],
+  "search_error": null
+ },
+ {
+  "key": "li2010contextual",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "A contextual-bandit approach to personalized news article recommendation",
+  "year_ok": true,
+  "years": [
+   2010
+  ]
+ },
+ {
+  "key": "li2011unbiased",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Unbiased offline evaluation of contextual-bandit-based news article recommendation algorithms",
+  "year_ok": true,
+  "years": [
+   2011
+  ]
+ },
+ {
+  "key": "li2017reject",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Reject inference in credit scoring using Semi-supervised Support Vector Machines",
+  "year_ok": true,
+  "years": [
+   2017
+  ]
+ },
+ {
+  "key": "li2023balancing",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Balancing Unobserved Confounding with a Few Unbiased Ratings in Debiased Recommendations",
+  "year_ok": true,
+  "years": [
+   2023
+  ]
+ },
+ {
+  "key": "li2023multiple",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Multiple Robust Learning for Recommendation",
+  "year_ok": true,
+  "years": [
+   2023
+  ]
+ },
+ {
+  "key": "li2023stabledr",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "StableDR: Stabilized Doubly Robust Learning for Recommendation on Data Missing Not at Random",
+  "year_ok": false,
+  "years": [
+   2022
+  ]
+ },
+ {
+  "key": "li2025survey",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "A Survey on Causal Inference‐Driven Data Bias Optimization in Recommendation Systems: Principles, Opportunities and Challenges",
+  "year_ok": true,
+  "years": [
+   2025
+  ]
+ },
+ {
+  "key": "liang2016modeling",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Modeling User Exposure in Recommendation",
+  "year_ok": true,
+  "years": [
+   2016
+  ]
+ },
+ {
+  "key": "lim2015top",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Top-N Recommendation with Missing Implicit Feedback",
+  "year_ok": true,
+  "years": [
+   2015
+  ]
+ },
+ {
+  "key": "lin2021scoping",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "A scoping review of causal methods enabling predictions under hypothetical interventions",
+  "year_ok": true,
+  "years": [
+   2021
+  ]
+ },
+ {
+  "key": "little2019statistical",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Statistical Analysis with Missing Data, Third Edition",
+  "year_ok": true,
+  "years": [
+   2019
+  ]
+ },
+ {
+  "key": "liu2018delayed",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Delayed Impact of Fair Machine Learning",
+  "year_ok": true,
+  "years": [
+   2018
+  ]
+ },
+ {
+  "key": "liu2020general",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "A General Knowledge Distillation Framework for Counterfactual Recommendation via Uniform Data",
+  "year_ok": true,
+  "years": [
+   2020
+  ]
+ },
+ {
+  "key": "liu2022rmt",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "RMT-Net: Reject-aware Multi-Task Network for Modeling Missing-not-at-random Data in Financial Credit Scoring",
+  "year_ok": true,
+  "years": [
+   2022
+  ]
+ },
+ {
+  "key": "liu2023bounding",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Bounding System-Induced Biases in Recommender Systems with a Randomized Dataset",
+  "year_ok": true,
+  "years": [
+   2023
+  ]
+ },
+ {
+  "key": "liu2026identification",
+  "preprint": true,
+  "sim": 1.0,
+  "cr_title": "Identification and Inference for Algorithmic Frontiers with Selective Labels",
+  "year_ok": true,
+  "years": [
+   2026
+  ],
+  "published": [],
+  "search_error": null
+ },
+ {
+  "key": "luijken2024risk",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Risk‐Based Decision Making: Estimands for Sequential Prediction Under Interventions",
+  "year_ok": true,
+  "years": [
+   2024
+  ]
+ },
+ {
+  "key": "lum2016predict",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "To Predict and Serve?",
+  "year_ok": true,
+  "years": [
+   2016
+  ]
+ },
+ {
+  "key": "lundberg2021what",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "What Is Your Estimand? Defining the Target Quantity Connects Statistical Evidence to Theory",
+  "year_ok": true,
+  "years": [
+   2021
+  ]
+ },
+ {
+  "key": "luo2024survey",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "A survey on causal inference for recommendation",
+  "year_ok": true,
+  "years": [
+   2024
+  ]
+ },
+ {
+  "key": "luo2024unbiased",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Unbiased Learning-to-Rank Needs Unconfounded Propensity Estimation",
+  "year_ok": true,
+  "years": [
+   2024
+  ]
+ },
+ {
+  "key": "ma2018entire",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Entire Space Multi-Task Model",
+  "year_ok": true,
+  "years": [
+   2018
+  ]
+ },
+ {
+  "key": "maldonado2010semi",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "A Semi-supervised Approach for Reject Inference in Credit Scoring Using SVMs",
+  "year_ok": true,
+  "years": [
+   2010
+  ]
+ },
+ {
+  "key": "malmir2026ips",
+  "preprint": true,
+  "sim": 1.0,
+  "cr_title": "Beyond IPS: Reliable Counterfactual Evaluation in Multi-Stage Ad Systems without Logged Propensities",
+  "year_ok": true,
+  "years": [
+   2026
+  ],
+  "published": [],
+  "search_error": null
+ },
+ {
+  "key": "mancisidor2020deep",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Deep generative models for reject inference in credit scoring",
+  "year_ok": true,
+  "years": [
+   2020
+  ]
+ },
+ {
+  "key": "mandyam2026april",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "APRIL: Annotations for Policy evaluation with Reliable Inference from LLMs",
+  "year_ok": false,
+  "years": [
+   2025
+  ]
+ },
+ {
+  "key": "mandyam2026candor",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "CANDOR: Counterfactual ANnotated DOubly Robust Off-Policy Evaluation",
+  "year_ok": false,
+  "years": [
+   2024
+  ]
+ },
+ {
+  "key": "manski1989anatomy",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Anatomy of the Selection Problem",
+  "year_ok": true,
+  "years": [
+   1989
+  ]
+ },
+ {
+  "key": "mansouri2026hidden",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Hidden Tails: Certifying Tail-Risk Claims under Selective Labels",
+  "year_ok": true,
+  "years": [
+   2026
+  ]
+ },
+ {
+  "key": "marlin2009collaborative",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Collaborative prediction and ranking with non-random missing data",
+  "year_ok": true,
+  "years": [
+   2009
+  ]
+ },
+ {
+  "key": "meijerink2026treatment",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Treatment effect estimation by comparing observed and predicted outcomes: conditions for valid inference and practical illustration",
+  "year_ok": true,
+  "years": [
+   2026
+  ]
+ },
+ {
+  "key": "meng1985cost",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "On the Cost of Partial Observability in the Bivariate Probit Model",
+  "year_ok": true,
+  "years": [
+   1985
+  ]
+ },
+ {
+  "key": "miao2016varieties",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "On varieties of doubly robust estimators under missingness not at random with a shadow variable",
+  "year_ok": true,
+  "years": [
+   2016
+  ]
+ },
+ {
+  "key": "mishler2022fair",
+  "preprint": true,
+  "sim": 1.0,
+  "cr_title": "Fair When Trained, Unfair When Deployed: Observable Fairness Measures are Unstable in Performative Prediction Settings",
+  "year_ok": true,
+  "years": [
+   2022
+  ],
+  "published": [],
+  "search_error": null
+ },
+ {
+  "key": "mykhaylov2019three",
+  "preprint": true,
+  "sim": 1.0,
+  "cr_title": "Three Methods for Training on Bandit Feedback",
+  "year_ok": true,
+  "years": [
+   2019
+  ],
+  "published": [],
+  "search_error": null
+ },
+ {
+  "key": "narita2022off",
+  "preprint": true,
+  "no_doi": "https://www.rieti.go.jp/jp/publications/dp/22e097.pdf",
+  "published": [],
+  "search_error": null
+ },
+ {
+  "key": "narita2023counterfactual",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Counterfactual Learning with General Data-Generating Policies",
+  "year_ok": true,
+  "years": [
+   2023
+  ]
+ },
+ {
+  "key": "nguyen2020counterfactual",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Counterfactual clinical prediction models could help to infer individualized treatment effects in randomized controlled trials—An illustration with the International Stroke Trial",
+  "year_ok": true,
+  "years": [
+   2020
+  ]
+ },
+ {
+  "key": "nwankwo2026batch",
+  "preprint": false,
+  "no_doi": "https://openalex.org/W7238633601"
+ },
+ {
+  "key": "oosterhuis2020learning",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Learning from user interactions with rankings",
+  "year_ok": true,
+  "years": [
+   2020,
+   2021
+  ]
+ },
+ {
+  "key": "oosterhuis2020policy",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Policy-Aware Unbiased Learning to Rank for Top-k Rankings",
+  "year_ok": true,
+  "years": [
+   2020
+  ]
+ },
+ {
+  "key": "oosterhuis2020unbiased",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Unbiased Learning to Rank: Counterfactual and Online Approaches",
+  "year_ok": true,
+  "years": [
+   2020
+  ]
+ },
+ {
+  "key": "pagan2023feedback",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "A Classification of Feedback Loops and Their Relation to Biases in Automated Decision-Making Systems",
+  "year_ok": true,
+  "years": [
+   2023
+  ]
+ },
+ {
+  "key": "page2021prisma",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
+  "year_ok": true,
+  "years": [
+   2021
+  ]
+ },
+ {
+  "key": "perdomo2020performative",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Performative Prediction",
+  "year_ok": true,
+  "years": [
+   2020
+  ]
+ },
+ {
+  "key": "pereira2026main",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "The Main Challenges of Machine Learning for Credit Scoring: A Review",
+  "year_ok": true,
+  "years": [
+   2026
+  ]
+ },
+ {
+  "key": "petersen2014causal",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Causal Models and Learning from Data",
+  "year_ok": true,
+  "years": [
+   2014
+  ]
+ },
+ {
+  "key": "petersen2015guidelines",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Guidelines for conducting systematic mapping studies in software engineering: An update",
+  "year_ok": true,
+  "years": [
+   2015
+  ]
+ },
+ {
+  "key": "pombal2022prisoners",
+  "preprint": true,
+  "sim": 1.0,
+  "cr_title": "Prisoners of Their Own Devices: How Models Induce Data Bias in Performative Prediction",
+  "year_ok": true,
+  "years": [
+   2022
+  ],
+  "published": [],
+  "search_error": null
+ },
+ {
+  "key": "pradel2012ranking",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Ranking with non-random missing ratings",
+  "year_ok": true,
+  "years": [
+   2012
+  ]
+ },
+ {
+  "key": "prado2026jubilee",
+  "preprint": true,
+  "sim": 1.0,
+  "cr_title": "JUBILEE: A Benchmark Environment for Off-Policy Evaluation in Debt Collections",
+  "year_ok": true,
+  "years": [
+   2026
+  ],
+  "published": [],
+  "search_error": null
+ },
+ {
+  "key": "prochazka2019vertical",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Vertical Search Blending",
+  "year_ok": true,
+  "years": [
+   2019
+  ]
+ },
+ {
+  "key": "prosperi2020causal",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Causal inference and counterfactual prediction in machine learning for actionable healthcare",
+  "year_ok": true,
+  "years": [
+   2020
+  ]
+ },
+ {
+  "key": "rambachan2026robust",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Robust Design and Evaluation of Predictive Algorithms under Unobserved Confounding",
+  "year_ok": true,
+  "years": [
+   2026
+  ]
+ },
+ {
+  "key": "rateike2026algorithmic",
+  "preprint": true,
+  "sim": 0.97,
+  "cr_title": "Algorithmic Fairness Over Time: Advances &amp; Prospects",
+  "year_ok": true,
+  "years": [
+   2026
+  ],
+  "published": [],
+  "search_error": null
+ },
+ {
+  "key": "rateike2022dont",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Don’t Throw it Away! The Utility of Unlabeled Data in Fair Decision Making",
+  "year_ok": true,
+  "years": [
+   2022
+  ]
+ },
+ {
+  "key": "rethlefsen2021prisma",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "PRISMA-S: an extension to the PRISMA Statement for Reporting Literature Searches in Systematic Reviews",
+  "year_ok": true,
+  "years": [
+   2021
+  ]
+ },
+ {
+  "key": "ribeiro2025balancing",
+  "preprint": true,
+  "sim": 1.0,
+  "cr_title": "Balancing Performance and Reject Inclusion: A Novel Confident Inlier Extrapolation Framework for Credit Scoring",
+  "year_ok": true,
+  "years": [
+   2025
+  ],
+  "published": [],
+  "search_error": null
+ },
+ {
+  "key": "robins1994estimation",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Estimation of Regression Coefficients When Some Regressors are not Always Observed",
+  "year_ok": true,
+  "years": [
+   1994,
+   2012
+  ]
+ },
+ {
+  "key": "rosenbaum2002observational",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Observational Studies",
+  "year_ok": true,
+  "years": [
+   2002
+  ]
+ },
+ {
+  "key": "rosenbaum1983central",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "The central role of the propensity score in observational studies for causal effects",
+  "year_ok": true,
+  "years": [
+   1983
+  ]
+ },
+ {
+  "key": "rubin1974estimating",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Estimating causal effects of treatments in randomized and nonrandomized studies.",
+  "year_ok": true,
+  "years": [
+   1974
+  ]
+ },
+ {
+  "key": "rubin1976inference",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Inference and missing data",
+  "year_ok": true,
+  "years": [
+   1976
+  ]
+ },
+ {
+  "key": "sachdeva2020off",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Off-policy Bandits with Deficient Support",
+  "year_ok": true,
+  "years": [
+   2020
+  ]
+ },
+ {
+  "key": "saito2020asymmetric",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Asymmetric Tri-training for Debiasing Missing-Not-At-Random Explicit Feedback",
+  "year_ok": true,
+  "years": [
+   2020
+  ]
+ },
+ {
+  "key": "saito2021counterfactual",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Counterfactual Learning and Evaluation for Recommender Systems: Foundations, Implementations, and Recent Advances",
+  "year_ok": true,
+  "years": [
+   2021
+  ]
+ },
+ {
+  "key": "saito2022counterfactual",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Counterfactual Evaluation and Learning for Interactive Systems",
+  "year_ok": true,
+  "years": [
+   2022
+  ]
+ },
+ {
+  "key": "saito2022off",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Off-Policy Evaluation for Large Action Spaces via Embeddings",
+  "year_ok": true,
+  "years": [
+   2022
+  ]
+ },
+ {
+  "key": "saito2020unbiased",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Unbiased Recommender Learning from Missing-Not-At-Random Implicit Feedback",
+  "year_ok": true,
+  "years": [
+   2020
+  ]
+ },
+ {
+  "key": "saito2021large",
+  "preprint": false,
+  "no_doi": "https://ceur-ws.org/Vol-2911/paper2.pdf"
+ },
+ {
+  "key": "saito2021evaluating",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Evaluating the Robustness of Off-Policy Evaluation",
+  "year_ok": true,
+  "years": [
+   2021
+  ]
+ },
+ {
+  "key": "saito2021open",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Open Bandit Dataset and Pipeline: Towards Realistic and Reproducible Off-Policy Evaluation",
+  "year_ok": false,
+  "years": [
+   2020
+  ]
+ },
+ {
+  "key": "saito2023off",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Off-Policy Evaluation for Large Action Spaces via Conjunct Effect Modeling",
+  "year_ok": true,
+  "years": [
+   2023
+  ]
+ },
+ {
+  "key": "sakhi2024logarithmic",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Logarithmic Smoothing for Pessimistic Off-Policy Evaluation, Selection and Learning",
+  "year_ok": true,
+  "years": [
+   2024
+  ]
+ },
+ {
+  "key": "scarone2026illusion",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "The Illusion of Improvement: Reject Inference Strategies in Credit Scoring",
+  "year_ok": true,
+  "years": [
+   2026,
+   2027
+  ]
+ },
+ {
+  "key": "schnabel2016recommendations",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Recommendations as Treatments: Debiasing Learning and Evaluation",
+  "year_ok": true,
+  "years": [
+   2016
+  ]
+ },
+ {
+  "key": "schubert2026target",
+  "preprint": true,
+  "sim": 1.0,
+  "cr_title": "Target Recoverability under Selective Labels: A Failure Mode in ECG-Based Acute Coronary Syndrome Prediction",
+  "year_ok": true,
+  "years": [
+   2026
+  ],
+  "published": [],
+  "search_error": null
+ },
+ {
+  "key": "shen2020three",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Three-stage reject inference learning framework for credit scoring using unsupervised transfer learning and three-way decision theory",
+  "year_ok": true,
+  "years": [
+   2020
+  ]
+ },
+ {
+  "key": "shen2024wasserstein",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Wasserstein Distributionally Robust Policy Evaluation and Learning for Contextual Bandits",
+  "year_ok": false,
+  "years": [
+   2023
+  ]
+ },
+ {
+  "key": "shen2026learning",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Learning Under Treatment-Induced Label Indeterminacy with Expert Annotations of Counterfactual Outcomes: A Case Study in Neurological Prognostication",
+  "year_ok": true,
+  "years": [
+   2026
+  ]
+ },
+ {
+  "key": "shimodaira2000improving",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Improving predictive inference under covariate shift by weighting the log-likelihood function",
+  "year_ok": true,
+  "years": [
+   2000
+  ]
+ },
+ {
+  "key": "sperrin2018marginal",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Using marginal structural models to adjust for treatment drop‐in when developing clinical prediction models",
+  "year_ok": true,
+  "years": [
+   2018
+  ]
+ },
+ {
+  "key": "steck2010training",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Training and testing of recommender systems on data missing not at random",
+  "year_ok": true,
+  "years": [
+   2010
+  ]
+ },
+ {
+  "key": "steck2013evaluation",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Evaluation of recommendations",
+  "year_ok": true,
+  "years": [
+   2013
+  ]
+ },
+ {
+  "key": "steging2025label",
+  "preprint": false,
+  "sim": 0.95,
+  "cr_title": "Label Indeterminacy in AI &amp; Law",
+  "year_ok": true,
+  "years": [
+   2025
+  ]
+ },
+ {
+  "key": "steging2026confronting",
+  "preprint": true,
+  "sim": 1.0,
+  "cr_title": "Confronting Label Indeterminacy in Automated Bail Decisions",
+  "year_ok": true,
+  "years": [
+   2026
+  ],
+  "published": [],
+  "search_error": null
+ },
+ {
+  "key": "stoecker2025bias",
+  "preprint": true,
+  "sim": 1.0,
+  "cr_title": "Bias Mitigation for AI-Feedback Loops in Recommender Systems: A Systematic Literature Review and Taxonomy",
+  "year_ok": true,
+  "years": [
+   2025
+  ],
+  "published": [],
+  "search_error": null
+ },
+ {
+  "key": "su2019doubly",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Doubly robust off-policy evaluation with shrinkage",
+  "year_ok": false,
+  "years": [
+   2019
+  ]
+ },
+ {
+  "key": "sun2023off",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "When is Off-Policy Evaluation (Reward Modeling) Useful in Contextual Bandits? A Data-Centric Perspective",
+  "year_ok": false,
+  "years": [
+   2023
+  ]
+ },
+ {
+  "key": "swaminathan2015batch",
+  "preprint": false,
+  "no_doi": "https://jmlr.csail.mit.edu/papers/volume16/swaminathan15a/swaminathan15a.pdf"
+ },
+ {
+  "key": "swaminathan2015self",
+  "preprint": false,
+  "no_doi": "https://proceedings.neurips.cc/paper/2015/hash/39027dfad5138c9ca0c474d71db915c3-Abstract.html"
+ },
+ {
+  "key": "swaminathan2017slate",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Off-policy evaluation for slate recommendation",
+  "year_ok": false,
+  "years": [
+   2016
+  ]
+ },
+ {
+  "key": "tal2023target",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Target specification bias, counterfactual prediction, and algorithmic fairness in healthcare",
+  "year_ok": true,
+  "years": [
+   2023
+  ]
+ },
+ {
+  "key": "tamano2025dolce",
+  "preprint": true,
+  "sim": 1.0,
+  "cr_title": "DOLCE: Decomposing Off-Policy Evaluation/Learning into Lagged and Current Effects",
+  "year_ok": true,
+  "years": [
+   2025
+  ],
+  "published": [],
+  "search_error": null
+ },
+ {
+  "key": "tan2006distributional",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "A Distributional Approach for Causal Inference Using Propensity Scores",
+  "year_ok": true,
+  "years": [
+   2006,
+   2012
+  ]
+ },
+ {
+  "key": "tanaka2026off",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Off-Policy Evaluation for Ranking Policies under Deterministic Logging Policies",
+  "year_ok": true,
+  "years": [
+   2026
+  ]
+ },
+ {
+  "key": "tian2018new",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "A new approach for reject inference in credit scoring using kernel-free fuzzy quadratic surface support vector machines",
+  "year_ok": true,
+  "years": [
+   2018
+  ]
+ },
+ {
+  "key": "tucker2023variance",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Variance-Minimizing Augmentation Logging for Counterfactual Evaluation in Contextual Bandits",
+  "year_ok": true,
+  "years": [
+   2023
+  ]
+ },
+ {
+  "key": "uehara2026review",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "A Review of Off-Policy Evaluation in Reinforcement Learning",
+  "year_ok": true,
+  "years": [
+   2026
+  ]
+ },
+ {
+  "key": "ulichney2026training",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Beyond the Training Distribution: Evaluating Predictions Under Distribution Shift and Selection Bias",
+  "year_ok": true,
+  "years": [
+   2026
+  ]
+ },
+ {
+  "key": "valdrighi2025best",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Best practices for responsible machine learning in credit scoring",
+  "year_ok": true,
+  "years": [
+   2025
+  ]
+ },
+ {
+  "key": "valdrighi2026performative",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Performative Prediction with Selective Labels",
+  "year_ok": true,
+  "years": [
+   2026
+  ]
+ },
+ {
+  "key": "vandenakker2024practical",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Practical Bandits: An Industry Perspective",
+  "year_ok": true,
+  "years": [
+   2024
+  ]
+ },
+ {
+  "key": "vangeloven2020prediction",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Prediction meets causal inference: the role of treatment in clinical prediction models",
+  "year_ok": true,
+  "years": [
+   2020
+  ]
+ },
+ {
+  "key": "vangeloven2025risks",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "The Risks of Risk Assessment: Causal Blind Spots When Using Prediction Models for Treatment Decisions",
+  "year_ok": true,
+  "years": [
+   2025
+  ]
+ },
+ {
+  "key": "vanderweele2017sensitivity",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Sensitivity Analysis in Observational Research: Introducing the E-Value",
+  "year_ok": true,
+  "years": [
+   2017
+  ]
+ },
+ {
+  "key": "vardasbi2020inverse",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "When Inverse Propensity Scoring does not Work",
+  "year_ok": true,
+  "years": [
+   2020
+  ]
+ },
+ {
+  "key": "voter2025counterfactual",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Counterfactual prediction from machine learning models: transportability and joint analysis for model development and evaluation using multi-source data",
+  "year_ok": true,
+  "years": [
+   2025
+  ]
+ },
+ {
+  "key": "wang2017optimal",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Optimal and Adaptive Off-policy Evaluation in Contextual Bandits",
+  "year_ok": false,
+  "years": [
+   2016
+  ]
+ },
+ {
+  "key": "wang2019doubly",
+  "preprint": false,
+  "no_doi": "https://proceedings.mlr.press/v97/wang19n.html"
+ },
+ {
+  "key": "wang2021combating",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Combating Selection Biases in Recommender Systems with a Few Unbiased Ratings",
+  "year_ok": true,
+  "years": [
+   2021
+  ]
+ },
+ {
+  "key": "wang2022escm",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "ESCM2",
+  "year_ok": true,
+  "years": [
+   2022
+  ]
+ },
+ {
+  "key": "wang2023causal",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Causal Recommendation: Progresses and Future Directions",
+  "year_ok": true,
+  "years": [
+   2023
+  ]
+ },
+ {
+  "key": "wang2025debias",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Debias Can Be Unreliable: Mitigating Bias in Evaluating Debiasing Recommendation",
+  "year_ok": true,
+  "years": [
+   2025
+  ]
+ },
+ {
+  "key": "han2025off",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Off-Policy Evaluation Under Nonignorable Missing Data",
+  "year_ok": true,
+  "years": [
+   2025
+  ]
+ },
+ {
+  "key": "wang2026unbiased",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Unbiased Reward Modeling from Implicit Feedback for LLM Alignment",
+  "year_ok": true,
+  "years": [
+   2026
+  ]
+ },
+ {
+  "key": "waudbysmith2024anytime",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Anytime-valid off-policy Inference for Contextual Bandits",
+  "year_ok": true,
+  "years": [
+   2024
+  ]
+ },
+ {
+  "key": "wei2021selective",
+  "preprint": false,
+  "no_doi": "https://proceedings.mlr.press/v139/wei21a.html"
+ },
+ {
+  "key": "wei2025learning",
+  "preprint": true,
+  "sim": 1.0,
+  "cr_title": "Learning to Route LLMs from Bandit Feedback: One Policy, Many Trade-offs",
+  "year_ok": true,
+  "years": [
+   2025
+  ],
+  "published": [],
+  "search_error": null
+ },
+ {
+  "key": "wohlin2014guidelines",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Guidelines for snowballing in systematic literature studies and a replication in software engineering",
+  "year_ok": true,
+  "years": [
+   2014
+  ]
+ },
+ {
+  "key": "wu2022opportunity",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "On the Opportunity of Causal Learning in Recommendation Systems: Foundation, Estimation, Prediction and Challenges",
+  "year_ok": true,
+  "years": [
+   2022
+  ]
+ },
+ {
+  "key": "wu2025divide",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "A ‘divide and conquer’ reject inference approach leveraging graph-based semi-supervised learning",
+  "year_ok": true,
+  "years": [
+   2025,
+   2026
+  ]
+ },
+ {
+  "key": "xia2019novel",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "A Novel Reject Inference Model Using Outlier Detection and Gradient Boosting Technique in Peer-to-Peer Lending",
+  "year_ok": true,
+  "years": [
+   2019
+  ]
+ },
+ {
+  "key": "xiang2026budgeted",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Budgeted Multi-Source Counterfactual Annotation for Off-Policy Evaluation",
+  "year_ok": true,
+  "years": [
+   2026
+  ]
+ },
+ {
+  "key": "xu2025causal",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Causal Inference for Recommendation: Foundations, Methods, and Applications",
+  "year_ok": true,
+  "years": [
+   2025
+  ]
+ },
+ {
+  "key": "xu2024learning",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Learning Without Missing-At-Random Prior Propensity-A Generative Approach for Recommender Systems",
+  "year_ok": true,
+  "years": [
+   2025
+  ]
+ },
+ {
+  "key": "xue2026conversion",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Conversion rate prediction in online advertising: modeling techniques, performance evaluation and future directions",
+  "year_ok": true,
+  "years": [
+   2026
+  ]
+ },
+ {
+  "key": "yang2018unbiased",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Unbiased offline recommender evaluation for missing-not-at-random implicit feedback",
+  "year_ok": true,
+  "years": [
+   2018
+  ]
+ },
+ {
+  "key": "yang2024generalization",
+  "preprint": true,
+  "sim": 1.0,
+  "cr_title": "Generalization Error Bounds for Learning under Censored Feedback",
+  "year_ok": true,
+  "years": [
+   2024
+  ],
+  "published": [],
+  "search_error": null
+ },
+ {
+  "key": "yang2026adaptive",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Adaptive Bounded Exploration and Intermediate Actions for Data Debiasing",
+  "year_ok": true,
+  "years": [
+   2026
+  ]
+ },
+ {
+  "key": "yasui2020feedback",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "A Feedback Shift Correction in Predicting Conversion Rates under Delayed Feedback",
+  "year_ok": true,
+  "years": [
+   2020
+  ]
+ },
+ {
+  "key": "zadrozny2004learning",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Learning and evaluating classifiers under sample selection bias",
+  "year_ok": true,
+  "years": [
+   2004
+  ]
+ },
+ {
+  "key": "zhan2021off",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Off-Policy Evaluation via Adaptive Weighting with Data from Contextual Bandits",
+  "year_ok": true,
+  "years": [
+   2021
+  ]
+ },
+ {
+  "key": "zhang2021fairness",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Fairness in Learning-Based Sequential Decision Algorithms: A Survey",
+  "year_ok": true,
+  "years": [
+   2021
+  ]
+ },
+ {
+  "key": "zhang2025temporally",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Temporally-Aware Integration of Randomized Controlled Trials for Mitigating Hidden Confounding in Recommendations",
+  "year_ok": true,
+  "years": [
+   2025
+  ]
+ },
+ {
+  "key": "zhang2020large",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Large-scale Causal Approaches to Debiasing Post-click Conversion Rate Estimation with Multi-task Learning",
+  "year_ok": true,
+  "years": [
+   2020
+  ]
+ },
+ {
+  "key": "zheng2026comprehensive",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "A Comprehensive Review of Rating Imputation in Recommender Systems: From Data Completion to Inference-Oriented Missing-Data Estimation",
+  "year_ok": true,
+  "years": [
+   2026
+  ]
+ },
+ {
+  "key": "zhu2023causal",
+  "preprint": true,
+  "sim": 1.0,
+  "cr_title": "Causal Inference in Recommender Systems: A Survey of Strategies for Bias Mitigation, Explanation, and Generalization",
+  "year_ok": true,
+  "years": [
+   2023
+  ],
+  "published": [],
+  "search_error": null
+ },
+ {
+  "key": "zhu2024mitigating",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Mitigating selection bias in counterfactual prediction through self-supervised domain embedding learning with virtual samples",
+  "year_ok": true,
+  "years": [
+   2024
+  ]
+ },
+ {
+  "key": "zou2022large",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "A Large Scale Search Dataset for Unbiased Learning to Rank",
+  "year_ok": true,
+  "years": [
+   2022
+  ]
+ }
+]

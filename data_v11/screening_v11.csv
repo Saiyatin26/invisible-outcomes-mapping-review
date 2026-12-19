@@ -7,7 +7,7 @@ work,title,year,databases,classifier_score,decision,reason
 3006,Алгоритмы эпохи компутоцена: от эпистемологической машины к цифровому суверенитету личности,2026,OpenAlex,0.0127,ineligible by classifier,
 3007,Bayesian nonparametric estimation of ROC surface under verification bias,2019,OpenAlex; Semantic Scholar,0.1684,included,
 3008,Design-Based Validation Method of EHR Algorithms to Address Partial Verification Bias,2026,OpenAlex; Semantic Scholar,0.2605,included,
-3009,An Online Tool for Correcting Performance Measures of Electronic Phenotyping Algorithms for Verification Bias,2024,OpenAlex; Semantic Scholar,0.0832,ineligible by classifier,
+3009,An Online Tool for Correcting Performance Measures of Electronic Phenotyping Algorithms for Verification Bias,2024,OpenAlex; Semantic Scholar,0.0832,included (second look),
 3010,Diagnostic accuracy of faecal calprotectin in a symptom-based algorithm for early diagnosis of inflammatory bowel disease adjusting for differential verification bias using a Bayesian approach,2020,OpenAlex; Semantic Scholar,0.0241,ineligible by classifier,
 3011,Dosage and Algorithm Updated,2013,OpenAlex,0.0383,ineligible by classifier,
 3012,Prostate MRI PI-RADS Scoring by the Machine Learning Software Quantib® Prostate: A Retrospective Agreement Pilot Study,2026,OpenAlex; Semantic Scholar,0.0284,ineligible by classifier,
@@ -230,7 +230,7 @@ work,title,year,databases,classifier_score,decision,reason
 3229,"How do lenders monitor? A discussion of Shan, Tang, and Winton (2019)",2019,OpenAlex; Semantic Scholar,0.0347,ineligible by classifier,
 3230,Loan loss provision index and bank risk: An empirical study in Indonesia,2022,OpenAlex,0.0235,ineligible by classifier,
 3231,ANALISIS PENGARUH RISIKO KREDIT TERHADAP PROFITABILITAS (Studi pada Perusahaan Perbankan yang Terdaftar di Bursa Efek Indonesia Periode 2014-2017),2019,OpenAlex,0.0203,ineligible by classifier,
-3232,Undecided inference using bivariate probit models,2011,OpenAlex,0.5628,excluded on abstract,E1
+3232,Undecided inference using bivariate probit models,2011,OpenAlex,0.5628,included (second look),
 3233,The Drivers of Household Over-Indebtedness and Delinquency on Mortgage Loans: Evidence from Italian Microdata,2012,OpenAlex,0.0324,ineligible by classifier,
 3234,"ANALISIS KREDIT, RISIKO KREDIT, SPREAD OF INTEREST SERTAPENGARUHNYA TERHADAP PROFITABILITAS PERBANKANKONVENSIONAL DAN PERBANKAN SYARIAH TAHUN 2015-2017",2019,OpenAlex,0.0256,ineligible by classifier,
 3235,Indicators of Bank Sustainability,2020,OpenAlex,0.0174,ineligible by classifier,
@@ -460,7 +460,7 @@ work,title,year,databases,classifier_score,decision,reason
 3459,RecBole 2.0: Towards a More Up-to-Date Recommendation Library,2022,OpenAlex; Semantic Scholar,0.4889,excluded on title,
 3460,Mitigating Confounding Bias in Practical Recommender Systems With Partially Inaccessible Exposure Status,2023,OpenAlex; Semantic Scholar,0.9777,included,
 3461,Mitigating Latent Confounding Bias in Recommender Systems,2025,OpenAlex; Semantic Scholar,0.9715,included,
-3462,Treatment Effect Estimation for User Interest Exploration on Recommender Systems,2024,OpenAlex; Semantic Scholar,0.9235,excluded on abstract,E1
+3462,Treatment Effect Estimation for User Interest Exploration on Recommender Systems,2024,OpenAlex; Semantic Scholar,0.9235,included (second look),
 3463,"Fairness auditing, explanation and debiasing in linguistic data and language models",2023,OpenAlex,0.4941,excluded on title,
 3464,Bias in Recommender Systems: Item Price Perspective,2023,OpenAlex,0.8946,excluded on title,
 3465,Evaluating unfairness of popularity bias in recommender systems: A comprehensive user-centric analysis,2022,OpenAlex,0.6745,excluded on title,
@@ -491,7 +491,7 @@ work,title,year,databases,classifier_score,decision,reason
 3490,Detection of Bias in Recommender Systems Using Word Embeddings,2026,OpenAlex; Semantic Scholar,0.5458,excluded on title,
 3491,Adversary or Friend? An adversarial Approach to Improving Recommender Systems,2022,OpenAlex; Semantic Scholar,0.6714,included,
 3492,BPL: Bias-Adaptive Preference Distillation Learning For Recommender System,2025,OpenAlex; Semantic Scholar,0.8762,included,
-3493,A Novel Generative Model with Causality Constraint for Mitigating Biases in Recommender Systems,2025,OpenAlex; Semantic Scholar,0.9414,excluded on title,
+3493,A Novel Generative Model with Causality Constraint for Mitigating Biases in Recommender Systems,2025,OpenAlex; Semantic Scholar,0.9414,included (second look),
 3494,DVR: Micro-Video Recommendation Optimizing Watch-Time-Gain under Duration Bias,2022,OpenAlex; Semantic Scholar,0.8832,excluded on abstract,E1
 3495,Neutralizing Popularity Bias in Recommendation Models,2022,OpenAlex; Semantic Scholar,0.6049,excluded on title,
 3496,EquiRate: balanced rating injection approach for popularity bias mitigation in recommender systems,2025,OpenAlex; Semantic Scholar,0.7238,excluded on title,
@@ -640,7 +640,7 @@ work,title,year,databases,classifier_score,decision,reason
 3639,Counteracting Popularity Bias Amplification in Bundle Recommendations with Latent Factor Constraints,2026,OpenAlex,0.0486,ineligible by classifier,
 3640,TDR-CL: Targeted Doubly Robust Collaborative Learning for Debiased Recommendations,2023,OpenAlex; Semantic Scholar,0.9545,included,
 3641,Mitigating Popularity Bias in Sequential Recommendations with Sparse Prior-Regularized Objective,2026,OpenAlex; Semantic Scholar,0.7744,excluded on title,
-3642,Statistical Inference for Online Decision Making: In a Contextual Bandit Setting,2020,OpenAlex; Semantic Scholar,0.8978,excluded on abstract,E1
+3642,Statistical Inference for Online Decision Making: In a Contextual Bandit Setting,2020,OpenAlex; Semantic Scholar,0.8978,included (second look),
 3643,Temporal Conformity-aware Hawkes Graph Network for Recommendations,2024,OpenAlex; Semantic Scholar,0.5695,excluded on title,
 3644,Dpopgcf: a fairness-driven graph convolutional collaborative filtering model with flexible negative sampling,2026,OpenAlex,0.3033,excluded on title,
 3645,Graph-Structured Driven Dual Adaptation for Mitigating Popularity Bias,2025,OpenAlex; Semantic Scholar,0.7479,excluded on title,
@@ -652,7 +652,7 @@ work,title,year,databases,classifier_score,decision,reason
 3651,AutoDebias based on NeuralCF,2023,OpenAlex; Semantic Scholar,0.7509,included,
 3652,Reducing Popularity Influence by Addressing Position Bias,2025,OpenAlex; Semantic Scholar,0.7607,included,
 3653,"YouTube, The Great Radicalizer? Auditing and Mitigating Ideological Biases in YouTube Recommendations",2022,OpenAlex; Semantic Scholar,0.3208,excluded on abstract,E1
-3654,AI and Personalization,2023,OpenAlex; Semantic Scholar,0.7012,excluded on abstract,E1
+3654,AI and Personalization,2023,OpenAlex; Semantic Scholar,0.7012,included (second look),
 3655,Combating Heterogeneous Model Biases in Recommendations via Boosting,2025,OpenAlex; Semantic Scholar,0.7735,excluded on title,
 3656,Causal Disentanglement with Network Information for Debiased Recommendations,2022,OpenAlex; Semantic Scholar,0.9268,included,
 3657,Offline Policy Evaluation in Large Action Spaces via Outcome-Oriented Action Grouping,2023,OpenAlex; Semantic Scholar,0.9872,included,
@@ -660,7 +660,7 @@ work,title,year,databases,classifier_score,decision,reason
 3659,FairRankVis: A Visual Analytics Framework for Exploring Algorithmic Fairness in Graph Mining Models,2021,OpenAlex; Semantic Scholar,0.5314,excluded on title,
 3660,Adversarial regularized diffusion model for fair recommendations,2025,OpenAlex; Semantic Scholar,0.5039,excluded on title,
 3661,Mitigating long-tail bias in recommendations via graph diffusion,2025,OpenAlex,0.2019,excluded on title,
-3662,Rating Proportion-Aware Binomial Matrix Factorization for Collaborative Filtering,2023,OpenAlex; Semantic Scholar,0.9711,excluded on abstract,E1
+3662,Rating Proportion-Aware Binomial Matrix Factorization for Collaborative Filtering,2023,OpenAlex; Semantic Scholar,0.9711,included (second look),
 3663,Seeking health information on the web: Positive hypothesis testing,2013,OpenAlex,0.0464,ineligible by classifier,
 3664,C-SOUL: A Principled Framework for Preference Expansion via Causal Deconfounding and Offline Reinforcement Learning,2026,OpenAlex,0.4384,included,
 3665,Do Not Let Your Mind Deceive You,2025,OpenAlex,0.0509,ineligible by classifier,
@@ -839,7 +839,7 @@ work,title,year,databases,classifier_score,decision,reason
 3838,Distributionally Robust Policy Evaluation and Learning for Continuous Treatment with Observational Data,2025,OpenAlex; Semantic Scholar,0.96,included,
 3839,Counterfactual Policy Learning for Personalized Treatment Using SGLT2 Inhibitors,2026,OpenAlex; Semantic Scholar,0.3819,included,
 3840,Robust and Interpretable Policy Learning for Manufacturing Process Parameters,2026,OpenAlex; Semantic Scholar,0.2896,included,
-3841,"Personalized Pricing with Invalid Instrumental Variables: Identification, Estimation, and Policy Learning",2023,OpenAlex; Semantic Scholar,0.2076,excluded on title,
+3841,"Personalized Pricing with Invalid Instrumental Variables: Identification, Estimation, and Policy Learning",2023,OpenAlex; Semantic Scholar,0.2076,included (second look),
 3842,Causal Policy Learning in Reinforcement Learning: Backdoor-Adjusted Soft Actor-Critic,2025,OpenAlex; Semantic Scholar,0.1298,excluded on abstract,E1
 3843,Planning for equitable public health: A framework for interpretable causal policy learning,2026,OpenAlex,0.096,ineligible by classifier,
 3844,Optimizing Warfarin Dosing Using Contextual Bandit: An Offline Policy Learning and Evaluation Method,2024,OpenAlex; Semantic Scholar,0.8702,included,
@@ -849,7 +849,7 @@ work,title,year,databases,classifier_score,decision,reason
 3848,Censoring-adjusted tree-based policy learning for estimating dynamic treatment regimes with censored outcomes,2026,OpenAlex; Semantic Scholar,0.3901,excluded on title,
 3849,"Constraints on Causal Inference as Experiment Comparison: A Framework for Identification, Transportability, and Policy Learning",2026,OpenAlex,0.5577,excluded on abstract,E1
 3850,Proximal policy learning with latent confounding and limited overlap: identification and oracle-calibrated regret bounds,2026,OpenAlex,0.5374,included,
-3851,Risk-adjusted policy learning and the social cost of uncertainty: Theory and evidence from CAP evaluation,2026,OpenAlex; Semantic Scholar,0.5823,excluded on title,
+3851,Risk-adjusted policy learning and the social cost of uncertainty: Theory and evidence from CAP evaluation,2026,OpenAlex; Semantic Scholar,0.5823,included (second look),
 3852,Distributionally Robust Policy Evaluation and Learning in Offline Contextual Bandits,2020,OpenAlex; Semantic Scholar,0.9871,included,
 3853,Confounding-Robust Policy Improvement,2018,OpenAlex; Semantic Scholar,0.8049,included,
 3854,Distributionally Robust Batch Contextual Bandits,2023,OpenAlex; Semantic Scholar,0.8781,included,
@@ -860,7 +860,7 @@ work,title,year,databases,classifier_score,decision,reason
 3859,Pessimistic causal reinforcement learning with applications to ride-sharing,2026,OpenAlex,0.4552,excluded on title,
 3860,Difference-in-Differences research designs for energy and environmental policy evaluation: A critical and practical guide,2026,OpenAlex,0.147,excluded on title,
 3861,A causal machine learning framework for ICU discharge decision support using electronic health records,2026,OpenAlex; Semantic Scholar,0.3195,included,
-3862,Should They Shoot?,2026,OpenAlex; Semantic Scholar,0.6332,excluded on abstract,E1
+3862,Should They Shoot?,2026,OpenAlex; Semantic Scholar,0.6332,included (second look),
 3863,Machine learning in econometrics,2026,OpenAlex; Semantic Scholar,0.0586,ineligible by classifier,
 3864,Causal-Aware Adaptive Reinforcement Learning for Bias-Resilient Decision-Making in Real-Time Artificial Intelligence Systems: A Computational and Empirical Analysis,2026,OpenAlex,0.06,ineligible by classifier,
 3865,Causal Machine Learning for Evaluating the Effectiveness of Business Strategies,2026,OpenAlex,0.2222,excluded on title,
@@ -917,7 +917,7 @@ work,title,year,databases,classifier_score,decision,reason
 3916,A Minimax Learning Approach to Off-Policy Evaluation in Confounded Partially Observable Markov Decision Processes,2021,OpenAlex; Semantic Scholar,0.9208,excluded on abstract,E5
 3917,Demystifying the Paradox of Importance Sampling with an Estimated History-Dependent Behavior Policy in Off-Policy Evaluation,2025,OpenAlex; Semantic Scholar,0.7885,excluded on abstract,E5
 3918,Contextual Off-policy Evaluation for Selective Policy Improvement From Global Policy Value to Calibration-aware Local Deployment Decisions,2026,OpenAlex,0.7968,excluded on abstract,E3b
-3919,Bandit Simulation for Average Reward Inference,2026,OpenAlex; Semantic Scholar,0.919,excluded on abstract,E1
+3919,Bandit Simulation for Average Reward Inference,2026,OpenAlex; Semantic Scholar,0.919,included (second look),
 3920,Transfer Learning in Multi-Armed Bandit: A Causal Approach,2017,OpenAlex; Semantic Scholar,0.2407,excluded on abstract,E5
 3921,Artificial Intelligence Drug-Resistant Tuberculosis Regimen Selection Under Sparse Local Susceptibility Surveillance: A Causal Off-Policy Evaluation of Healthcare Treatment Coverage,2026,OpenAlex,0.3115,included,
 3922,Computation Offloading in Heterogeneous Vehicular Edge Networks: On-Line and Off-Policy Bandit Solutions,2021,OpenAlex; Semantic Scholar,0.2407,excluded on abstract,E1
@@ -939,7 +939,7 @@ work,title,year,databases,classifier_score,decision,reason
 3938,Sequential Experimentation and Learning,2023,OpenAlex,0.0695,ineligible by classifier,
 3939,Text Generation by Learning from Demonstrations,2021,OpenAlex; Semantic Scholar,0.1583,excluded on abstract,E5
 3940,Optimizing Vital Signs in Patients With Traumatic Brain Injury: Reinforcement Learning Algorithm Development and Validation,2025,OpenAlex; Semantic Scholar,0.0192,ineligible by classifier,
-3941,Asymptotic expansion for batched bandits,2023,OpenAlex; Semantic Scholar,0.292,excluded on abstract,E1
+3941,Asymptotic expansion for batched bandits,2023,OpenAlex; Semantic Scholar,0.292,included (second look),
 3942,Off-Policy Exploitability-Evaluation in Two-Player Zero-Sum Markov Games,2021,OpenAlex; Semantic Scholar,0.4765,excluded on abstract,E5
 3943,Task Selection Policies for Multitask Learning,2019,OpenAlex; Semantic Scholar,0.9756,excluded on abstract,E1
 3944,Distributionally Robust Policy Evaluation under General Covariate Shift in Contextual Bandits,2024,OpenAlex; Semantic Scholar,0.9748,included,
@@ -949,7 +949,7 @@ work,title,year,databases,classifier_score,decision,reason
 3948,Evaluable Language-Model Treatment Policies for Sepsis Resuscitation via Offline Value-Guided Selection,2026,OpenAlex; Semantic Scholar,0.3342,excluded on abstract,E5
 3949,Dynamic desire guidance model for personalized tourism marketing: design of intelligent agent system based on multi-agent reinforcement learning,2026,OpenAlex; Semantic Scholar,0.0454,ineligible by classifier,
 3950,SOPE: Spectrum of Off-Policy Estimators,2021,OpenAlex; Semantic Scholar,0.8925,excluded on abstract,E1
-3951,Event-Based Uplift Modeling for Electricity Demand Response Targeting with Carbon Optimization,2025,OpenAlex; Semantic Scholar,0.0397,ineligible by classifier,
+3951,Event-Based Uplift Modeling for Electricity Demand Response Targeting with Carbon Optimization,2025,OpenAlex; Semantic Scholar,0.0397,included (second look),
 3952,Learning to Optimize Feedback for One Million Students: Insights from Multi-Armed and Contextual Bandits in Large-Scale Online Tutoring,2025,OpenAlex; Semantic Scholar,0.6963,included,
 3953,Sequential Multimodal Evidence Optimization for Product Media Ranking in E-Commerce,2026,OpenAlex; Semantic Scholar,0.537,included,
 3954,Physics-Informed Causal MDPs for Sequential Constraint Repair in Engineering Simulation Pipelines,2026,OpenAlex; Semantic Scholar,0.3226,excluded on abstract,E5
@@ -961,7 +961,7 @@ work,title,year,databases,classifier_score,decision,reason
 3960,On the Design of KL-Regularized Policy Gradient Algorithms for LLM Reasoning,2026,OpenAlex; Semantic Scholar,0.1919,excluded on abstract,E1
 3961,Scalable and Robust Self-Learning for Skill Routing in Large-Scale Conversational AI Systems,2022,OpenAlex; Semantic Scholar,0.5383,included,
 3962,A decision analytics framework for critical care escalation using electronic health records,2026,OpenAlex,0.0909,ineligible by classifier,
-3963,Treatment-Effect-Based Versus Risk-Based Targeting of Care Management Outreach in Medicaid: A Retrospective Cohort Study with Machine Learning,2026,OpenAlex; Semantic Scholar,0.0835,ineligible by classifier,
+3963,Treatment-Effect-Based Versus Risk-Based Targeting of Care Management Outreach in Medicaid: A Retrospective Cohort Study with Machine Learning,2026,OpenAlex; Semantic Scholar,0.0835,included (second look),
 3964,Beyond Demand Estimation: Consumer Surplus Evaluation via Cumulative Propensity Weights,2026,OpenAlex; Semantic Scholar,0.7243,included,
 3965,Offline Evaluation and Optimization for Interactive Systems,2015,OpenAlex,0.9393,included,
 3966,Adaptive training load optimization for sprinters via offline reinforcement learning and multi-modal physiological feedback,2026,OpenAlex; Semantic Scholar,0.0112,ineligible by classifier,
@@ -1169,7 +1169,7 @@ work,title,year,databases,classifier_score,decision,reason
 4168,Data-Driven Offline Reinforcement Learning for Adaptive Flow-Rate Control of Phase Change Material Thermal Storage Systems,2026,OpenAlex; Semantic Scholar,0.0634,ineligible by classifier,
 4169,Pecan-Agent: Closed-Loop Industrial Shelling with MLLM-Guided Morphological Priors,2026,OpenAlex; Semantic Scholar,0.1985,excluded on abstract,E1
 4170,BOOTSTRAP-BASED INFERENCE FOR CUBE ROOT ASYMPTOTICS WITH HIGH-FREQUENCY-GENERATED REGRESSORS,2026,OpenAlex,0.0716,ineligible by classifier,
-4171,Risk-Averse Welfare Maximization via Marginal Treatment Effects,2026,OpenAlex; Semantic Scholar,0.1498,excluded on title,
+4171,Risk-Averse Welfare Maximization via Marginal Treatment Effects,2026,OpenAlex; Semantic Scholar,0.1498,included (second look),
 4172,NetPolicy-RL: network-informed offline reinforcement learning for pharmacogenomic drug prioritization,2026,OpenAlex,0.0026,ineligible by classifier,
 4173,"Paternalism, Autonomy, or Both? Experimental Evidence from Energy Saving Programs",2021,OpenAlex; Semantic Scholar,0.1316,excluded on title,
 4174,Prediction Under Interventions: Evaluation of Counterfactual Performance Using Longitudinal Observational Data,2024,OpenAlex; Semantic Scholar,0.7829,included,
@@ -2475,7 +2475,7 @@ work,title,year,databases,classifier_score,decision,reason
 5474,Parameter Estimation with BEAMS in the presence of biases and correlations,2011,Semantic Scholar,0.2559,excluded on abstract,E1
 5475,Technologies for Interoperable Internet of Medical Things Platforms to Manage Medical Emergencies in Home and Prehospital Care: Protocol for a Scoping Review,2022,Semantic Scholar,0.0249,ineligible by classifier,
 5476,Patient preferences and current practice for adults with steroid-resistant ulcerative colitis: POPSTER mixed-methods study.,2022,Semantic Scholar,0.015,ineligible by classifier,
-5477,Continuous Treatment Recommendation with Deep Survival Dose Response Function,2021,Semantic Scholar,0.1249,excluded on abstract,E1
+5477,Continuous Treatment Recommendation with Deep Survival Dose Response Function,2021,Semantic Scholar,0.1249,included (second look),
 5478,Reply to “The use of national datasets to evaluate outcomes for invasive lobular carcinoma”,2022,Semantic Scholar,0.0054,ineligible by classifier,
 5479,The cytogenetics reporting gap in AL amyloidosis: A systematic review of 171 studies,2026,Semantic Scholar,0.0092,ineligible by classifier,
 5480,"""No doctor ever asked me…so I thought it wasn't a valid concern"": endometriosis patients' perspectives of barriers and facilitators to sexual health communication in general practice.",2024,Semantic Scholar,0.0081,ineligible by classifier,
@@ -2640,11 +2640,11 @@ work,title,year,databases,classifier_score,decision,reason
 5639,Evaluation of a Fresh Fruits and Vegetables Prescription Program in Rural America.,2025,Semantic Scholar,0.0206,ineligible by classifier,
 5640,A Randomized Controlled Trial of Cognitive Debiasing Improves Assessment and Treatment Selection for Pediatric Bipolar Disorder,2016,Semantic Scholar,0.0829,ineligible by classifier,
 5641,775 The Effect of Anti-Seizure Medication Administration on Mortality and Early Post Traumatic Seizures In Critically Ill Older Adults With Traumatic Brain Injury,2023,Semantic Scholar,0.0086,ineligible by classifier,
-5642,Orthogonal double residual learning for optimal individualized treatment rules,2026,Semantic Scholar,0.1828,excluded on abstract,E1
+5642,Orthogonal double residual learning for optimal individualized treatment rules,2026,Semantic Scholar,0.1828,included (second look),
 5643,Off-Policy Evaluation and Learning of Multi-Action Recommendation Considering Unrecommended Action Rewards,2025,Semantic Scholar,0.9774,included,
 5644,Heartbeat: Questionable benefit of beta-blocker therapy more than one year after myocardial infarction in patients without heart failure or ventricular dysfunction,2023,Semantic Scholar,0.0084,ineligible by classifier,
 5645,"GESA: Graph-Enhanced Semantic Allocation for Generalized, Fair, and Explainable Candidate-Role Matching",2025,Semantic Scholar,0.0449,ineligible by classifier,
-5646,P-660 Finding the optimal starting dose of gonadotropins for an ovarian stimulation treatment through Machine Learning,2024,Semantic Scholar,0.128,excluded on abstract,E1
+5646,P-660 Finding the optimal starting dose of gonadotropins for an ovarian stimulation treatment through Machine Learning,2024,Semantic Scholar,0.128,included (second look),
 5647,Assessing the role of external beam radiation therapy in combination with brachytherapy vs. brachytherapy alone for unfavorable intermediate-risk prostate cancer,2022,Semantic Scholar,0.0162,ineligible by classifier,
 5648,Early versus delayed introduction of renin angiotensin aldosterone system inhibitors in cardiogenic shock,2023,Semantic Scholar,0.0106,ineligible by classifier,
 5649,Equality Engine: Fostering Critical Machine Learning Bias Literacy Through a Transformational Game,2025,Semantic Scholar,0.0654,ineligible by classifier,
@@ -2685,7 +2685,7 @@ work,title,year,databases,classifier_score,decision,reason
 5684,Personalized Transformer-based Ranking for e-Commerce at Yandex,2023,Semantic Scholar,0.6181,excluded on title,
 5685,The Influence of Cognitive Heuristics and Biases on Palliative Social Workers’ Support of Patient and Caregiver Decision Making: The Pulse Oximeter Buying Trend during the COVID-19 Pandemic,2021,Semantic Scholar,0.0483,ineligible by classifier,
 5686,The Influence of AI on Overconfidence Bias in Investment Decision-Making,2026,Semantic Scholar,0.0324,ineligible by classifier,
-5687,Statistical Inference for Continuous Action Bandits,2026,Semantic Scholar,0.5807,excluded on title,
+5687,Statistical Inference for Continuous Action Bandits,2026,Semantic Scholar,0.5807,included (second look),
 5688,Shifting paradigms: A collective and structural strategy for addressing healthcare inequity.,2024,Semantic Scholar,0.0594,ineligible by classifier,
 5689,A Unified Ethical Accountability Framework for Clinical AI,2026,Semantic Scholar,0.2095,excluded on title,
 5690,Calibration Matters: Tackling Maximization Bias in Large-scale Advertising Recommendation Systems,2022,Semantic Scholar,0.6546,excluded on title,
@@ -2709,7 +2709,7 @@ work,title,year,databases,classifier_score,decision,reason
 5708,PAD: Popularity-aware debiasing for high-value item recommendation,2025,Semantic Scholar,0.2818,excluded on title,
 5709,Management of Acute Wounds—Expert Panel Consensus Statement,2024,Semantic Scholar,0.0263,ineligible by classifier,
 5710,Do Mentioned Items Truly Matter? Enhancing Conversational Recommender Systems with Causal Intervention and Large Language Models,2025,Semantic Scholar,0.5669,excluded on abstract,E1
-5711,Backdoor Adjustment via Group Adaptation for Debiased Coupon Recommendations,2024,Semantic Scholar,0.7423,excluded on title,
+5711,Backdoor Adjustment via Group Adaptation for Debiased Coupon Recommendations,2024,Semantic Scholar,0.7423,included (second look),
 5712,Scientific and Methodological Foundations for Studying the Impact of Behavioral Finance on the Managerial Decision-Making Process,2025,Semantic Scholar,0.0245,ineligible by classifier,
 5713,Exploring and Mitigating Gender Bias in Recommender Systems with Explicit Feedback,2021,Semantic Scholar,0.8536,excluded on abstract,E1
 5714,Financial conflicts of interest among US physician authors of 2020 clinical practice guidelines: a cross-sectional study,2022,Semantic Scholar,0.0089,ineligible by classifier,
@@ -2828,7 +2828,7 @@ work,title,year,databases,classifier_score,decision,reason
 5827,Don't Contrast the Impossible: Region-Constrained Batching for Contrastive User Modeling on a Local Community Platform,2026,Semantic Scholar,0.5637,excluded on abstract,E1
 5828,Optimizing Generative Ranking Relevance via Reinforcement Learning in Xiaohongshu Search,2025,Semantic Scholar,0.3634,excluded on abstract,E5
 5829,OneVision: An End-to-End Generative Framework for Multi-view E-commerce Vision Search,2025,Semantic Scholar,0.2496,excluded on abstract,E1
-5830,On the Convergent Validity of Offline Evaluation Designs for Recommender Systems,2026,Semantic Scholar,0.9158,excluded on abstract,E1
+5830,On the Convergent Validity of Offline Evaluation Designs for Recommender Systems,2026,Semantic Scholar,0.9158,included (second look),
 5831,Recommendation with generative models,2026,Semantic Scholar,0.0809,ineligible by classifier,
 5832,Guiding the Recommender: Information-Aware Auto-Bidding for Content Promotion,2026,Semantic Scholar,0.2182,excluded on abstract,E1
 5833,Challenges of Multileaved Comparison in Practice: Lessons from NTCIR-13 OpenLiveQ Task,2018,Semantic Scholar,0.4794,excluded on abstract,E1
@@ -2852,7 +2852,7 @@ work,title,year,databases,classifier_score,decision,reason
 5851,Virtual Posters,2022,Semantic Scholar,0.0062,ineligible by classifier,
 5852,Evidence-Based Anticoagulation Decision Making for Atrial Fibrillation--How We Are Doing? (Maybe Not So Well?).,2016,Semantic Scholar,0.0479,ineligible by classifier,
 5853,2238. Estimating the impact of antibiotic exposure on antibiotic resistance in uncomplicated UTI using machine learning causal inference,2022,Semantic Scholar,0.041,ineligible by classifier,
-5854,L26/P-768 Personalized oocyte yield prediction: A causal machine learning model estimates outcomes for specific r-hFSH starting doses by correcting for dose selection bias,2026,Semantic Scholar,0.1609,excluded on abstract,E1
+5854,L26/P-768 Personalized oocyte yield prediction: A causal machine learning model estimates outcomes for specific r-hFSH starting doses by correcting for dose selection bias,2026,Semantic Scholar,0.1609,included (second look),
 5855,Identifying and Correcting Systematic Bias in Machine Learning-Based Causal Inference: An Application to the Effect of Opioid Use on Brain White Matter Integrity,2026,Semantic Scholar,0.1028,excluded on abstract,E1
 5856,"A big data-driven eHealth approach to prevent, detect, and reduce atherosclerotic cardiovascular disease burden",2022,Semantic Scholar,0.0717,ineligible by classifier,
 5857,Potential therapeutic targeting of inflammation in epidermolysis bullosa simplex,2019,Semantic Scholar,0.0157,ineligible by classifier,

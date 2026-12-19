@@ -1,6 +1,6 @@
-# Scopus searches still to run
+# Scopus searches that were not run
 
-Scopus needs a subscription, so a person must run these (VIT library access). Only reject inference has been exported so far.
+Scopus needs a subscription, so these were not run for this review; a reader with library access can run them. Only reject inference has been exported so far.
 
 1. Open scopus.com from the university network, choose **Advanced document search**.
 2. Paste one query, press Search, write the number of results next to it below.

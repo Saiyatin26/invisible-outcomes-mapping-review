@@ -1,14 +1,15 @@
 """Recomputes every headline number of version 11 from the released CSV files and checks that the manuscript states it.
 Independent of analysis_v11.py: reads only studies, screening, crosswalk and the list of all studies. Exit code 1 on any failure."""
 import csv,os,re,sys,glob,collections,math
-R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..')
-def first(*c):
-    for x in c:
-        if os.path.exists(os.path.join(R,x)): return os.path.join(R,x)
-    sys.exit('missing '+c[0])
+# Works in three layouts: working folder (data/), public repository or ESM_1 (data_v11/), team package (datasets/). Optional argument: the root folder.
+R=os.path.abspath(sys.argv[1] if len(sys.argv)>1 else os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
+def first(name):
+    for d in('data','data_v11','datasets','search/comparison','search_materials/comparison'):
+        if os.path.exists(os.path.join(R,d,name)): return os.path.join(R,d,name)
+    sys.exit(f'{name} not found under {R}. Give the root folder as argument: python qa_v11.py <folder>')
 rd=lambda p:list(csv.DictReader(open(p,encoding='utf-8-sig')))
-S=rd(first('data/studies_v11.csv','data_v11/studies_v11.csv')); C=rd(first('data/screening_v11.csv','data_v11/screening_v11.csv')); X=rd(first('search/comparison/dedup_crosswalk.csv','data_v11/dedup_crosswalk.csv')); ALL=rd(first('data/all_studies_v11.csv','data_v11/all_studies_v11.csv'))
-M=next((os.path.join(R,x) for x in('manuscript','manuscript_anonymised/latex_source') if os.path.exists(os.path.join(R,x))),None)
+S=rd(first('studies_v11.csv')); C=rd(first('screening_v11.csv')); X=rd(first('dedup_crosswalk.csv')); ALL=rd(first('all_studies_v11.csv'))
+M=next((os.path.join(R,x) for x in('manuscript','manuscript/latex_source','manuscript_anonymised/latex_source') if os.path.exists(os.path.join(R,x,'main.tex')) or os.path.exists(os.path.join(R,x,'sec3_methodology.tex'))),None)
 if not M: print('Manuscript source not found: values are recomputed and printed, text checks are skipped.')
 T={os.path.basename(f):open(f,encoding='utf-8').read() for f in glob.glob(M+'/*.tex')} if M else {}
 norm=lambda s:re.sub(r'\s+',' ',s.replace('$','').replace('\\,','').replace('{','').replace('}','').replace('\\%','%').replace('~',' ').replace('--','-'))
@@ -34,7 +35,7 @@ print('     ',dict(rec),'works',len(W),'decisions',dict(d),'origin',dict(orig))
 tot=len(X); ncl=sum(v for k,v in d.items() if 'classifier' in k); nti=d['excluded on title']; nab=d['excluded on abstract']; inc2=sum(v for k,v in d.items() if k.startswith('included')); ex2=ncl+nti+nab
 n2=ex2+inc2; n1=len(W)-n2; r1=orig['v10.1']; rev=n-r1-inc2; ex1=n1-r1-rev
 chk('flow adds up',ex1+ex2+n==len(W),f'{n1}+{n2}')
-says('flow',f'n={tot//1000} {tot%1000}' if f'n={tot//1000} {tot%1000}' in body else f'n={tot}',f'OpenAlex {rec["OpenAlex"]}',f'Semantic Scholar {rec["Semantic Scholar"]}',f'Scopus (one topic) {rec["Scopus"]}',f'removed n={tot-len(W)}',f'n={len(W)}',f'Excluded n={ex1+ex2}',f'first round {ex1}',f'second round {ex2} (classifier {ncl}, title {nti}, abstract {nab})',f'First round ({n1} works)',f'Second round ({n2} works)',f'{r1} from the first round, {inc2} from the second and {rev} reversed',f'The remaining {inc2} were included',f'{n-r1} further studies')
+says('flow',f'n={tot//1000} {tot%1000}' if f'n={tot//1000} {tot%1000}' in body else f'n={tot}',f'OpenAlex {rec["OpenAlex"]}',f'Semantic Scholar {rec["Semantic Scholar"]}',f'Scopus (one topic) {rec["Scopus"]}',f'removed n={tot-len(W)}',f'n={len(W)}',f'Excluded n={ex1+ex2}',f'first round {ex1}',f'second round {ex2} (classifier {ncl}, title {nti}, abstract {nab})',f'First round ({n1} works)',f'Second round ({n2} works)',f'{r1} from the first round, {inc2} from the second and {rev} reversed',f'In total {inc2} works of the second round were included',f'{n-r1} further studies')
 # 3. totals and shares
 extra=[a for a in ALL if a['in_database_set']=='no']; rt=collections.Counter(a['route'] for a in extra)
 chk('list of all studies = database + other',len(ALL)==n+len(extra)); chk('other routes',True,dict(rt))
@@ -60,7 +61,8 @@ u=set().union(*q2.values()); ue=u&ids; only=(q2['Scopus']-q2['OpenAlex']-q2['Sem
 says('same-query comparison',f'({len(u)} works, {len(ue)} coded)',f'{len(only)} of {len(ue)} coded studies'); M and chk('Table 3 lower block',f'Coded studies found & {len(q2["OpenAlex"]&ids)} & {len(q2["Semantic Scholar"]&ids)} & {len(q2["Scopus"]&ids)}' in body)
 # 5. text hygiene
 if not M: print(f'\n{sum(res)} of {len(res)} data checks passed'); sys.exit(not all(res))
-stale={'681':r'(?<![\d.,])681(?!\d)','904':r'(?<![\d.,])904(?!\d)','3204':r'3\s?,?204','Systematic Mapping':'Systematic Mapping Review','approval claim':'All authors (have )?(read and )?approved','placeholder':r'TODO|TBD|XXX|\?\?|\[ADD','old interval':r'4\.2--34\.2'}
+stale={'681':r'(?<![\d.,])681(?!\d)','904':r'(?<![\d.,])904(?!\d)','3204':r'3\s?,?204','Systematic Mapping':'Systematic Mapping Review','placeholder':r'TODO|TBD|XXX|\?\?|\[ADD','old interval':r'4\.2--34\.2'}
+ap=[f for f,v in T.items() for _ in re.findall('All authors (?:have )?(?:read and )?approved',v)]; chk('approval statement once, in the declarations',ap==['declarations.tex'],ap)
 for k,p in stale.items():
     h=[f for f,v in T.items() if f!='references.tex' and re.search(p,v)]; chk('no stale text: '+k,not h,h)
 t4=T['sec4_existing_reviews.tex']; t4=t4[t4.index('begin{longtable'):t4.index('end{longtable')]; rk=[k.strip() for l in t4.split('\n') if l.startswith('\\citet') and len(l.split(' & '))>3 for m in re.findall(r'\\citet\{([^}]+)\}',l.split(' & ')[0]) for k in m.split(',')]
@@ -68,4 +70,11 @@ chk('reviews table: no review twice, count stated',len(rk)==len(set(rk)) and f'l
 ab=re.search(r'begin\{abstract\}(.*?)\\end\{abstract\}',T['main.tex'],re.S)[1].replace('\\noindent','').split(); chk('abstract 150-250 words',150<=len(ab)<=250,len(ab))
 lab=set(re.findall(r'\\label\{([^}]+)\}',' '.join(T.values()))); ref=set(re.findall(r'\\(?:eq)?ref\{([^}]+)\}',' '.join(T.values()))); chk('all cross-references defined',ref<=lab,sorted(ref-lab)); chk('every figure and table is cited',all(l in ref for l in lab if l[:3] in('fig','tab')),[l for l in lab if l[:3] in('fig','tab') and l not in ref])
 cit={k.strip() for m in re.findall(r'\\cite[a-z]*\*?(?:\[[^\]]*\])*\{([^}]*)\}',' '.join(T.values())) for k in m.split(',')}; bib=set(re.findall(r'\\bibitem\[.*?\]\{([^}]+)\}\n',T['references.tex'])); chk('citations = reference list',cit==bib,f'{len(cit)} cited, {len(bib)} listed')
+# 6. the separate flow-diagram file (used by the Word version and by the journal) must show the same numbers as the text
+import shutil,subprocess,tempfile
+if shutil.which('pdftotext') and os.path.exists(os.path.join(M,'Fig3.pdf')):
+    TF=os.path.join(tempfile.mkdtemp(),'f.pdf'); shutil.copy(os.path.join(M,'Fig3.pdf'),TF)   # short path: pdftotext fails on long Windows paths
+    g=set(re.findall(r'\d+',re.sub(r'(?<=\d)[\s\u2009]+(?=\d{3}\b)','',subprocess.run(['pdftotext','-raw',TF,'-'],capture_output=True).stdout.decode('utf-8','ignore')))); need={str(v) for v in(tot,tot-len(W),len(W),ex1+ex2,ex1,ex2,ncl,nti,nab,n,len(ALL),len(extra),*rec.values())}
+    chk('Fig3.pdf shows the current flow numbers',need<=g,sorted(need-g))
+else: print('SKIP Fig3.pdf check (pdftotext or the figure is missing)')
 print(f'\n{sum(res)} of {len(res)} checks passed'); sys.exit(not all(res))

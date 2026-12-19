@@ -1,0 +1,375 @@
+[
+ {
+  "key": "aminian2022semi",
+  "title": "Semi-supervised Batch Learning From Logged Data",
+  "hits": [
+   [
+    "OpenReview: ICLR 2024 Conference Withdrawn Submission",
+    "None",
+    "https://openreview.net/forum?id=OWpp0TjdTt"
+   ]
+  ],
+  "errors": []
+ },
+ {
+  "key": "amrani2026reject",
+  "title": "Reject Inference in P2P Lending Credit Scoring: A Semi-Supervised Logistic–CEM Approach",
+  "hits": [],
+  "errors": []
+ },
+ {
+  "key": "bai2024intope",
+  "title": "IntOPE: Off-Policy Evaluation in the Presence of Interference",
+  "hits": [
+   [
+    "OpenReview: CoRR 2024",
+    "None",
+    "https://openreview.net/forum?id=ft0qfybnAj"
+   ]
+  ],
+  "errors": []
+ },
+ {
+  "key": "buchholz2022off",
+  "title": "Off-policy evaluation for learning-to-rank via interpolating the item-position model and the position-based model",
+  "hits": [],
+  "errors": []
+ },
+ {
+  "key": "choi2026amortized",
+  "title": "Amortized Off-Policy Evaluation for LLMs",
+  "hits": [],
+  "errors": []
+ },
+ {
+  "key": "dearteaga2018learning",
+  "title": "Learning under selective labels in the presence of expert consistency",
+  "hits": [
+   [
+    "OpenReview: CoRR 2018",
+    "None",
+    "https://openreview.net/forum?id=ZQ9hnYnu5Y"
+   ]
+  ],
+  "errors": []
+ },
+ {
+  "key": "douglas2026logging",
+  "title": "Logging Policy Design for Off-Policy Evaluation",
+  "hits": [],
+  "errors": []
+ },
+ {
+  "key": "felicioni2024automated",
+  "title": "Automated Off-Policy Estimator Selection via Supervised Learning",
+  "hits": [
+   [
+    "IRIS Politecnico di Milano",
+    "2024",
+    "http://arxiv.org/abs/2406.18022v2"
+   ]
+  ],
+  "errors": []
+ },
+ {
+  "key": "fybish2026predictions",
+  "title": "When Predictions Shape Reality: A Socio-Technical Synthesis of Performative Predictions in Machine Learning",
+  "hits": [],
+  "errors": []
+ },
+ {
+  "key": "hu2023inclusive",
+  "title": "Inclusive FinTech Lending via Contrastive Learning and Domain Adaptation",
+  "hits": [
+   [
+    "OpenReview: CoRR 2023",
+    "None",
+    "https://openreview.net/forum?id=Bc8hIrJ6SH"
+   ]
+  ],
+  "errors": []
+ },
+ {
+  "key": "jeong2026label",
+  "title": "The Label Is Not the Disease: Recognition Delay in Diagnosis Codes and Its Cost to EHR Case Finding",
+  "hits": [],
+  "errors": []
+ },
+ {
+  "key": "jeunen2023offline",
+  "title": "Offline Recommender System Evaluation under Unobserved Confounding",
+  "hits": [],
+  "errors": []
+ },
+ {
+  "key": "jeunen2019overview",
+  "title": "Learning from bandit feedback: An overview of the state-of-the-art",
+  "hits": [],
+  "errors": []
+ },
+ {
+  "key": "kato2023automatic",
+  "title": "Automatic Debiased Learning from Positive, Unlabeled, and Exposure Data",
+  "hits": [],
+  "errors": []
+ },
+ {
+  "key": "lee2022off",
+  "title": "Off-Policy Evaluation in Embedded Spaces",
+  "hits": [],
+  "errors": []
+ },
+ {
+  "key": "lee2026offline",
+  "title": "When Offline Evaluation Misleads: A Diagnostic Protocol for Reward and Policy Selection in Delayed-Feedback Contextual Bandits",
+  "hits": [],
+  "errors": []
+ },
+ {
+  "key": "lefortier2016large",
+  "title": "Large-scale Validation of Counterfactual Learning Methods: A Test-Bed",
+  "hits": [],
+  "errors": []
+ },
+ {
+  "key": "li2026you",
+  "title": "When Can You Trust Offline Evaluation of Equal-Cost Top-k Allocation? A Controlled, Reproducible Benchmark and Practitioner's Guide",
+  "hits": [],
+  "errors": []
+ },
+ {
+  "key": "liu2026identification",
+  "title": "Identification and Inference for Algorithmic Frontiers with Selective Labels",
+  "hits": [],
+  "errors": []
+ },
+ {
+  "key": "malmir2026ips",
+  "title": "Beyond IPS: Reliable Counterfactual Evaluation in Multi-Stage Ad Systems without Logged Propensities",
+  "hits": [],
+  "errors": []
+ },
+ {
+  "key": "mansouri2026hidden",
+  "title": "Hidden Tails: Certifying Tail-Risk Claims under Selective Labels",
+  "hits": [
+   [
+    "OpenReview: NeurIPS 2026 poster",
+    "None",
+    "https://openreview.net/forum?id=FnMwOr3VoG"
+   ]
+  ],
+  "errors": []
+ },
+ {
+  "key": "mishler2022fair",
+  "title": "Fair When Trained, Unfair When Deployed: Observable Fairness Measures are Unstable in Performative Prediction Settings",
+  "hits": [],
+  "errors": []
+ },
+ {
+  "key": "mykhaylov2019three",
+  "title": "Three Methods for Training on Bandit Feedback",
+  "hits": [],
+  "errors": []
+ },
+ {
+  "key": "narita2022off",
+  "title": "Off-policy Evaluation with General Logging Policies: Implementation at Mercari",
+  "hits": [
+   [
+    "RePEc: Research Papers in Economics",
+    "2022",
+    "https://www.rieti.go.jp/jp/publications/dp/22e097.pdf"
+   ]
+  ],
+  "errors": []
+ },
+ {
+  "key": "pombal2022prisoners",
+  "title": "Prisoners of Their Own Devices: How Models Induce Data Bias in Performative Prediction",
+  "hits": [],
+  "errors": []
+ },
+ {
+  "key": "prado2026jubilee",
+  "title": "JUBILEE: A Benchmark Environment for Off-Policy Evaluation in Debt Collections",
+  "hits": [],
+  "errors": []
+ },
+ {
+  "key": "rateike2026algorithmic",
+  "title": "Algorithmic Fairness Over Time: Advances & Prospects",
+  "hits": [],
+  "errors": []
+ },
+ {
+  "key": "ribeiro2025balancing",
+  "title": "Balancing Performance and Reject Inclusion: A Novel Confident Inlier Extrapolation Framework for Credit Scoring",
+  "hits": [],
+  "errors": []
+ },
+ {
+  "key": "saito2021open",
+  "title": "Open Bandit Dataset and pipeline: Towards realistic and reproducible off-policy evaluation",
+  "hits": [],
+  "errors": []
+ },
+ {
+  "key": "schubert2026target",
+  "title": "Target Recoverability under Selective Labels: A Failure Mode in ECG-Based Acute Coronary Syndrome Prediction",
+  "hits": [
+   [
+    "Lund University Publications (Lund University)",
+    "2026",
+    "https://lup.lub.lu.se/record/80c89d2d-ddd2-468f-b25b-47f25f8236e4"
+   ]
+  ],
+  "errors": []
+ },
+ {
+  "key": "steging2026confronting",
+  "title": "Confronting Label Indeterminacy in Automated Bail Decisions",
+  "hits": [
+   [
+    "OpenReview: CoRR 2026",
+    "None",
+    "https://openreview.net/forum?id=mYGXIdc3CF"
+   ]
+  ],
+  "errors": []
+ },
+ {
+  "key": "stoecker2025bias",
+  "title": "Bias Mitigation for AI-Feedback Loops in Recommender Systems: A Systematic Literature Review and Taxonomy",
+  "hits": [
+   [
+    "Fraunhofer-Publica (Fraunhofer-Gesellschaft)",
+    "2025",
+    "https://doi.org/10.24406/publica-7220"
+   ],
+   [
+    "Fraunhofer-Publica (Fraunhofer-Gesellschaft)",
+    "2025",
+    "https://publica.fraunhofer.de/handle/publica/503936"
+   ],
+   [
+    "OpenReview: CoRR 2025",
+    "None",
+    "https://openreview.net/forum?id=Y880aWLUHR"
+   ]
+  ],
+  "errors": []
+ },
+ {
+  "key": "su2019doubly",
+  "title": "Doubly robust off-policy evaluation with shrinkage",
+  "hits": [
+   [
+    "International Conference on Machine Learning",
+    "2020",
+    "http://proceedings.mlr.press/v119/su20a/su20a.pdf"
+   ],
+   [
+    "International Conference on Machine Learning",
+    "2020",
+    "https://proceedings.mlr.press/v119/su20a.html"
+   ]
+  ],
+  "errors": []
+ },
+ {
+  "key": "sun2023off",
+  "title": "When is Off-Policy Evaluation (Reward Modeling) Useful in Contextual Bandits? A Data-Centric Perspective",
+  "hits": [
+   [
+    "OpenReview: Accepted by DMLR",
+    "None",
+    "https://openreview.net/forum?id=wg5y4AK6l7"
+   ]
+  ],
+  "errors": []
+ },
+ {
+  "key": "tamano2025dolce",
+  "title": "DOLCE: Decomposing Off-Policy Evaluation/Learning into Lagged and Current Effects",
+  "hits": [],
+  "errors": []
+ },
+ {
+  "key": "ulichney2026training",
+  "title": "Beyond the Training Distribution: Evaluating Predictions Under Distribution Shift and Selection Bias",
+  "hits": [
+   [
+    "OpenReview: NeurIPS 2026 poster",
+    "None",
+    "https://openreview.net/forum?id=tZ71MZ096G"
+   ]
+  ],
+  "errors": []
+ },
+ {
+  "key": "valdrighi2026performative",
+  "title": "Performative Prediction with Selective Labels",
+  "hits": [
+   [
+    "OpenReview: NeurIPS 2026 poster",
+    "None",
+    "https://openreview.net/forum?id=4KuDZUSGv3"
+   ]
+  ],
+  "errors": []
+ },
+ {
+  "key": "wei2025learning",
+  "title": "Learning to Route LLMs from Bandit Feedback: One Policy, Many Trade-offs",
+  "hits": [
+   [
+    "OpenReview: CoRR 2025",
+    "None",
+    "https://openreview.net/forum?id=cjDYrX7xOL"
+   ],
+   [
+    "OpenReview: Submitted to ICLR 2026",
+    "None",
+    "https://openreview.net/forum?id=rEZaxj5Do4"
+   ]
+  ],
+  "errors": []
+ },
+ {
+  "key": "xiang2026budgeted",
+  "title": "Budgeted Multi-Source Counterfactual Annotation for Off-Policy Evaluation",
+  "hits": [
+   [
+    "OpenReview: NeurIPS 2026 poster",
+    "None",
+    "https://openreview.net/forum?id=446GKdY1L2"
+   ]
+  ],
+  "errors": []
+ },
+ {
+  "key": "yang2024generalization",
+  "title": "Generalization Error Bounds for Learning under Censored Feedback",
+  "hits": [
+   [
+    "OpenReview: Rejected by TMLR",
+    "None",
+    "https://openreview.net/forum?id=rvoOttpqpY"
+   ],
+   [
+    "OpenReview: Rejected by TMLR",
+    "None",
+    "https://openreview.net/forum?id=sPNQ355sY1"
+   ]
+  ],
+  "errors": []
+ },
+ {
+  "key": "zhu2023causal",
+  "title": "Causal Inference in Recommender Systems: A Survey of Strategies for Bias Mitigation, Explanation, and Generalization",
+  "hits": [],
+  "errors": []
+ }
+]

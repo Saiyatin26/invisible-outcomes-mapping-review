@@ -15,5 +15,6 @@
 - The queries in `scripts_v11/strategy.py` were run in OpenAlex (expansion terms) and Semantic Scholar (all terms); each run is in `data_v11/search_logs/`. Scopus was exported once (16 December 2026) for the reject-inference query only. The remaining Scopus queries are written out but have not been run.
 - 10,868 records became 5,757 works; `data_v11/dedup_crosswalk.csv` maps each record to its work. Scopus rows hold identifiers only.
 - `screening_v11.csv` gives the decision for each of the 3,016 works of the second round. The decisions were made by a classifier and an AI assistant; no person has checked them.
+- On 19 December 2026 excluded works whose abstract names a selective-observation term were read again (`scripts_v11/scan_excluded.py`); 22 wrong exclusions were corrected (`included (second look)`).
 - Five exclusions of the first round were reversed, one study counted twice was merged, and eleven works were merged as further versions of included studies. An earlier statement about recall of foundational works (10 of 28) could not be reproduced and was replaced by a check against 40 listed works.
 - The analysis files were not registered in advance; terms were added after the first results were known.
