@@ -1,6 +1,6 @@
 \section{A two-axis taxonomy}\label{sec:framework}
 
-We classify each study along two axes. Axis A describes \emph{how} the decision hides outcomes. Axis B describes \emph{what must be assumed} for the hidden quantity to be recovered. The technique, or method family, is a third and subordinate attribute. Fig.~\ref{fig:taxonomy} summarises the taxonomy.
+We classify each study along two axes. Axis A describes \emph{how} the decision hides outcomes. Axis B describes \emph{what must be assumed} for the hidden quantity to be recovered. The two axes have different uses. Axis A is a coding scheme, which two coders applied consistently to abstracts. Axis B is a conceptual tool for choosing and comparing methods. Abstracts rarely state assumptions, coders agreed on them only moderately ($\kappa=0.41$; Section~\ref{sec:verification}), and we therefore report no counts of it. The technique, or method family, is a third and subordinate attribute. Fig.~\ref{fig:taxonomy} summarises the taxonomy.
 
 \begin{figure}[!tbp]
 \centering
@@ -46,6 +46,24 @@ We classify each study along two axes. Axis A describes \emph{how} the decision 
 
 \subsection{Axis B: identifying assumptions}\label{sec:axisB}
 
+\begin{table}[!tbp]
+\centering
+\caption{Identifying-assumption categories (axis B): what each assumes and how it can be checked. Rules for coding them are in the codebook (Online Resource~3)}
+\label{tab:assumptions}
+\footnotesize
+\begin{tabularx}{\textwidth}{L{3.6cm} Y Y}
+\toprule
+Category & Assumption & Testability and verification \\
+\midrule
+B1 Ignorability given covariates & Outcomes are independent of the decision given recorded covariates; propensity or outcome model estimated & Untestable from selected data; can only be probed with auxiliary data or sensitivity analysis \\
+B2 Known or logged propensities & Logging policy stochastic and its action probabilities recorded & Verifiable from logging records; positivity can be checked directly \\
+B3 Parametric MNAR or selection model & Selection and outcome modelled jointly with distributional or exclusion assumptions & Rests on functional form or an exclusion restriction; partly testable only with instruments \\
+B4 Unobserved confounding allowed & Results valid under bounded or arbitrary unobserved confounding & Weakest assumption; conclusions are intervals whose width shows the dependence on assumptions \\
+B5 Auxiliary data, exploration or natural experiment & Identification from data collected or found outside the selected sample & Secured by design if the auxiliary data are representative and the assignment is as good as random \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
 \textbf{B1 Ignorability given covariates.} The decision depends on the outcome only through recorded covariates, and the propensity or outcome model is estimated from data. Reweighting in reject inference \citep{banasik2007reject} and propensity-based recommender debiasing with estimated propensities \citep{schnabel2016recommendations,saito2020unbiased} require it for unbiasedness. Imputation and semi-supervised labelling \citep{li2017reject} require it, or a comparable assumption, if the predicted labels are to be valid for the unlabelled units, although such studies often do not say so. It is convenient, but it cannot be verified from the selected data: if decision-makers use unrecorded information, B1 fails silently.
 
 \textbf{B2 Known or logged propensities.} The logging policy is stochastic and its action probabilities are recorded, so ignorability holds by design and the propensity need not be estimated \citep{li2011unbiased,swaminathan2015batch,dudik2014doubly}. B2 is the standard assumption for OPE in online platforms. Its practical weakness is \emph{support}: deterministic or near-deterministic production policies yield extreme or undefined weights \citep{narita2022off,su2019doubly}.
@@ -53,43 +71,6 @@ We classify each study along two axes. Axis A describes \emph{how} the decision 
 \textbf{B3 Parametric MNAR or selection model.} The selection mechanism and the outcome are modelled jointly, allowing selection on unobservables at the price of distributional or exclusion assumptions. Examples are Heckman-type models \citep{heckman1979sample,boyes1989econometric,meng1985cost}, joint models of rating and missingness \citep{marlin2009collaborative}, nonignorable reject inference \citep{bucker2013reject} and joint multi-task models of exposure and outcome \citep{liu2022rmt,xu2024learning}. A related route uses a \emph{shadow variable}, which is associated with the outcome but, given the covariates and the outcome, independent of the missingness process \citep{miao2016varieties}.
 
 \textbf{B4 Unobserved confounding allowed.} Methods derive bounds, sensitivity analyses or robust guarantees that remain valid when decisions depend on unrecorded information, accepting partial rather than point identification \citep{manski1989anatomy,rambachan2026robust,ding2022addressing}. They build on older sensitivity analyses for observational studies, which bound how far hidden bias could change treatment assignment \citep{rosenbaum2002observational,tan2006distributional} or report how strong a confounder would have to be to explain an estimate away \citep{vanderweele2017sensitivity}.
-
-\textbf{B5 Auxiliary data or exploration.} Identification is obtained by changing the data. Options include a randomised subset (``uniform data'') \citep{wang2021combating,gao2022kuairand,li2023balancing}, expert-consistency signals or annotations \citep{dearteaga2018learning,dearteaga2025leveraging,xiang2026budgeted}, external records such as credit-bureau data on rejected applicants \citep{barakova2013sample}, or deliberate exploration that labels otherwise unobserved units \citep{kilbertus2020fair,bechavod2019equal,yang2026adaptive}. B5 also covers natural experiments in the decision process, such as quasi-random assignment of cases to decision-makers who differ in leniency \citep{lakkaraju2017selective,kleinberg2017human}, a design also used in the economics of bail decisions \citep{dobbie2018effects,arnold2018racial,arnold2022measuring}; these designs resemble instrumental-variable strategies, with leniency acting as the source of exogenous variation, and their validity rests on as-good-as-random assignment rather than on covariates.
-
-The five categories are best read as alternative identification strategies rather than as rungs of a ladder, because they differ along two separate dimensions (Table~\ref{tab:assumptions}). The first is \emph{testability}. B1 and B3 cannot be tested from the selected data alone: B1 assumes away unrecorded information, and B3 replaces that assumption with a parametric or exclusion assumption that is no easier to check. Like B4, B3 allows selection on unobservables, but, unlike B4, it buys point identification with a modelling assumption. The second dimension is whether the assumption is \emph{secured by design}: B2 holds when the logging policy was randomised and recorded, and B5 holds when auxiliary randomised, expert or external data, or a natural experiment, are available. B4 asks the least of the data but delivers intervals that may be wide. Choosing among these strategies therefore trades point identification and statistical efficiency against credibility and data-collection cost (exploration regret, randomisation, expert time).
-
-The B1--B5 categories are best understood as dominant identification strategies rather than mutually exclusive mathematical conditions. In practice, methods may combine them: logged randomisation probabilities (B2) can coexist with covariate-based adjustment (B1); a selection model (B3) may be accompanied by sensitivity analysis or bounds (B4); and an observational method may be anchored by an auxiliary randomised or expert-labelled subset (B5). Axis B is therefore a conceptual device for comparing methods, not a validated classification of studies: two coders agreed on it only moderately ($\kappa=0.41$), abstracts rarely state assumptions, and we report no counts of it as findings.
-
-\emph{Are the two axes distinct?} They are distinct questions but not statistically independent. The clearest overlap is between A2 and B2: bandit feedback is usually logged by a policy whose action probabilities are known, so a study of A2 will often satisfy B2 by construction. The axes still separate in both directions. Within A2, a study may need ignorability because propensities were not logged \citep{malmir2026ips}, allow unobserved confounding \citep{kallus2018confounding}, or rely on exploration \citep{li2010contextual}. Within A3, exposure probabilities can be known when the system randomised them \citep{gao2022kuairand}. Axis A asks which outcomes are hidden; axis B asks why they can be recovered, and the same mechanism can be paired with different answers. Because some pairings are nearly definitional, we do not interpret the association between the axes as an empirical discovery (Section~\ref{sec:synthesis}).
-
-\begin{table}[!tbp]
-\centering
-\caption{Identifying-assumption categories (axis B): definition, the evidence required to assign the code from a title and abstract, and how the assumption can be checked}
-\label{tab:assumptions}
-\footnotesize
-\begin{tabularx}{\textwidth}{L{2.4cm} Y Y Y}
-\toprule
-Category & Definition & Coding evidence (title and abstract) & Testability and verification \\
-\midrule
-B1 Ignorability given covariates & Outcomes are independent of the decision given recorded covariates; propensity or outcome model estimated & Ignorability, MAR or an equivalent condition is stated; or the method weights by estimated propensities, is doubly robust, or trains on predicted outcomes. Not assigned merely because nothing else is mentioned & Untestable from selected data; can only be probed with auxiliary data or sensitivity analysis \\
-B2 Known or logged propensities & Logging policy stochastic and its action probabilities recorded & Logged propensities, randomised logging policy, or known behaviour policy stated & Verifiable from logging records; positivity can be checked directly \\
-B3 Parametric MNAR or selection model & Selection and outcome modelled jointly with distributional or exclusion assumptions & Heckman-type, bivariate probit, joint missingness or entire-space selection model & Identification rests on functional form or exclusion restriction; partly testable only with instruments \\
-B4 Unobserved confounding allowed & Results valid under bounded or arbitrary unobserved confounding & Bounds, partial identification, sensitivity analysis or worst-case guarantees under confounding & Weakest assumption; conclusions are intervals whose width shows the dependence on assumptions \\
-B5 Auxiliary data, exploration or natural experiment & Identification from data collected or found outside the selected sample & Randomised (uniform) subsets, expert labels, external records, exploration, or quasi-random assignment to decision-makers & Secured by design if the auxiliary data are representative and the assignment is as good as random \\
-\midrule
-Not reported/unclear & The method is described, but neither an assumption nor an estimator that implies one & For example entire-space multi-task models, representation learning or problem analyses without further detail; also outcome models known only from a title & -- \\
-Not determinable & No assumption applies or the method class cannot be identified & Reviews, position papers, purely descriptive studies & -- \\
-\bottomrule
-\end{tabularx}
-\end{table}
-
-Because the choice among these strategies is seldom made explicit in abstracts, we also recorded how each code was obtained (Section~\ref{sec:extraction}).
-
-\subsection{Method families}\label{sec:families}
-
-The coding scheme has eleven method categories: ten method families (M1--M10) and a residual category M0 for studies whose primary contribution is the analysis or characterisation of the problem rather than a new estimator or learning method; reviews are coded R and excluded from the method counts. Table~\ref{tab:families} defines the categories; Table~\ref{tab:estimators} compares the main estimators by assumption, data requirement and failure mode; and Table~\ref{tab:a2a3problems} organises the two largest literatures by technical problem. They are discussed in detail, by mechanism, in Section~\ref{sec:methods}.
-
-\emph{Augmentation in reject inference} needs a note, because the word names two techniques. In the form studied by \citet{banasik2007reject}, accepted applicants are reweighted by the inverse of their estimated acceptance probability; no label is created for rejected applicants, so this is reweighting (M1). In \emph{fuzzy augmentation}, rejected applicants are added to the training data with inferred, weighted labels, which is outcome modelling (M2). We coded the technique that a study implements, not the word it uses. Studies that compare both were coded by the method they propose, or as evaluation methodology (M9) when they propose none; the ambiguous cases are listed in Online Resource~3.
 
 \begin{table}[!tbp]
 \centering
@@ -115,9 +96,19 @@ M10 Distributionally robust, pessimistic & B2 & Optimise a worst-case or lower-c
 \end{tabularx}
 \end{table}
 
+\textbf{B5 Auxiliary data or exploration.} Identification is obtained by changing the data. Options include a randomised subset (``uniform data'') \citep{wang2021combating,gao2022kuairand,li2023balancing}, expert-consistency signals or annotations \citep{dearteaga2018learning,dearteaga2025leveraging,xiang2026budgeted}, external records such as credit-bureau data on rejected applicants \citep{barakova2013sample}, or deliberate exploration that labels otherwise unobserved units \citep{kilbertus2020fair,bechavod2019equal,yang2026adaptive}. B5 also covers natural experiments in the decision process, such as quasi-random assignment of cases to decision-makers who differ in leniency \citep{lakkaraju2017selective,kleinberg2017human}, a design also used in the economics of bail decisions \citep{dobbie2018effects,arnold2018racial,arnold2022measuring}; these designs resemble instrumental-variable strategies, with leniency acting as the source of exogenous variation, and their validity rests on as-good-as-random assignment rather than on covariates.
 
-\FloatBarrier
-\begingroup
+The five categories are alternative strategies and not rungs of a ladder (Table~\ref{tab:assumptions}). They differ in \emph{testability}: B1 assumes away unrecorded information, B3 replaces that assumption with a parametric or exclusion assumption, and neither can be tested from the selected data alone. They also differ in whether the assumption is \emph{secured by design}: B2 holds when the logging policy was randomised and recorded, and B5 when randomised, expert or external data, or a natural experiment, are available. B4 asks least of the data but delivers intervals that may be wide. Choosing among them trades point identification and efficiency against credibility and the cost of collecting data. Methods can also combine strategies, for example logged propensities with covariate adjustment, or a selection model with a sensitivity analysis.
+
+\emph{Are the two axes distinct?} They ask different questions, which outcomes are hidden and why they can be recovered, but some pairings are nearly definitional. Bandit feedback (A2) is usually logged by a policy whose action probabilities are known, so it often satisfies B2 by construction. Still, a study of A2 may need ignorability because propensities were not logged \citep{malmir2026ips}, allow unobserved confounding \citep{kallus2018confounding} or rely on exploration \citep{li2010contextual}, and within A3 exposure probabilities are known when the system randomised them \citep{gao2022kuairand}.
+
+\subsection{Method families}\label{sec:families}
+
+We distinguish ten method families (M1--M10) and a category M0 for studies that analyse the problem without proposing an estimator (Table~\ref{tab:families}). Table~\ref{tab:estimators} compares the main estimators by assumption, data requirement and failure mode.
+
+The word \emph{augmentation} in reject inference names two techniques. In the form studied by \citet{banasik2007reject}, accepted applicants are reweighted by the inverse of their estimated acceptance probability, which is reweighting (M1). In \emph{fuzzy augmentation}, rejected applicants are added with inferred, weighted labels, which is outcome modelling (M2).
+
+\begingroup\singlespacing
 \footnotesize
 \setlength{\tabcolsep}{3pt}
 \begin{longtable}{L{2.3cm} L{2.6cm} L{2.8cm} L{2.1cm} L{2.0cm} L{3.5cm}}

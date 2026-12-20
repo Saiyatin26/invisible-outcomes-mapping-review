@@ -1,5 +1,25 @@
 \section{Application domains}\label{sec:applications}
 
-Table~S1 (Online Resource~4) summarises the application domains represented in the reviewed literature, the form the decision takes, the outcome that is hidden and the main practical difficulty. The domains differ in who controls the logging policy, and this decides which identifying assumptions are available to them. Digital platforms (recommendation, search, advertising and, increasingly, LLM services) can satisfy B2 or B5 by design, because they can log their own decision probabilities and randomise exposure; they have accordingly produced most of the estimator innovation and the public benchmarks (Table~\ref{tab:evalresources}). In credit and lending, criminal justice and healthcare, the decision is made or shaped by people who may act on information that is not recorded, and randomisation is restricted, so these domains depend on B1, B3 or auxiliary data.
+Table~\ref{tab:domains} compares the main application domains; Table~S1 (Online Resource~4) adds four smaller ones and example studies. The domains differ above all in who controls the logging policy, and this decides which identifying assumptions are available.
 
-The consequences of a wrong assumption differ by domain. In credit, if loan officers used soft information, models trained on accepted applicants misprice the risk of the applicants they would reject, and lenders can exclude creditworthy applicants without ever observing the error \citep{crook2004reject,barakova2013sample}. In criminal justice, a wrong assumption produces a risk score or fairness audit that is biased for exactly the detained population \citep{kallus2018residual,coston2020counterfactual}. In healthcare, ignoring treatment masking leads to under-estimated risk for the patients who most need treatment \citep{vangeloven2020prediction}. In recommendation and search, wrong assumptions show up as misleading offline metrics and as feedback loops that narrow what users see \citep{chaney2018algorithmic,steck2013evaluation}. The high-stakes domains, including hiring, education and social services, are therefore where the transfers of Table~\ref{tab:transfer} matter most.
+The table explains an asymmetry in the literature. Digital platforms can log their own decision probabilities and randomise exposure, and they have produced most of the estimators and public benchmarks (Table~\ref{tab:evalresources}). In lending, justice and healthcare, people shape the decision and randomisation is restricted, so methods rest on B1, B3 or scarce auxiliary data. These are the domains in which errors cost most, and there the transfers of Table~\ref{tab:transfer} matter most. Transfer has so far run mainly from causal inference into recommendation and off-policy evaluation. The exceptions that we found are multi-task funnel models adapted to lending \citep{liu2022rmt}, doubly robust evaluation of risk assessments \citep{coston2020counterfactual} and an attempt to use off-policy estimators for scorecards \citep{kozodoi2025fighting}.
+
+\begin{table}[!tbp]
+\centering
+\caption{Application domains: what the decision hides, which assumption can be secured, and what a wrong assumption costs. Author synthesis; Table~S1 gives further domains and example studies}
+\label{tab:domains}
+\footnotesize
+\begin{tabularx}{\textwidth}{L{2.3cm} L{2.9cm} Y Y}
+\toprule
+Domain & Decision and hidden outcome & What can be secured by design & Cost of a wrong assumption \\
+\midrule
+Consumer lending & Approval; repayment of rejected applicants & Little: deterministic cut-offs and officers' soft information; a small random share of approvals is possible but rare & Creditworthy applicants are excluded and the error is never observed \citep{crook2004reject,barakova2013sample} \\
+Criminal justice & Release; failure to appear of detained defendants & Releasing at random is not acceptable; differences in leniency help where cases are assigned as good as at random & Risk scores and fairness audits are biased for the detained population \citep{kallus2018residual,coston2020counterfactual} \\
+Healthcare & Test or treat; disease in untested and untreated risk in treated patients & Trials for some treatments; otherwise recorded confounders only & Risk is understated for those who most need treatment \citep{vangeloven2020prediction,schubert2026target} \\
+Hiring and social services & Select or allocate; outcomes of those not selected & Little: past selection follows interviews and case notes that are only partly recorded & Past selection criteria are learned as if they were merit \citep{yang2024generalization,kube2023fair} \\
+Recommendation and search & Expose or rank; preference for items not shown & Propensities can be logged and a share of exposure randomised (B2, B5) & Misleading offline metrics; loops that narrow what users see \citep{steck2013evaluation,chaney2018algorithmic} \\
+Advertising and e-commerce & Show an advertisement; conversions without clicks & As above; delayed outcomes remain & The standard funnel model overestimates conversion rates \citep{wang2022escm} \\
+LLM services & Choose a model or response; quality of the others & Routing probabilities can be logged; large action spaces limit support & Biased router and reward models \citep{wei2025learning,wang2026unbiased} \\
+\bottomrule
+\end{tabularx}
+\end{table}

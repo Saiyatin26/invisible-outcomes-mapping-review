@@ -39,7 +39,7 @@ for j,r in enumerate(rows):
         if v>=5: a.text(left+v/2,j,f'{v:.0f}',ha='center',va='center',fontsize=6.8,bbox=dict(fc='white',ec='none',pad=.8,alpha=.85))
         left+=v
 a.set_yticks(range(len(rows))); a.set_yticklabels([lab.get(r,r)+('' if 'equally' in r else f" (n={X[r]['n']})") for r in rows],fontsize=7); a.invert_yaxis(); a.set_xlim(0,100.5); a.set_xlabel('Share of coded studies (%)'); a.legend(frameon=False,fontsize=6.6,ncol=3,loc='lower center',bbox_to_anchor=(.3,1.0)); save(f,'Fig6')
-tot=json.load(open(p('data/openalex_year_totals.json')))['ai_ml']; n=len(S); D=dict(n=n,citation_only=123,total=n+123,years={str(y):int(t) for y,t in zip(yrs,bot)},per10k={str(y):round(1e4*t/tot[str(y)],1) for y,t in zip(yrs,bot)},mech={m:sum(cnt[m].values()) for m in M})
+tot=json.load(open(p('data/openalex_year_totals.json')))['ai_ml']; n=len(S); o_=sum(a['in_database_set']=='no' for a in csv.DictReader(open(p('data/all_studies_v11.csv'),encoding='utf-8-sig'))); D=dict(n=n,citation_only=o_,total=n+o_,years={str(y):int(t) for y,t in zip(yrs,bot)},per10k={str(y):round(1e4*t/tot[str(y)],1) for y,t in zip(yrs,bot)},mech={m:sum(cnt[m].values()) for m in M})
 D['recent']=sum(D['years'][y] for y in('2024','2025','2026')); D['early']=sum(D['years'][str(y)] for y in range(2010,2018)); D['types']=O['types']
 import re
 rk=sum(1 for r in S if r['mechanism'][:2]=='A2' and re.search('rank|click',r['title'],re.I)); D['a2_ranking']=rk; D['recoded']=[round(100*(D['mech']['A2']-rk)/n,1),round(100*(D['mech']['A3']+rk)/n,1)]

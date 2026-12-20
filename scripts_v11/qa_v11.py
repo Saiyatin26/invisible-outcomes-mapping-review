@@ -35,7 +35,7 @@ print('     ',dict(rec),'works',len(W),'decisions',dict(d),'origin',dict(orig))
 tot=len(X); ncl=sum(v for k,v in d.items() if 'classifier' in k); nti=d['excluded on title']; nab=d['excluded on abstract']; inc2=sum(v for k,v in d.items() if k.startswith('included')); ex2=ncl+nti+nab
 n2=ex2+inc2; n1=len(W)-n2; r1=orig['v10.1']; rev=n-r1-inc2; ex1=n1-r1-rev
 chk('flow adds up',ex1+ex2+n==len(W),f'{n1}+{n2}')
-says('flow',f'n={tot//1000} {tot%1000}' if f'n={tot//1000} {tot%1000}' in body else f'n={tot}',f'OpenAlex {rec["OpenAlex"]}',f'Semantic Scholar {rec["Semantic Scholar"]}',f'Scopus (one topic) {rec["Scopus"]}',f'removed n={tot-len(W)}',f'n={len(W)}',f'Excluded n={ex1+ex2}',f'first round {ex1}',f'second round {ex2} (classifier {ncl}, title {nti}, abstract {nab})',f'First round ({n1} works)',f'Second round ({n2} works)',f'{r1} from the first round, {inc2} from the second and {rev} reversed',f'In total {inc2} works of the second round were included',f'{n-r1} further studies')
+says('flow',f'n={tot//1000} {tot%1000}' if f'n={tot//1000} {tot%1000}' in body else f'n={tot}',f'OpenAlex {rec["OpenAlex"]}',f'Semantic Scholar {rec["Semantic Scholar"]}',f'Scopus (one topic) {rec["Scopus"]}',f'removed n={tot-len(W)}',f'n={len(W)}',f'Excluded n={ex1+ex2}',f'first round {ex1}',f'second round {ex2} (classifier {ncl}, title {nti}, abstract {nab})',f'First round ({n1} works)',f'Second round ({n2} works)',f'This gave {r1} studies; {({5:"five"}).get(rev,rev)} further exclusions were reversed',f'In total {inc2} works of the second round were included',f'For the {n-r1} studies added in the second round')
 # 3. totals and shares
 extra=[a for a in ALL if a['in_database_set']=='no']; rt=collections.Counter(a['route'] for a in extra)
 chk('list of all studies = database + other',len(ALL)==n+len(extra)); chk('other routes',True,dict(rt))
@@ -65,8 +65,13 @@ stale={'681':r'(?<![\d.,])681(?!\d)','904':r'(?<![\d.,])904(?!\d)','3204':r'3\s?
 ap=[f for f,v in T.items() for _ in re.findall('All authors (?:have )?(?:read and )?approved',v)]; chk('approval statement once, in the declarations',ap==['declarations.tex'],ap)
 for k,p in stale.items():
     h=[f for f,v in T.items() if f!='references.tex' and re.search(p,v)]; chk('no stale text: '+k,not h,h)
-t4=T['sec4_existing_reviews.tex']; t4=t4[t4.index('begin{longtable'):t4.index('end{longtable')]; rk=[k.strip() for l in t4.split('\n') if l.startswith('\\citet') and len(l.split(' & '))>3 for m in re.findall(r'\\citet\{([^}]+)\}',l.split(' & ')[0]) for k in m.split(',')]
-chk('reviews table: no review twice, count stated',len(rk)==len(set(rk)) and f'lists {len(rk)} reviews' in body and f'{len(rk)} related reviews' in body and f'{len(rk)} other reviews' in body,len(rk))
+chk('number of related reviews is the same wherever it is stated',set(re.findall(r'(\d+) (?:other |related )reviews',body))=={'34'},set(re.findall(r'(\d+) (?:other |related )reviews',body)))
+E4=os.path.join(R,'submission/esm4/ESM_4_supplementary_tables.tex')
+if os.path.exists(E4):
+    t4=open(E4,encoding='utf-8').read(); t4=t4[t4.index('The 34 related reviews and tutorials compared'):]; t4=t4[:t4.index('end{longtable')]; rk=[k.strip() for l in t4.split('\n') if l.startswith('\\citet') and len(l.split(' & '))>3 for m in re.findall(r'\\citet\{([^}]+)\}',l.split(' & ')[0]) for k in m.split(',')]; chk('Table S3 lists 34 reviews, none twice',len(rk)==len(set(rk))==34,len(rk))
+C3=next((os.path.join(R,x) for x in('data_v11/citation_round3_decisions.csv','search/citation_round3_decisions.csv','search_materials/citation_round3/citation_round3_decisions.csv') if os.path.exists(os.path.join(R,x))),None)
+if C3: c3=rd(C3); z=collections.Counter(r['decision'] for r in c3); says('repeated citation search',f'{len(c3)} were new',f"{z['eligible']} met the criteria"); chk('eligible works of the third search are in the list of all studies',z['eligible']==sum('third search' in a['route'] for a in ALL))
+chk('no unfilled marker',not any('%%' in v for k,v in T.items() if k!='main.tex'))
 ab=re.search(r'begin\{abstract\}(.*?)\\end\{abstract\}',T['main.tex'],re.S)[1].replace('\\noindent','').split(); chk('abstract 150-250 words',150<=len(ab)<=250,len(ab))
 lab=set(re.findall(r'\\label\{([^}]+)\}',' '.join(T.values()))); ref=set(re.findall(r'\\(?:eq)?ref\{([^}]+)\}',' '.join(T.values()))); chk('all cross-references defined',ref<=lab,sorted(ref-lab)); chk('every figure and table is cited',all(l in ref for l in lab if l[:3] in('fig','tab')),[l for l in lab if l[:3] in('fig','tab') and l not in ref])
 cit={k.strip() for m in re.findall(r'\\cite[a-z]*\*?(?:\[[^\]]*\])*\{([^}]*)\}',' '.join(T.values())) for k in m.split(',')}; bib=set(re.findall(r'\\bibitem\[.*?\]\{([^}]+)\}\n',T['references.tex'])); chk('citations = reference list',cit==bib,f'{len(cit)} cited, {len(bib)} listed')

@@ -1,0 +1,61 @@
+{
+ "note": "number of coded studies with a usable abstract (200 characters or more) whose title or abstract names the concept",
+ "patterns": {
+  "Propensity or inverse weighting": "propensit|inverse[- ]probabilit|importance[- ](?:weight|sampl)|\\bips\\b|\\bipw\\b|\\bsnips\\b|reweigh|re-weigh",
+  "Doubly robust or double machine learning": "doubly[- ]robust|double[- ]robust|doubly-robust|debiased machine learning|double machine learning|double/debiased",
+  "Unobserved confounding or ignorability": "(?:un(?:observed|measured|recorded)|hidden|latent|omitted)[\\w ,-]{0,25}confound|confounding[\\w ,-]{0,20}unobserved|unconfounded|ignorab|selection on unobservables|no unmeasured",
+  "Bounds, partial identification or sensitivity analysis": "partial(?:ly)?[- ]identif|sensitivity analys|sharp bounds?|identified set|worst[- ]case bound",
+  "Randomised data or online test": "randomi[sz]ed (?:controlled |control |clinical )?(?:trial|experiment|data|dataset|exposure|logging|traffic)|random(?:ly)?[- ](?:exposed|logged|exposure|logging)|a/b[- ]test|online (?:experiment|test|a/b)|uniform (?:data|logging|exposure)|unbiased (?:data(?! repr)|test|sample)|yahoo|\\bcoat\\b|kuairand|open bandit|field experiment|quasi-random",
+  "Simulated or synthetic data": "simulat|synthetic"
+ },
+ "n": {
+  "A1": 138,
+  "A3": 399,
+  "A5": 71,
+  "A2": 326,
+  "A4": 32
+ },
+ "counts": {
+  "Unobserved confounding or ignorability": {
+   "A1": 5,
+   "A3": 17,
+   "A2": 16,
+   "A4": 3,
+   "A5": 1
+  },
+  "Doubly robust or double machine learning": {
+   "A1": 5,
+   "A3": 42,
+   "A2": 59,
+   "A4": 3
+  },
+  "Bounds, partial identification or sensitivity analysis": {
+   "A3": 7,
+   "A1": 3,
+   "A2": 10,
+   "A5": 1,
+   "A4": 1
+  },
+  "Simulated or synthetic data": {
+   "A3": 86,
+   "A1": 34,
+   "A5": 33,
+   "A2": 112,
+   "A4": 13
+  },
+  "Randomised data or online test": {
+   "A1": 2,
+   "A3": 69,
+   "A2": 65,
+   "A4": 3,
+   "A5": 5
+  },
+  "Propensity or inverse weighting": {
+   "A1": 6,
+   "A3": 164,
+   "A2": 120,
+   "A4": 3,
+   "A5": 2
+  }
+ }
+}

@@ -40,16 +40,6 @@
   ]
  },
  {
-  "key": "ai2018unbiasedb",
-  "preprint": false,
-  "sim": 1.0,
-  "cr_title": "Unbiased Learning to Rank",
-  "year_ok": true,
-  "years": [
-   2018
-  ]
- },
- {
   "key": "aminian2022semi",
   "preprint": true,
   "sim": 1.0,
@@ -122,6 +112,16 @@
   "year_ok": true,
   "years": [
    2022
+  ]
+ },
+ {
+  "key": "athey2021policy",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Policy Learning With Observational Data",
+  "year_ok": true,
+  "years": [
+   2021
   ]
  },
  {
@@ -337,16 +337,6 @@
   "preprint": false,
   "sim": 1.0,
   "cr_title": "AutoDebias: Learning to Debias for Recommendation",
-  "year_ok": true,
-  "years": [
-   2021
-  ]
- },
- {
-  "key": "chen2021bias",
-  "preprint": false,
-  "sim": 1.0,
-  "cr_title": "Bias Issues and Solutions in Recommender System",
   "year_ok": true,
   "years": [
    2021
@@ -639,18 +629,6 @@
   ]
  },
  {
-  "key": "fybish2026predictions",
-  "preprint": true,
-  "sim": 1.0,
-  "cr_title": "When Predictions Shape Reality: A Socio-Technical Synthesis of Performative Predictions in Machine Learning",
-  "year_ok": true,
-  "years": [
-   2026
-  ],
-  "published": [],
-  "search_error": null
- },
- {
   "key": "gao2022kuairand",
   "preprint": false,
   "sim": 1.0,
@@ -691,16 +669,6 @@
   ]
  },
  {
-  "key": "gohar2025long",
-  "preprint": false,
-  "sim": 1.0,
-  "cr_title": "Long-Term Fairness Inquiries and Pursuits in Machine Learning: A Survey of Notions, Methods, and Challenges",
-  "year_ok": false,
-  "years": [
-   2024
-  ]
- },
- {
   "key": "guerdan2023counterfactual",
   "preprint": false,
   "sim": 1.0,
@@ -735,16 +703,6 @@
   "preprint": false,
   "sim": 1.0,
   "cr_title": "Automated Paper Screening for Clinical Reviews Using Large Language Models: Data Analysis Study",
-  "year_ok": true,
-  "years": [
-   2024
-  ]
- },
- {
-  "key": "gupta2024unbiased",
-  "preprint": false,
-  "sim": 1.0,
-  "cr_title": "Unbiased Learning to Rank: On Recent Advances and Practical Applications",
   "year_ok": true,
   "years": [
    2024
@@ -885,6 +843,16 @@
   ]
  },
  {
+  "key": "jadidinejad2020using",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Using Exploration to Alleviate Closed Loop Effects in Recommender Systems",
+  "year_ok": true,
+  "years": [
+   2020
+  ]
+ },
+ {
   "key": "jadidinejad2021simpsons",
   "preprint": false,
   "sim": 1.0,
@@ -930,18 +898,6 @@
   "search_error": null
  },
  {
-  "key": "jeunen2019overview",
-  "preprint": true,
-  "sim": 1.0,
-  "cr_title": "Learning from Bandit Feedback: An Overview of the State-of-the-art",
-  "year_ok": true,
-  "years": [
-   2019
-  ],
-  "published": [],
-  "search_error": null
- },
- {
   "key": "jiang2019degenerate",
   "preprint": false,
   "sim": 1.0,
@@ -949,16 +905,6 @@
   "year_ok": true,
   "years": [
    2019
-  ]
- },
- {
-  "key": "jiao2026causal",
-  "preprint": false,
-  "sim": 1.0,
-  "cr_title": "Causal Inference for Recommender Systems: Methods, Challenges, and Applications",
-  "year_ok": true,
-  "years": [
-   2026
   ]
  },
  {
@@ -1054,13 +1000,13 @@
   "search_error": null
  },
  {
-  "key": "kehrenberg2026dissecting",
+  "key": "keogh2024prediction",
   "preprint": false,
   "sim": 1.0,
-  "cr_title": "Dissecting Performative Prediction: A Comprehensive Survey",
+  "cr_title": "Prediction Under Interventions: Evaluation of Counterfactual Performance Using Longitudinal Observational Data",
   "year_ok": true,
   "years": [
-   2026
+   2024
   ]
  },
  {
@@ -1084,6 +1030,17 @@
   ]
  },
  {
+  "key": "khritankov2021existence",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Existence Conditions for Hidden Feedback Loops in Online Recommender Systems",
+  "year_ok": true,
+  "years": [
+   2021,
+   2022
+  ]
+ },
+ {
   "key": "kilbertus2020fair",
   "preprint": false,
   "sim": 1.0,
@@ -1091,6 +1048,16 @@
   "year_ok": false,
   "years": [
    2019
+  ]
+ },
+ {
+  "key": "kitagawa2018who",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Who Should Be Treated? Empirical Welfare Maximization Methods for Treatment Choice",
+  "year_ok": true,
+  "years": [
+   2018
   ]
  },
  {
@@ -1142,6 +1109,17 @@
   "year_ok": true,
   "years": [
    2025
+  ]
+ },
+ {
+  "key": "krauth2025breaking",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Breaking Feedback Loops in Recommender Systems with Causal Inference",
+  "year_ok": true,
+  "years": [
+   2025,
+   2026
   ]
  },
  {
@@ -1293,16 +1271,6 @@
   ]
  },
  {
-  "key": "li2025survey",
-  "preprint": false,
-  "sim": 1.0,
-  "cr_title": "A Survey on Causal Inference‐Driven Data Bias Optimization in Recommendation Systems: Principles, Opportunities and Challenges",
-  "year_ok": true,
-  "years": [
-   2025
-  ]
- },
- {
   "key": "liang2016modeling",
   "preprint": false,
   "sim": 1.0,
@@ -1330,6 +1298,16 @@
   "year_ok": true,
   "years": [
    2021
+  ]
+ },
+ {
+  "key": "lin2024making",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Making predictions under interventions: a case study from the PREDICT-CVD cohort in New Zealand primary care",
+  "year_ok": true,
+  "years": [
+   2024
   ]
  },
  {
@@ -1425,16 +1403,6 @@
   ]
  },
  {
-  "key": "luo2024survey",
-  "preprint": false,
-  "sim": 1.0,
-  "cr_title": "A survey on causal inference for recommendation",
-  "year_ok": true,
-  "years": [
-   2024
-  ]
- },
- {
   "key": "luo2024unbiased",
   "preprint": false,
   "sim": 1.0,
@@ -1527,6 +1495,16 @@
   ]
  },
  {
+  "key": "mansoury2020feedback",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Feedback Loop and Bias Amplification in Recommender Systems",
+  "year_ok": true,
+  "years": [
+   2020
+  ]
+ },
+ {
   "key": "marlin2009collaborative",
   "preprint": false,
   "sim": 1.0,
@@ -1579,6 +1557,16 @@
   "search_error": null
  },
  {
+  "key": "mishler2021fairness",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Fairness in Risk Assessment Instruments",
+  "year_ok": true,
+  "years": [
+   2021
+  ]
+ },
+ {
   "key": "mykhaylov2019three",
   "preprint": true,
   "sim": 1.0,
@@ -1623,31 +1611,10 @@
   "no_doi": "https://openalex.org/W7238633601"
  },
  {
-  "key": "oosterhuis2020learning",
-  "preprint": false,
-  "sim": 1.0,
-  "cr_title": "Learning from user interactions with rankings",
-  "year_ok": true,
-  "years": [
-   2020,
-   2021
-  ]
- },
- {
   "key": "oosterhuis2020policy",
   "preprint": false,
   "sim": 1.0,
   "cr_title": "Policy-Aware Unbiased Learning to Rank for Top-k Rankings",
-  "year_ok": true,
-  "years": [
-   2020
-  ]
- },
- {
-  "key": "oosterhuis2020unbiased",
-  "preprint": false,
-  "sim": 1.0,
-  "cr_title": "Unbiased Learning to Rank: Counterfactual and Online Approaches",
   "year_ok": true,
   "years": [
    2020
@@ -1681,16 +1648,6 @@
   "year_ok": true,
   "years": [
    2020
-  ]
- },
- {
-  "key": "pereira2026main",
-  "preprint": false,
-  "sim": 1.0,
-  "cr_title": "The Main Challenges of Machine Learning for Credit Scoring: A Review",
-  "year_ok": true,
-  "years": [
-   2026
   ]
  },
  {
@@ -1772,6 +1729,16 @@
   "preprint": false,
   "sim": 1.0,
   "cr_title": "Robust Design and Evaluation of Predictive Algorithms under Unobserved Confounding",
+  "year_ok": true,
+  "years": [
+   2026
+  ]
+ },
+ {
+  "key": "ranganathan2026breaking",
+  "preprint": false,
+  "sim": 1.0,
+  "cr_title": "Breaking the Loop: An Empirical Comparison of Strategies for Novelty and Freshness in YouTube Music",
   "year_ok": true,
   "years": [
    2026
@@ -1890,16 +1857,6 @@
   "year_ok": true,
   "years": [
    2020
-  ]
- },
- {
-  "key": "saito2021counterfactual",
-  "preprint": false,
-  "sim": 1.0,
-  "cr_title": "Counterfactual Learning and Evaluation for Recommender Systems: Foundations, Implementations, and Recent Advances",
-  "year_ok": true,
-  "years": [
-   2021
   ]
  },
  {
@@ -2238,16 +2195,6 @@
   ]
  },
  {
-  "key": "valdrighi2025best",
-  "preprint": false,
-  "sim": 1.0,
-  "cr_title": "Best practices for responsible machine learning in credit scoring",
-  "year_ok": true,
-  "years": [
-   2025
-  ]
- },
- {
   "key": "valdrighi2026performative",
   "preprint": false,
   "sim": 1.0,
@@ -2255,16 +2202,6 @@
   "year_ok": true,
   "years": [
    2026
-  ]
- },
- {
-  "key": "vandenakker2024practical",
-  "preprint": false,
-  "sim": 1.0,
-  "cr_title": "Practical Bandits: An Industry Perspective",
-  "year_ok": true,
-  "years": [
-   2024
   ]
  },
  {
@@ -2353,16 +2290,6 @@
   ]
  },
  {
-  "key": "wang2023causal",
-  "preprint": false,
-  "sim": 1.0,
-  "cr_title": "Causal Recommendation: Progresses and Future Directions",
-  "year_ok": true,
-  "years": [
-   2023
-  ]
- },
- {
   "key": "wang2025debias",
   "preprint": false,
   "sim": 1.0,
@@ -2430,16 +2357,6 @@
   ]
  },
  {
-  "key": "wu2022opportunity",
-  "preprint": false,
-  "sim": 1.0,
-  "cr_title": "On the Opportunity of Causal Learning in Recommendation Systems: Foundation, Estimation, Prediction and Challenges",
-  "year_ok": true,
-  "years": [
-   2022
-  ]
- },
- {
   "key": "wu2025divide",
   "preprint": false,
   "sim": 1.0,
@@ -2471,16 +2388,6 @@
   ]
  },
  {
-  "key": "xu2025causal",
-  "preprint": false,
-  "sim": 1.0,
-  "cr_title": "Causal Inference for Recommendation: Foundations, Methods, and Applications",
-  "year_ok": true,
-  "years": [
-   2025
-  ]
- },
- {
   "key": "xu2024learning",
   "preprint": false,
   "sim": 1.0,
@@ -2488,16 +2395,6 @@
   "year_ok": true,
   "years": [
    2025
-  ]
- },
- {
-  "key": "xue2026conversion",
-  "preprint": false,
-  "sim": 1.0,
-  "cr_title": "Conversion rate prediction in online advertising: modeling techniques, performance evaluation and future directions",
-  "year_ok": true,
-  "years": [
-   2026
   ]
  },
  {
@@ -2563,16 +2460,6 @@
   ]
  },
  {
-  "key": "zhang2021fairness",
-  "preprint": false,
-  "sim": 1.0,
-  "cr_title": "Fairness in Learning-Based Sequential Decision Algorithms: A Survey",
-  "year_ok": true,
-  "years": [
-   2021
-  ]
- },
- {
   "key": "zhang2025temporally",
   "preprint": false,
   "sim": 1.0,
@@ -2593,13 +2480,13 @@
   ]
  },
  {
-  "key": "zheng2026comprehensive",
+  "key": "zhao2024positivity",
   "preprint": false,
   "sim": 1.0,
-  "cr_title": "A Comprehensive Review of Rating Imputation in Recommender Systems: From Data Completion to Inference-Oriented Missing-Data Estimation",
-  "year_ok": true,
+  "cr_title": "Positivity-free Policy Learning with Observational Data",
+  "year_ok": false,
   "years": [
-   2026
+   2023
   ]
  },
  {

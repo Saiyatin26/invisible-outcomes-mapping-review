@@ -2,7 +2,7 @@
 
 Anonymised repository for *"Learning from Decisions with Invisible Outcomes: A Mapping Review of Selective Feedback, Missing Labels and Counterfactual Evaluation in AI Systems"*.
 
-**State of the evidence.** 1,150 studies were found in databases and 123 through citations or known works (1,273 in total). 680 of the 1,150 come from the first search round, of which a second reviewer checked samples. The other 470 were screened and coded by an AI assistant and **have no validated human check**. Scopus was searched for one topic only.
+**State of the evidence.** 1,150 studies were found in databases and 186 through citations or known works (1,336 in total). 680 of the 1,150 come from the first search round, of which a second reviewer checked samples. The other 470 were screened and coded by an AI assistant and **have no validated human check**. Scopus was searched for one topic only.
 
 ## Check the reported numbers
 
@@ -26,12 +26,15 @@ python scripts/reproduce.py       # agreement statistics, first-round dataset, e
 | `search_logs/` | Executed queries with time and counts; Scopus queries that were not run |
 | `analysis_v11.json`, `derived_v11.json`, `group_contribution_v11.json` | Database overlap, recall of known works, sensitivity analyses |
 | `coder_agreement.json` | Agreement between classifier and assistant. This is consistency between two automatic procedures, not validity |
+| `citation_round3_decisions.csv` | Repeated citation search of 20 December 2026: first and final decision for each of the 455 new works; the 63 eligible ones are in `all_studies_v11.csv` |
+| `fulltext_check_round2.csv` | Full-text check of 40 random studies of the second round (read by the AI assistant) |
+| `term_mentions.json` | Search patterns and counts of concepts named in the abstracts, by mechanism (article, Sect. 7.3) |
 | `ref_check_v11.json` | Earlier check of 18 December, before the reference list was shortened |
 | `ref_verify.json`, `published_versions.json` | Check of the reference list against the DOI registry; search for published versions of cited preprints |
 
-`scripts_v11/` holds the search, merging, screening, analysis, figure and demonstration scripts. Scripts that need abstracts (`prescreen.py`, `screen_*.py`, `build_dataset.py`, `build_validation_package.py`) run only after the records have been downloaded again with the search scripts, which need a free API key in the environment. `demo_coat.py` needs the Coat dataset from its authors; its results are in `review_data/demo_coat_results.json`.
+`scripts_v11/` holds the search, merging, screening, analysis, figure and demonstration scripts. Scripts that need abstracts (`prescreen.py`, `screen_*.py`, `build_dataset.py`, `build_validation_package.py`) run only after the records have been downloaded again with the search scripts, which need a free API key in the environment. `demo_kuairand.py` needs KuaiRand-Pure (Zenodo, doi 10.5281/zenodo.10439422); its results are in `review_data/demo_kuairand_results.json`. `demo_coat.py` needs the Coat dataset from its authors; its results are in `review_data/demo_coat_results.json`.
 
-`human_validation/` describes the planned human check of the second round. Two completed files were returned, but they do not establish independent human decisions, so no agreement is reported from them. `scripts_v11/axis_association.py` is a diagnostic cross-table of mechanism by assumption code; the paper does not use it as a finding.
+`human_validation/` describes the planned human check of the second round. Completed files for two samples (200 and 174 works) were returned, but they do not establish independent human decisions, so no agreement is reported from them (Online Resource 4, Note 1). `scripts_v11/axis_association.py` is a diagnostic cross-table of mechanism by assumption code; the paper does not use it as a finding.
 
 ## First round (`review_data/`, `scripts/`)
 

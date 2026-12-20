@@ -19,7 +19,7 @@ if not pdb['Scopus']: pdb['Scopus']={w['work'] for w in W if 'Scopus' in w['dbs'
 def v3(s): return {'+'.join(d for d,b in zip(DB,m) if b):len(set.intersection(*[s[d] for d,b in zip(DB,m) if b])-set().union(*[s[d] for d,b in zip(DB,m) if not b])) for m in itertools.product([1,0],repeat=3) if any(m)}
 O['P2_venn']=v3(pdb); O['P2_venn_eligible']=v3({d:x&inc for d,x in pdb.items()}); O['P2_totals']={d:[len(x),len(x&inc)] for d,x in pdb.items()}; u=set().union(*pdb.values()); O['P2_union']=[len(u),len(u&inc)]
 # known works
-db=json.load(open(p('review_data/refdb.json'),encoding='utf-8')); T={}
+db=[e for e in json.load(open(p('review_data/refdb.json'),encoding='utf-8')) if 'added' not in e]; T={}   # the list of known works was fixed on 18 December
 for w in W: T.setdefault(N(w['title']),[]).append(w)
 seeds=[]
 for l in open(p('scripts/seeds.txt'),encoding='utf-8'):

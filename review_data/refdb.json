@@ -37345,5 +37345,306 @@
   "type": "posted-content",
   "meta_source": "arxiv",
   "preprint": true
+ },
+ {
+  "key": "athey2021policy",
+  "origin": "v11",
+  "doi": "10.3982/ecta15732",
+  "authors": [
+   [
+    "Athey",
+    "Susan"
+   ],
+   [
+    "Wager",
+    "Stefan"
+   ]
+  ],
+  "year": 2021,
+  "title": "Policy Learning With Observational Data",
+  "venue": "Econometrica",
+  "volume": "89",
+  "issue": "1",
+  "page": "133-161",
+  "type": "journal-article",
+  "meta_source": "crossref",
+  "preprint": false,
+  "added": "2026-12-20"
+ },
+ {
+  "key": "keogh2024prediction",
+  "origin": "v11",
+  "doi": "10.1097/ede.0000000000001713",
+  "authors": [
+   [
+    "Keogh",
+    "Ruth H."
+   ],
+   [
+    "Van Geloven",
+    "Nan"
+   ]
+  ],
+  "year": 2024,
+  "title": "Prediction Under Interventions: Evaluation of Counterfactual Performance Using Longitudinal Observational Data",
+  "venue": "Epidemiology",
+  "volume": "35",
+  "issue": "3",
+  "page": "329-339",
+  "type": "journal-article",
+  "meta_source": "crossref",
+  "preprint": false,
+  "added": "2026-12-20"
+ },
+ {
+  "key": "lin2024making",
+  "origin": "v11",
+  "doi": "10.3389/fepid.2024.1326306",
+  "authors": [
+   [
+    "Lin",
+    "Lijing"
+   ],
+   [
+    "Poppe",
+    "Katrina"
+   ],
+   [
+    "Wood",
+    "Angela"
+   ],
+   [
+    "Martin",
+    "Glen P."
+   ],
+   [
+    "Peek",
+    "Niels"
+   ],
+   [
+    "Sperrin",
+    "Matthew"
+   ]
+  ],
+  "year": 2024,
+  "title": "Making predictions under interventions: a case study from the PREDICT-CVD cohort in New Zealand primary care",
+  "venue": "Frontiers in Epidemiology",
+  "volume": "4",
+  "issue": "",
+  "page": "1326306",
+  "type": "journal-article",
+  "meta_source": "crossref",
+  "preprint": false,
+  "added": "2026-12-20"
+ },
+ {
+  "key": "mansoury2020feedback",
+  "origin": "v11",
+  "doi": "10.1145/3340531.3412152",
+  "authors": [
+   [
+    "Mansoury",
+    "Masoud"
+   ],
+   [
+    "Abdollahpouri",
+    "Himan"
+   ],
+   [
+    "Pechenizkiy",
+    "Mykola"
+   ],
+   [
+    "Mobasher",
+    "Bamshad"
+   ],
+   [
+    "Burke",
+    "Robin"
+   ]
+  ],
+  "year": 2020,
+  "title": "Feedback Loop and Bias Amplification in Recommender Systems",
+  "venue": "Proceedings of the 29th ACM International Conference on Information & Knowledge Management",
+  "volume": "",
+  "issue": "",
+  "page": "2145-2148",
+  "type": "proceedings-article",
+  "meta_source": "crossref",
+  "preprint": false,
+  "added": "2026-12-20"
+ },
+ {
+  "key": "jadidinejad2020using",
+  "origin": "v11",
+  "doi": "10.1145/3397271.3401230",
+  "authors": [
+   [
+    "Jadidinejad",
+    "Amir H."
+   ],
+   [
+    "Macdonald",
+    "Craig"
+   ],
+   [
+    "Ounis",
+    "Iadh"
+   ]
+  ],
+  "year": 2020,
+  "title": "Using Exploration to Alleviate Closed Loop Effects in Recommender Systems",
+  "venue": "Proceedings of the 43rd International ACM SIGIR Conference on Research and Development in Information Retrieval",
+  "volume": "",
+  "issue": "",
+  "page": "2025-2028",
+  "type": "proceedings-article",
+  "meta_source": "crossref",
+  "preprint": false,
+  "added": "2026-12-20"
+ },
+ {
+  "key": "khritankov2021existence",
+  "origin": "v11",
+  "doi": "10.1007/978-3-030-91560-5_19",
+  "authors": [
+   [
+    "Khritankov",
+    "Anton"
+   ],
+   [
+    "Pilkevich",
+    "Anton"
+   ]
+  ],
+  "year": 2021,
+  "title": "Existence Conditions for Hidden Feedback Loops in Online Recommender Systems",
+  "venue": "Lecture Notes in Computer Science",
+  "volume": "",
+  "issue": "",
+  "page": "267-274",
+  "type": "book-chapter",
+  "meta_source": "crossref",
+  "preprint": false,
+  "added": "2026-12-20"
+ },
+ {
+  "key": "ranganathan2026breaking",
+  "origin": "v11",
+  "doi": "10.1145/3773078.3831876",
+  "authors": [
+   [
+    "Ranganathan",
+    "Srivaths"
+   ],
+   [
+    "Diao",
+    "Zihuan"
+   ],
+   [
+    "Cunha",
+    "Bernardo"
+   ],
+   [
+    "L. Moore",
+    "Joshua"
+   ],
+   [
+    "Dumas",
+    "Robin"
+   ],
+   [
+    "Goksedef",
+    "Murat"
+   ],
+   [
+    "Song",
+    "Yanwei"
+   ],
+   [
+    "Lu",
+    "Mukai"
+   ],
+   [
+    "Varady",
+    "Gergo"
+   ],
+   [
+    "Pesin",
+    "Tracy"
+   ]
+  ],
+  "year": 2026,
+  "title": "Breaking the Loop: An Empirical Comparison of Strategies for Novelty and Freshness in YouTube Music",
+  "venue": "Proceedings of the 20th ACM Conference on Recommender Systems",
+  "volume": "",
+  "issue": "",
+  "page": "1004-1011",
+  "type": "proceedings-article",
+  "meta_source": "crossref",
+  "preprint": false,
+  "added": "2026-12-20"
+ },
+ {
+  "key": "mishler2021fairness",
+  "origin": "v11",
+  "doi": "10.1145/3442188.3445902",
+  "authors": [
+   [
+    "Mishler",
+    "Alan"
+   ],
+   [
+    "Kennedy",
+    "Edward H."
+   ],
+   [
+    "Chouldechova",
+    "Alexandra"
+   ]
+  ],
+  "year": 2021,
+  "title": "Fairness in Risk Assessment Instruments: Post-Processing to Achieve Counterfactual Equalized Odds",
+  "venue": "Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency",
+  "volume": "",
+  "issue": "",
+  "page": "386-400",
+  "type": "proceedings-article",
+  "meta_source": "crossref",
+  "preprint": false,
+  "added": "2026-12-20"
+ },
+ {
+  "key": "zhao2024positivity",
+  "origin": "v11",
+  "doi": "10.48550/arXiv.2310.06969",
+  "authors": [
+   [
+    "Zhao",
+    "Pan"
+   ],
+   [
+    "Chambaz",
+    "Antoine"
+   ],
+   [
+    "Josse",
+    "Julie"
+   ],
+   [
+    "Yang",
+    "Shu"
+   ]
+  ],
+  "year": 2024,
+  "title": "Positivity-free Policy Learning with Observational Data",
+  "venue": "Proceedings of the 27th International Conference on Artificial Intelligence and Statistics (AISTATS), PMLR 238",
+  "volume": "",
+  "issue": "",
+  "page": "",
+  "type": "proceedings-article",
+  "meta_source": "openalex",
+  "preprint": false,
+  "added": "2026-12-20"
  }
 ]
