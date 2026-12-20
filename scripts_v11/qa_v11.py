@@ -59,6 +59,14 @@ for x in X:
     if x['query']=='P2': q2[x['database']].add(x['work_id'])
 u=set().union(*q2.values()); ue=u&ids; only=(q2['Scopus']-q2['OpenAlex']-q2['Semantic Scholar'])&ids
 says('same-query comparison',f'({len(u)} works, {len(ue)} coded)',f'{len(only)} of {len(ue)} coded studies'); M and chk('Table 3 lower block',f'Coded studies found & {len(q2["OpenAlex"]&ids)} & {len(q2["Semantic Scholar"]&ids)} & {len(q2["Scopus"]&ids)}' in body)
+# 4b. check of 174 works by two authors
+Q=rd(first('author_check_174.csv'))
+def kp(p):
+    m=len(p); o=sum(a==b for a,b in p)/m; c,d=(collections.Counter(x[i] for x in p) for i in(0,1)); e=sum(c[k]*d[k] for k in c)/m/m; return pct(sum(a==b for a,b in p),m),f'{(o-e)/(1-e):.2f}',m
+iA,iB,iK=(lambda q:q['author_a_include']),(lambda q:q['author_b_include']),(lambda q:q['assistant_include'])
+w1=kp([(iA(q),iB(q)) for q in Q]); w2=kp([(q['author_a_mechanism'],q['author_b_mechanism']) for q in Q if q['author_a_mechanism'] and q['author_b_mechanism']]); w3,w4=(kp([(f(q),iK(q)) for q in Q]) for f in(iA,iB)); w5,w6=(kp([(q[f'author_{z}_mechanism'],q['assistant_mechanism']) for q in Q if q[f'author_{z}_include']=='yes'==iK(q) and q[f'author_{z}_mechanism']]) for z in 'ab')
+says('check by two authors',f'sample of {len(Q)} works on title and abstract, {sum(q["stratum"][:2]=="r2" for q in Q)} from the second round and {sum(q["stratum"][:2]=="r1" for q in Q)} from the first',f'eligibility for {w1[0]}% of the works (\\kappa={w1[1]};',f'mechanism for {w2[0]}% of the {w2[2]} works that both included (\\kappa={w2[1]};',f'eligibility for {w3[0]}% and {w4[0]}% (\\kappa={w3[1]} and {w4[1]})',f'mechanism for {w5[0]}% and {w6[0]}% (\\kappa={w5[1]} and {w6[1]})')
+chk('no included study rejected by both, four excluded works accepted by both',(sum(iA(q)==iB(q)=='no' and iK(q)=='yes' for q in Q),sum(iA(q)==iB(q)=='yes' and iK(q)=='no' for q in Q))==(0,4))
 # 5. text hygiene
 if not M: print(f'\n{sum(res)} of {len(res)} data checks passed'); sys.exit(not all(res))
 stale={'681':r'(?<![\d.,])681(?!\d)','904':r'(?<![\d.,])904(?!\d)','3204':r'3\s?,?204','Systematic Mapping':'Systematic Mapping Review','placeholder':r'TODO|TBD|XXX|\?\?|\[ADD','old interval':r'4\.2--34\.2'}
